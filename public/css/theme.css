@@ -1,0 +1,614 @@
+:root {
+  --brand-topbar: #02668D;
+  --brand-sky: #1BA8DE;
+  --brand-wave-back: #45C0F0;
+  --brand-blue-link: #006B95;
+  --brand-red: #BD1E24;
+  --brand-red-hover: #9C161B;
+  --brand-ocean-start: #144B6B;
+  --brand-ocean-end: #1B638C;
+  --ink-heading: #030c10;
+  --ink-body: #595959;
+  --surface-white: #FFFFFF;
+  --surface-tint: #F8F9FA;
+  --border-subtle: #E5E7EB;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  color: var(--ink-body);
+  background-color: var(--surface-white);
+  margin: 0;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Exact Reference Typography Rules */
+.hero-h1 {
+  font-family: 'Raleway', sans-serif;
+  font-size: 38px;
+  font-weight: 800;
+  line-height: 44px;
+  color: #fff;
+}
+
+.hero-p {
+  font-family: 'Lato', sans-serif;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 26px;
+  color: #fff;
+}
+
+.section-h2-lg {
+  font-family: 'Raleway', sans-serif;
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 41px;
+  color: #030c10;
+}
+
+.section-h2-lg-white {
+  font-family: 'Raleway', sans-serif;
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 41px;
+  color: #fff;
+}
+
+.section-heading {
+  font-family: 'Raleway', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 27px;
+  color: #030c10;
+}
+
+.section-heading-blue {
+  font-family: 'Raleway', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 27px;
+  color: #006B95;
+}
+
+.section-heading-white {
+  font-family: 'Raleway', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 27px;
+  color: #fff;
+}
+
+.section-para {
+  font-family: 'Lato', sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 24px;
+  color: #595959;
+}
+
+.section-para-white {
+  font-family: 'Lato', sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 24px;
+  color: #f3f6f8;
+}
+
+@media (min-width: 768px) {
+  .hero-h1 {
+    font-size: 52px;
+    line-height: 58px;
+  }
+  .hero-p {
+    font-size: 22px;
+    line-height: 28px;
+  }
+  .section-h2-lg,
+  .section-h2-lg-white {
+    font-size: 42px;
+    line-height: 50px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-h1 {
+    font-size: 65px;
+    font-weight: 800;
+    line-height: 72px;
+    color: #fff;
+  }
+  .hero-p {
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 31px;
+    color: #fff;
+  }
+  .section-h2-lg {
+    font-size: 50px;
+    font-weight: 800;
+    line-height: 60px;
+    color: #030c10;
+  }
+  .section-h2-lg-white {
+    font-size: 50px;
+    font-weight: 800;
+    line-height: 60px;
+    color: #fff;
+  }
+  .section-heading {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 29px;
+    color: #030c10;
+  }
+  .section-heading-blue {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 29px;
+    color: #006B95;
+  }
+  .section-heading-white {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 29px;
+    color: #fff;
+  }
+  .section-para {
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 26px;
+    color: #595959;
+  }
+  .section-para-white {
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 26px;
+    color: #f3f6f8;
+  }
+}
+
+/* Balanced Card Copy matching Screenshot 1, 2, 4, 6, 10 proportions */
+.card-para {
+  font-family: 'Lato', sans-serif;
+  font-size: 16.5px;
+  font-weight: 500;
+  line-height: 24px;
+  color: #595959;
+}
+
+.card-para-white {
+  font-family: 'Lato', sans-serif;
+  font-size: 16.5px;
+  font-weight: 500;
+  line-height: 24px;
+  color: #f3f6f8;
+}
+
+/* Eyebrow Labels */
+.eyebrow-label {
+  font-family: 'Raleway', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #006B95;
+}
+
+.eyebrow-label-white {
+  font-family: 'Raleway', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+/* Primary & Secondary Buttons matching demo proportions */
+.btn-crimson {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: var(--brand-red);
+  color: #FFFFFF;
+  font-family: 'Lato', sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1.2;
+  padding: 13px 30px;
+  border-radius: 5px;
+  border: 2px solid var(--brand-red);
+  transition: background-color 160ms ease, border-color 160ms ease, transform 160ms ease;
+  white-space: nowrap;
+  flex-shrink: 0;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-crimson:hover {
+  background-color: var(--brand-red-hover);
+  border-color: var(--brand-red-hover);
+}
+
+.btn-crimson-sm {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background-color: var(--brand-red);
+  color: #FFFFFF;
+  font-family: 'Lato', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.2;
+  padding: 11px 24px;
+  border-radius: 4px;
+  border: 2px solid var(--brand-red);
+  transition: background-color 160ms ease, border-color 160ms ease;
+  white-space: nowrap;
+  flex-shrink: 0;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-crimson-sm:hover {
+  background-color: var(--brand-red-hover);
+  border-color: var(--brand-red-hover);
+}
+
+.btn-nav-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--brand-red);
+  color: #FFFFFF;
+  font-family: 'Lato', sans-serif;
+  font-weight: 700;
+  font-size: 14.5px;
+  line-height: 1;
+  padding: 12px 26px;
+  border-radius: 5px;
+  border: 0;
+  transition: background-color 160ms ease;
+  white-space: nowrap;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+.btn-nav-cta:hover {
+  background-color: var(--brand-red-hover);
+}
+
+.btn-hero-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: rgba(255, 255, 255, 0.06);
+  color: #FFFFFF;
+  font-family: 'Lato', sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1.2;
+  padding: 13px 30px;
+  border-radius: 5px;
+  border: 2px solid #FFFFFF;
+  transition: background-color 160ms ease, color 160ms ease;
+  white-space: nowrap;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+.btn-hero-outline:hover {
+  background-color: #FFFFFF;
+  color: #030c10;
+}
+
+/* Hero Banner matching Screenshot 3 */
+.hero-banner {
+  position: relative;
+  background-color: #163749;
+  overflow: hidden;
+}
+
+.hero-banner-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero-banner-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(14, 38, 52, 0.82) 0%, rgba(18, 48, 66, 0.62) 55%, rgba(16, 42, 58, 0.42) 100%);
+}
+
+/* Wave Dividers matching Screenshots 1, 3, 9 */
+.wave-divider-hero {
+  position: relative;
+  width: 100%;
+  line-height: 0;
+  pointer-events: none;
+  z-index: 5;
+  margin-top: -2px;
+}
+
+.wave-divider-hero svg {
+  display: block;
+  width: 100%;
+  height: 80px;
+}
+
+@media (min-width: 768px) {
+  .wave-divider-hero svg {
+    height: 145px;
+  }
+}
+
+.wave-divider-footer {
+  position: relative;
+  width: 100%;
+  line-height: 0;
+  pointer-events: none;
+  background-color: #FFFFFF;
+  margin-bottom: -1px;
+}
+
+.wave-divider-footer.is-tinted {
+  background-color: #F8F9FA;
+}
+
+.wave-divider-footer svg {
+  display: block;
+  width: 100%;
+  height: 80px;
+}
+
+@media (min-width: 768px) {
+  .wave-divider-footer svg {
+    height: 130px;
+  }
+}
+
+/* Overlapping 3 Triad Cards sitting ON the wave seam (Screenshot 1) */
+.overlap-cards-wrap {
+  position: relative;
+  z-index: 20;
+  margin-top: -36px;
+}
+
+@media (min-width: 768px) {
+  .overlap-cards-wrap {
+    margin-top: -116px;
+  }
+}
+
+.triad-card {
+  background-color: #FFFFFF;
+  border-radius: 4px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  padding: 32px 30px;
+  border: 1px solid rgba(226, 232, 240, 0.55);
+}
+
+/* Layered Overlapping Service Card matching Screenshots 2 & 4 */
+.service-card-photo-box {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.service-card-photo-wrap {
+  overflow: hidden;
+  border-radius: 4px 4px 0 0;
+  height: 250px;
+  width: 100%;
+  background-color: #EBF5FA;
+}
+
+.service-card-photo {
+  width: 100%;
+  height: 250px;
+  border-radius: 4px 4px 0 0;
+  object-fit: cover;
+  display: block;
+  transition: transform 300ms ease;
+}
+
+.service-card-photo-wrap .service-card-photo {
+  height: 100%;
+  border-radius: 0;
+}
+
+.service-card-photo-box:hover .service-card-photo-wrap .service-card-photo {
+  transform: scale(1.03);
+}
+
+.service-card-inner {
+  position: relative;
+  z-index: 2;
+  background-color: #FFFFFF;
+  margin: -56px 16px 0;
+  padding: 20px 26px 30px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+  border-bottom: 4px solid var(--brand-red);
+  border-radius: 4px 4px 0 0;
+  text-align: center;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+@media (min-width: 640px) {
+  .service-card-inner {
+    margin: -60px 20px 0;
+    padding: 20px 28px 32px;
+  }
+}
+
+/* Dark Ocean Blue Band matching Screenshot 10 */
+.ocean-band {
+  position: relative;
+  background: linear-gradient(115deg, #164C6D 0%, #195E84 55%, #1E6D96 100%);
+  color: #FFFFFF;
+  overflow: hidden;
+}
+
+.ocean-band-bg {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: 55%;
+  object-fit: cover;
+  opacity: 0.14;
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
+
+/* Dashed Border Step Cards matching Screenshot 6 */
+.step-card {
+  position: relative;
+  background: #FFFFFF;
+  border: 1px dashed #6DB8D9;
+  border-radius: 4px;
+  padding: 34px 28px;
+  height: 100%;
+}
+
+.step-ribbon {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  background-color: var(--brand-red);
+  color: #FFFFFF;
+  font-family: 'Lato', sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  padding: 4px 12px;
+  border-radius: 3px;
+}
+
+/* FAQ Accordion */
+.faq-item {
+  background-color: #FFFFFF;
+  border: 1px solid #DCE5EE;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.faq-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  text-align: left;
+  padding: 16px 20px;
+  font-family: 'Raleway', sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  color: #030c10;
+  background-color: #FFFFFF;
+  border: 0;
+  cursor: pointer;
+}
+
+.faq-trigger[aria-expanded="true"] {
+  background-color: #165E84;
+  color: #FFFFFF;
+}
+
+.faq-trigger .faq-chevron {
+  transition: transform 180ms ease;
+  flex-shrink: 0;
+}
+
+.faq-trigger[aria-expanded="true"] .faq-chevron {
+  transform: rotate(180deg);
+}
+
+.faq-panel {
+  padding: 16px 20px;
+  font-family: 'Lato', sans-serif;
+  font-size: 17px;
+  line-height: 24px;
+  color: #595959;
+  background-color: #FFFFFF;
+  border-top: 1px solid #EEF3F7;
+}
+
+/* Navbar Dropdown */
+.nav-dropdown-parent {
+  position: relative;
+}
+
+.nav-dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 240px;
+  background: #FFFFFF;
+  border: 1px solid #DCE5EE;
+  border-top: 3px solid var(--brand-sky);
+  border-radius: 0 0 4px 4px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+  padding: 6px 0;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(4px);
+  transition: opacity 150ms ease, transform 150ms ease, visibility 150ms ease;
+  z-index: 60;
+}
+
+.nav-dropdown-parent:hover .nav-dropdown-menu,
+.nav-dropdown-parent:focus-within .nav-dropdown-menu,
+.nav-dropdown-parent.is-open .nav-dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Sticky Bottom Announcement Bar matching Screenshot 9 */
+.sticky-bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 45;
+  background-color: #F6EFEF;
+  border-top: 1px solid #E2D8DA;
+  box-shadow: 0 -2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.img-fallback-wrap {
+  background-color: #EBF5FA;
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

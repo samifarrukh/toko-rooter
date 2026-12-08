@@ -1,0 +1,141 @@
+import { businessInfo, testimonials } from "../data/siteData.js";
+
+export function getBaseUrl(req) {
+  if (process.env.APP_URL) {
+    return process.env.APP_URL.replace(/\/+$/, "");
+  }
+  const proto = (req.headers["x-forwarded-proto"] || req.protocol || "https").split(",")[0].trim();
+  const host = (req.headers["x-forwarded-host"] || req.get("host") || "localhost:3000").split(",")[0].trim();
+  return `${proto}://${host}`;
+}
+
+export function buildPlumberSchema(baseUrl) {
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "Plumber",
+    "@id": `${baseUrl}/#plumber`,
+    name: businessInfo.name,
+    description: `${businessInfo.ownership}. 24/7 plumbing repair, hot water tanks, drain and sewer cleaning, toilet services, kitchen faucets, and sump pumps across Edmonton, St. Albert, and Sherwood Park, Alberta.`,
+    url: baseUrl,
+    telephone: businessInfo.phone,
+    logo: `${baseUrl}${businessInfo.logo}`,
+    image: `${baseUrl}/images/hero-plumbing-backdrop.jpg`,
+    areaServed: [
+      { "@type": "City", name: "Edmonton", addressRegion: "AB", addressCountry: "CA" },
+      { "@type": "City", name: "St. Albert", addressRegion: "AB", addressCountry: "CA" },
+      { "@type": "City", name: "Sherwood Park", addressRegion: "AB", addressCountry: "CA" }
+    ],
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        opens: "00:00",
+        closes: "23:59"
+      }
+    ],
+    aggregateRating: {
+      "@type": "AggregateRating",
+      ratingValue: "5.0",
+      reviewCount: String(testimonials.length),
+      bestRating: "5",
+      worstRating: "1"
+    }
+  };
+  if (businessInfo.email) {
+    schema.email = businessInfo.email;
+  }
+  return schema;
+}
+
+export function buildBreadcrumbSchema(baseUrl, items) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, idx) => ({
+      "@type": "ListItem",
+      position: idx + 1,
+      name: item.name,
+      item: item.path.startsWith("http") ? item.path : `${baseUrl}${item.path}`
+    }))
+  };
+}
+
+export function buildServiceSchema(baseUrl, service, canonicalPath) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: `${service.name} in Edmonton, AB`,
+    serviceType: service.name,
+    description: service.seo.description,
+    url: `${baseUrl}${canonicalPath}`,
+    provider: {
+      "@id": `${baseUrl}/#plumber`
+    },
+    areaServed: [
+      { "@type": "City", name: "Edmonton" },
+      { "@type": "City", name: "St. Albert" },
+      { "@type": "City", name: "Sherwood Park" }
+    ]
+  };
+}
+
+export function buildFaqSchema(faqList) {
+  if (!faqList || faqList.length === 0) return null;
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqList.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: f.a
+      }
+    }))
+  };
+}
+
+export function buildSeoPayload(req, {
+  title,
+  description,
+  keywords,
+  canonicalPath,
+  ogImage = "/images/hero-plumbing-backdrop.jpg",
+  ogType = "website",
+  noindex = false,
+  breadcrumbs = null,
+  extraSchemas = []
+}) {
+  const baseUrl = getBaseUrl(req);
+  const normalizedPath = canonicalPath === "/" ? "/" : (canonicalPath.endsWith("/") ? canonicalPath : `${canonicalPath}/`);
+  const canonicalUrl = `${baseUrl}${normalizedPath}`;
+  const fullOgImage = ogImage.startsWith("http") ? ogImage : `${baseUrl}${ogImage}`;
+
+  const schemas = [buildPlumberSchema(baseUrl)];
+  if (breadcrumbs && breadcrumbs.length > 0) {
+    schemas.push(buildBreadcrumbSchema(baseUrl, breadcrumbs));
+  }
+  for (const s of extraSchemas) {
+    if (s) schemas.push(s);
+  }
+
+  return {
+    title,
+    description,
+    keywords,
+    canonicalUrl,
+    canonicalPath: normalizedPath,
+    ogImage: fullOgImage,
+    ogType,
+    noindex,
+    schemas
+  };
+}

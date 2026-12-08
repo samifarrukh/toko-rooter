@@ -1,0 +1,62 @@
+<section class="py-20 sm:py-24 lg:py-28 bg-white">
+  <div class="max-w-[1040px] mx-auto px-5 sm:px-8">
+    <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+      <!-- Photo on LEFT matching Screenshot 8 (no overlay caption box on top of image) -->
+      <div class="lg:col-span-6">
+        <div class="img-fallback-wrap rounded-lg shadow-md overflow-hidden h-[300px] sm:h-[400px] lg:h-[450px]">
+          <img
+            src="<%= typeof ctaImage !== 'undefined' && ctaImage ? ctaImage : '/images/home-tools2.jpg' %>"
+            alt="<%= typeof ctaImageAlt !== 'undefined' && ctaImageAlt ? ctaImageAlt : 'Toko Rooter plumbing technician servicing residential sink piping in Edmonton' %>"
+            class="w-full h-full object-cover"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+          >
+        </div>
+      </div>
+
+      <!-- Heading, Paragraph, Contact Details & Compact Book Now on RIGHT matching Screenshot 8 -->
+      <div class="lg:col-span-6 space-y-5">
+        <h2 class="section-h2-lg">
+          <%= typeof ctaHeading !== 'undefined' && ctaHeading ? ctaHeading : 'Ready to Fix Your Plumbing Problem?' %>
+        </h2>
+        <p class="card-para">
+          <%= typeof ctaText !== 'undefined' && ctaText ? ctaText : 'Reach out to our team today to get honest advice and reliable service. Call us directly or submit a request online to get started.' %>
+        </p>
+
+        <div class="space-y-4 pt-2">
+          <div class="flex items-start gap-3.5">
+            <i class="fas fa-phone-alt text-[#02668D] text-lg mt-1 shrink-0" aria-hidden="true"></i>
+            <div>
+              <p class="font-['Raleway',sans-serif] font-bold text-[#030c10] text-[16px]">Contact Details</p>
+              <a href="<%= businessInfo.phoneHref %>" class="font-['Lato',sans-serif] text-[17px] font-medium text-[#595959] hover:text-[#006B95] tabular-nums">
+                <%= businessInfo.phoneDisplay %>
+              </a>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3.5">
+            <i class="fas fa-clock text-[#02668D] text-lg mt-1 shrink-0" aria-hidden="true"></i>
+            <div>
+              <p class="font-['Raleway',sans-serif] font-bold text-[#030c10] text-[16px]">Hours</p>
+              <p class="font-['Lato',sans-serif] text-[17px] font-medium text-[#595959]"><%= businessInfo.hours %> · <%= businessInfo.dispatchTime %></p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3.5">
+            <i class="fas fa-map-marker-alt text-[#02668D] text-lg mt-1 shrink-0" aria-hidden="true"></i>
+            <div>
+              <p class="font-['Raleway',sans-serif] font-bold text-[#030c10] text-[16px]">Areas Served</p>
+              <p class="font-['Lato',sans-serif] text-[17px] font-medium text-[#595959]"><%= businessInfo.serviceAreaSummary %>, Alberta</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-3">
+          <a href="/contact/#quote-form" class="btn-crimson">
+            <%= typeof ctaButtonText !== 'undefined' && ctaButtonText ? ctaButtonText : 'Book Now' %>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

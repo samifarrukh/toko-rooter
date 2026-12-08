@@ -1,0 +1,327 @@
+<%- include('partials/head') %>
+<%- include('partials/navbar') %>
+
+<main>
+  <!-- Service-Specific Hero Section + Breadcrumb + H1 -->
+  <section class="hero-banner">
+    <img
+      src="<%= service.heroImage %>"
+      alt="<%= service.heroAlt %>"
+      class="hero-banner-bg"
+      referrerpolicy="no-referrer"
+    >
+    <div class="hero-banner-scrim"></div>
+
+    <div class="relative z-10 max-w-[1140px] mx-auto px-5 sm:px-8 pt-20 pb-32 md:pt-24 md:pb-40 text-center">
+      <div class="max-w-3xl mx-auto">
+        <nav aria-label="Breadcrumb" class="mb-5 font-['Lato',sans-serif] text-[13px] font-semibold text-[#BFEFFF] flex items-center justify-center gap-2">
+          <a href="/" class="hover:underline">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="/services/" class="hover:underline">Services</a>
+          <span aria-hidden="true">/</span>
+          <span class="text-white font-bold"><%= service.name %></span>
+        </nav>
+        <h1 class="hero-h1 mb-5">
+          <%= service.heroH1 %>
+        </h1>
+        <p class="hero-p mb-8">
+          <%= service.heroSubtitle %>
+        </p>
+        <div class="flex flex-wrap items-center justify-center gap-4">
+          <a href="#service-inquiry" class="btn-crimson">Request a <%= service.shortName %> Quote</a>
+          <a href="<%= businessInfo.phoneHref %>" class="btn-hero-outline tabular-nums">Call <%= businessInfo.phoneDisplay %></a>
+        </div>
+      </div>
+    </div>
+
+    <%- include('partials/wave-divider', { variant: 'hero' }) %>
+  </section>
+
+  <!-- Overlapping 3-Card Diagnostic Strip -->
+  <section class="overlap-cards-wrap max-w-[1140px] mx-auto px-5 sm:px-8 pb-16 sm:pb-20">
+    <div class="grid md:grid-cols-3 gap-7 lg:gap-8">
+      <% service.topIssues.forEach(function(issue) { %>
+        <div class="triad-card">
+          <h2 class="section-heading mb-2.5"><%= issue.title %></h2>
+          <p class="card-para"><%= issue.text %></p>
+        </div>
+      <% }); %>
+    </div>
+  </section>
+
+  <!-- Detailed Introduction & 3-Column Solution Cards -->
+  <section class="pt-6 pb-20 sm:pt-10 sm:pb-24 lg:pt-12 lg:pb-28 bg-white">
+    <div class="max-w-[1140px] mx-auto px-5 sm:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <p class="eyebrow-label mb-3"><%= service.introEyebrow %></p>
+        <h2 class="section-h2-lg mb-4">
+          <%= service.introHeading %>
+        </h2>
+        <p class="section-para">
+          <%= service.introText %>
+        </p>
+      </div>
+
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <h3 class="section-heading mb-2">
+          <%= service.solutionsHeading %>
+        </h3>
+        <p class="card-para"><%= service.solutionsSubheading %></p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <% service.solutions.forEach(function(sol) { %>
+          <article class="service-card-photo-box">
+            <img src="<%= sol.image %>" alt="<%= sol.imageAlt %>" class="service-card-photo" loading="lazy" referrerpolicy="no-referrer">
+            <div class="service-card-inner !mt-[-42px] !pt-6 !text-left !items-stretch">
+              <h4 class="section-heading-blue mb-2"><%= sol.title %></h4>
+              <p class="card-para mb-4 flex-1"><%= sol.summary %></p>
+              <ul class="space-y-1.5 font-['Lato',sans-serif] text-[14px] text-[#030c10] font-semibold border-t border-slate-100 pt-3">
+                <% sol.points.forEach(function(pt) { %>
+                  <li class="flex items-start gap-2">
+                    <i class="fas fa-check text-[#BD1E24] mt-1 text-xs shrink-0" aria-hidden="true"></i>
+                    <span><%= pt %></span>
+                  </li>
+                <% }); %>
+              </ul>
+            </div>
+          </article>
+        <% }); %>
+      </div>
+    </div>
+  </section>
+
+  <!-- What Is Included Split -->
+  <section class="py-16 bg-[#F8F9FA] border-y border-slate-200/70">
+    <div class="max-w-[1140px] mx-auto px-4 sm:px-6">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <div class="lg:col-span-6">
+          <div class="img-fallback-wrap rounded-lg shadow-md overflow-hidden h-[360px] sm:h-[420px]">
+            <img src="<%= service.detailImage %>" alt="<%= service.detailAlt %>" class="w-full h-full object-cover" loading="lazy" referrerpolicy="no-referrer">
+          </div>
+        </div>
+        <div class="lg:col-span-6 space-y-4">
+          <p class="eyebrow-label">WHAT IS INCLUDED</p>
+          <h2 class="section-h2-lg !text-[34px] !leading-[42px] md:!text-[38px] md:!leading-[46px]">
+            <%= service.whyUpgradeHeading %>
+          </h2>
+          <p class="card-para">
+            <%= service.whyUpgradeText %>
+          </p>
+          <ul class="space-y-2.5 pt-2 font-['Lato',sans-serif]">
+            <% service.includedItems.forEach(function(inc) { %>
+              <li class="flex items-start gap-2.5 text-[15.5px] text-[#030c10] font-medium">
+                <i class="fas fa-check-circle text-[#BD1E24] mt-1 shrink-0" aria-hidden="true"></i>
+                <span><%= inc %></span>
+              </li>
+            <% }); %>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ocean-Blue Why Choose Toko Rooter Band -->
+  <section class="ocean-band py-16 md:py-20">
+    <img src="/images/water-heater.jpg" alt="" class="ocean-band-bg" aria-hidden="true" loading="lazy" referrerpolicy="no-referrer">
+    <div class="relative z-10 max-w-[1140px] mx-auto px-4 sm:px-6">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-5 space-y-4">
+          <p class="eyebrow-label-white">WHY EDMONTON HOMEOWNERS CHOOSE US</p>
+          <h2 class="section-h2-lg-white">
+            Why Trust Toko Rooter for <%= service.name %>
+          </h2>
+          <p class="card-para-white">
+            <%= businessInfo.ownership %>. We serve <a href="/service-areas/edmonton/" class="underline font-bold">Edmonton</a>, <a href="/service-areas/st-albert/" class="underline font-bold">St. Albert</a>, and <a href="/service-areas/sherwood-park/" class="underline font-bold">Sherwood Park</a> 24/7 with honest diagnostics and clear pricing.
+          </p>
+          <div class="pt-2">
+            <a href="#service-inquiry" class="btn-crimson">Schedule <%= service.shortName %></a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 grid sm:grid-cols-2 gap-x-8 gap-y-8">
+          <% service.benefits.forEach(function(ben) { %>
+            <div class="flex items-start gap-4">
+              <i class="fas fa-check-circle text-white text-2xl mt-1 shrink-0" aria-hidden="true"></i>
+              <div>
+                <h3 class="section-heading-white mb-1.5"><%= ben.title %></h3>
+                <p class="card-para-white"><%= ben.text %></p>
+              </div>
+            </div>
+          <% }); %>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process / Working Steps -->
+  <section class="py-16 bg-white">
+    <div class="max-w-[1140px] mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <p class="eyebrow-label mb-3">HOW IT WORKS</p>
+        <h2 class="section-h2-lg">
+          Our <%= service.name %> Process
+        </h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <% service.processSteps.forEach(function(st) { %>
+          <div class="step-card">
+            <span class="step-ribbon"><%= st.step %></span>
+            <h3 class="section-heading mb-2.5 pt-1"><%= st.title %></h3>
+            <p class="card-para"><%= st.text %></p>
+          </div>
+        <% }); %>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <%- include('partials/testimonials', {
+    heading: 'Trusted by Edmonton Homeowners',
+    subheading: 'Read genuine 5-star reviews from Edmonton residents who called Toko Rooter.'
+  }) %>
+
+  <!-- Service-Specific FAQs -->
+  <section class="py-16 bg-white border-t border-slate-100">
+    <div class="max-w-[1000px] mx-auto px-4 sm:px-6">
+      <div class="text-center mb-10">
+        <p class="eyebrow-label mb-2">FREQUENTLY ASKED QUESTIONS</p>
+        <h2 class="section-h2-lg">
+          Common Questions About <%= service.name %>
+        </h2>
+      </div>
+
+      <div class="space-y-3 faq-group">
+        <% service.faqs.forEach(function(item, idx) { %>
+          <div class="faq-item">
+            <button
+              type="button"
+              class="faq-trigger"
+              aria-expanded="<%= idx === 0 ? 'true' : 'false' %>"
+              aria-controls="svc-faq-<%= idx %>"
+            >
+              <span><%= item.q %></span>
+              <i class="fas fa-chevron-down text-xs faq-chevron" aria-hidden="true"></i>
+            </button>
+            <div id="svc-faq-<%= idx %>" class="faq-panel <%= idx === 0 ? '' : 'hidden' %>">
+              <%= item.a %>
+            </div>
+          </div>
+        <% }); %>
+      </div>
+    </div>
+  </section>
+
+  <!-- Related Services Internal Linking -->
+  <section class="py-14 bg-[#F8F9FA] border-y border-slate-200/70">
+    <div class="max-w-[1140px] mx-auto px-4 sm:px-6">
+      <div class="text-center mb-10">
+        <p class="eyebrow-label mb-2">RELATED SERVICES</p>
+        <h2 class="section-h2-lg !text-[34px] !leading-[42px]">
+          More Edmonton Plumbing Services from Toko Rooter
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <% relatedServices.forEach(function(rel) { %>
+          <div class="bg-white border border-slate-200 rounded p-6 shadow-sm flex flex-col justify-between">
+            <div>
+              <h3 class="section-heading-blue mb-2"><%= rel.name %></h3>
+              <p class="card-para mb-4"><%= rel.heroSubtitle %></p>
+            </div>
+            <a href="<%= rel.url %>" class="font-['Raleway',sans-serif] inline-flex items-center gap-2 text-[15px] font-bold text-[#BD1E24] hover:underline">
+              <span>Explore <%= rel.shortName %></span>
+              <i class="fas fa-arrow-right text-xs" aria-hidden="true"></i>
+            </a>
+          </div>
+        <% }); %>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service-Specific Inquiry Form & CTA -->
+  <section id="service-inquiry" class="py-16 md:py-20 bg-white scroll-mt-24">
+    <div class="max-w-[1140px] mx-auto px-4 sm:px-6">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-5 space-y-5">
+          <p class="eyebrow-label">BOOK <%= service.name.toUpperCase() %></p>
+          <h2 class="section-h2-lg !text-[36px] !leading-[44px]">
+            Request Your <%= service.shortName %> Estimate in Edmonton
+          </h2>
+          <p class="card-para">
+            Need help with <%= service.name.toLowerCase() %> today? Submit your details below or call us directly at <%= businessInfo.phoneDisplay %> for 24/7 dispatch across Edmonton, St. Albert, and Sherwood Park.
+          </p>
+
+          <div class="bg-[#F8F9FA] border border-slate-200 rounded p-5 space-y-3 font-['Lato',sans-serif]">
+            <div class="flex items-center gap-3">
+              <i class="fas fa-phone-alt text-[#02668D]" aria-hidden="true"></i>
+              <a href="<%= businessInfo.phoneHref %>" class="font-['Raleway',sans-serif] font-bold text-[#030c10] hover:text-[#006B95] tabular-nums"><%= businessInfo.phone %></a>
+            </div>
+            <div class="flex items-center gap-3 text-[15px] text-[#595959]">
+              <i class="fas fa-clock text-[#02668D]" aria-hidden="true"></i>
+              <span><%= businessInfo.hours %> · <%= businessInfo.dispatchTime %></span>
+            </div>
+            <div class="flex items-center gap-3 text-[15px] text-[#595959]">
+              <i class="fas fa-map-marker-alt text-[#02668D]" aria-hidden="true"></i>
+              <span><%= businessInfo.serviceAreaSummary %></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 bg-white border border-slate-200 rounded-md p-6 sm:p-8 shadow-md">
+          <h3 class="section-heading mb-4">
+            <%= service.name %> Inquiry Form
+          </h3>
+          <form action="/booking" method="POST" data-validated-form class="space-y-4 font-['Lato',sans-serif]">
+            <input type="hidden" name="formType" value="Service Inquiry (<%= service.name %>)">
+            <input type="hidden" name="service" value="<%= service.formValue %>">
+            <input type="text" name="website_url" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
+
+            <div data-form-error class="hidden bg-red-50 border border-red-200 text-[#9C161B] text-sm font-medium p-3 rounded"></div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="svc-name" class="block text-xs font-bold text-[#030c10] mb-1.5">Full Name *</label>
+                <input id="svc-name" type="text" name="name" required placeholder="Your full name" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#02668D]">
+              </div>
+              <div>
+                <label for="svc-phone" class="block text-xs font-bold text-[#030c10] mb-1.5">Phone Number *</label>
+                <input id="svc-phone" type="tel" name="phone" required placeholder="(780) 000-0000" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#02668D]">
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="svc-email" class="block text-xs font-bold text-[#030c10] mb-1.5">Email Address *</label>
+                <input id="svc-email" type="email" name="email" required placeholder="you@example.com" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#02668D]">
+              </div>
+              <div>
+                <label for="svc-location" class="block text-xs font-bold text-[#030c10] mb-1.5">Location *</label>
+                <select id="svc-location" name="location" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] bg-white focus:outline-none focus:border-[#02668D]">
+                  <option value="Edmonton, AB">Edmonton, AB</option>
+                  <option value="St. Albert, AB">St. Albert, AB</option>
+                  <option value="Sherwood Park, AB">Sherwood Park, AB</option>
+                  <option value="Other Edmonton Region">Other Edmonton Region</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="svc-message" class="block text-xs font-bold text-[#030c10] mb-1.5">How Can We Help With <%= service.shortName %>? *</label>
+              <textarea id="svc-message" name="message" rows="4" required placeholder="Describe the symptom, location in your home, or preferred timing..." class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#02668D]"></textarea>
+            </div>
+
+            <button type="submit" class="btn-crimson w-full justify-center !py-3">
+              Submit <%= service.shortName %> Request
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<%- include('partials/footer', { footerTinted: false }) %>
+<%- include('partials/chatbot') %>
+</body>
+</html>

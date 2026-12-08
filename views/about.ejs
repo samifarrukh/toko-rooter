@@ -1,296 +1,221 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Toko Rooter |   Mississauga Elite Plumbers</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link
-  rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
-/>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,900;1,900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <style>
-    body { font-family: 'Plus Jakarta Sans', sans-serif; overflow-x: hidden; }
-    .serif { font-family: 'Playfair Display', serif; }
-    .glass { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(20px); border: 1px solid rgba(255, 255, 255, 0.4); }
-  </style>
-</head>
-<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-<body class="bg-[#f8fafc] text-[#0f172a]">
+<%- include('partials/head') %>
+<%- include('partials/navbar') %>
 
-  <%- include('partials/navbar') %>
+<main>
+  <!-- Hero Banner -->
+  <section class="hero-banner">
+    <img
+      src="<%= businessInfo.heroBackdrop %>"
+      alt="Toko Rooter plumbing craftsperson servicing residential piping in Edmonton"
+      class="hero-banner-bg"
+      referrerpolicy="no-referrer"
+    >
+    <div class="hero-banner-scrim"></div>
 
-  <!-- Header -->
-  <section class="max-w-[1500px] mx-auto px-4 py-4">
-    <div class="bg-slate-950 rounded-[4rem] py-32 px-10 text-center text-white relative overflow-hidden">
-      <div class="absolute inset-0 pointer-events-none">
-        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-purple-700 rounded-full blur-[200px] opacity-30"></div>
-      </div>
-      <div class="relative z-10 max-w-4xl mx-auto space-y-8">
-        <p class="text-purple-400 font-bold uppercase tracking-[0.4em] text-xs">Locally Canadian Owned</p>
-        <h1 class="text-6xl lg:text-8xl font-black tracking-tighter uppercase leading-none">Our Mission <br> & Values.</h1>
-        <p class="text-xl font-medium text-slate-400 max-w-2xl mx-auto leading-relaxed">
-          "Redefining plumbing service across  Mississauga through absolute integrity and expert care."
+    <div class="relative z-10 max-w-[1140px] mx-auto px-5 sm:px-8 pt-20 pb-28 md:pt-24 md:pb-36 text-center">
+      <div class="max-w-3xl mx-auto space-y-5">
+        <p class="eyebrow-label-white"><%= businessInfo.ownership %></p>
+        <h1 class="hero-h1">
+          About Toko Rooter
+        </h1>
+        <p class="hero-p">
+          Toko Rooter is locally Canadian owned and operated, serving Edmonton, St. Albert, and Sherwood Park 24/7 with honest quotes and dependable workmanship.
         </p>
       </div>
     </div>
+
+    <%- include('partials/wave-divider', { variant: 'hero' }) %>
   </section>
-   
-<section class="py-24 bg-[#f8fafc] overflow-hidden">
 
-  <div class="max-w-7xl mx-auto px-6">
+  <!-- Who We Are Split Section -->
+  <section class="py-20 md:py-28 bg-white">
+    <div class="max-w-[1140px] mx-auto px-5 sm:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+        <div class="lg:col-span-5">
+          <div class="img-fallback-wrap rounded-lg shadow-md overflow-hidden h-[360px] sm:h-[420px]">
+            <img
+              src="/images/about-edmonton-plumber.jpg"
+              alt="Experienced residential plumber inspecting copper and PEX lines in an Edmonton home"
+              class="w-full h-full object-cover"
+              referrerpolicy="no-referrer"
+            >
+          </div>
+        </div>
 
-    <div class="text-center mb-16">
-      <h2 class="text-5xl font-black text-slate-900">
-        Our Plumbing Work
-      </h2>
+        <div class="lg:col-span-7 space-y-4">
+          <p class="eyebrow-label">WHO WE ARE</p>
+          <h2 class="section-h2-lg">
+            Trusted Plumbing, Heating &amp; Drain Care in Edmonton
+          </h2>
+          <p class="section-para">
+            Founded with a vision to eliminate the stress of plumbing disasters, Toko Rooter provides elite plumbing, heating, and sewer drain services across Edmonton and surrounding areas.
+          </p>
+          <p class="card-para">
+            We are locally Canadian owned and operated—committed to serving our neighbours with honest quotes and no hidden surprises. Whether your home needs a leaking hot water tank removed and installed neatly, a backed-up sewer cleared with high-pressure and camera equipment, a bathroom vanity and toilet installed properly, or basement sump pump protection, we do the job carefully the first time.
+          </p>
+          <p class="card-para">
+            We proudly serve <a href="/service-areas/edmonton/" class="text-[#006B95] font-bold hover:underline">Edmonton</a>, <a href="/service-areas/st-albert/" class="text-[#006B95] font-bold hover:underline">St. Albert</a>, and <a href="/service-areas/sherwood-park/" class="text-[#006B95] font-bold hover:underline">Sherwood Park</a> 24 Hours / 7 Days a Week.
+          </p>
+        </div>
+      </div>
     </div>
+  </section>
 
-    <div class="swiper work-carousel">
-
-      <div class="swiper-wrapper">
-
-        <!-- Card 1 -->
-        <div class="swiper-slide">
-          <div class="bg-white p-3 rounded-[2rem] shadow-lg">
-
-            <img
-              src="/images/bathroom (1).jpg"
-              class="w-full h-[260px] object-cover rounded-[1.5rem]"
-            >
-
-          </div>
-        </div>
-
-        <!-- Card 2 -->
-        <div class="swiper-slide">
-          <div class="bg-white p-3 rounded-[2rem] shadow-lg">
-
-            <img
-              src="/images/home-tools1.jpg"
-              class="w-full h-[260px] object-cover rounded-[1.5rem]"
-            >
-
-          </div>
-        </div>
-
-        <!-- Card 3 -->
-        <div class="swiper-slide">
-          <div class="bg-white p-3 rounded-[2rem] shadow-lg">
-
-            <img
-              src="/images/home-tools2.jpg"
-              class="w-full h-[260px] object-cover rounded-[1.5rem]"
-            >
-
-          </div>
-        </div>
-
-    
-
- <!-- Card 5 -->
-        <div class="swiper-slide">
-          <div class="bg-white p-3 rounded-[2rem] shadow-lg">
-
-            <img
-              src="/images/pro1.jpg"
-              class="w-full h-[260px] object-cover rounded-[1.5rem]"
-            >
-
-          </div>
-        </div>
-
-         <!-- Card 6 -->
-        <div class="swiper-slide">
-          <div class="bg-white p-3 rounded-[2rem] shadow-lg">
-
-            <img
-              src="/images/pipe-inside2.jpg"
-              class="w-full h-[260px] object-cover rounded-[1.5rem]"
-            >
-
-          </div>
-        </div>
-
-         <!-- Card 7 -->
-        <div class="swiper-slide">
-          <div class="bg-white p-3 rounded-[2rem] shadow-lg">
-
-            <img
-              src="/images/pro2.jpg"
-              class="w-full h-[260px] object-cover rounded-[1.5rem]"
-            >
-
-          </div>
-        </div>
-
-              <!-- Card 7 -->
-        <div class="swiper-slide">
-          <div class="bg-white p-3 rounded-[2rem] shadow-lg">
-
-            <img
-              src="/images/project6.jpg"
-              class="w-full h-[260px] object-cover rounded-[1.5rem]"
-            >
-
-          </div>
-        </div>
-
-              <!-- Card 7 -->
-        <div class="swiper-slide">
-          <div class="bg-white p-3 rounded-[2rem] shadow-lg">
-
-            <img
-              src="/images/project9.jpg"
-              class="w-full h-[260px] object-cover rounded-[1.5rem]"
-            >
-
-          </div>
-        </div>
-
-        <div class="swiper-slide">
-          <div class="bg-white p-3 rounded-[2rem] shadow-lg">
-
-            <img
-              src="/images/service2.jpg"
-              class="w-full h-[260px] object-cover rounded-[1.5rem]"
-            >
-
-          </div>
-        </div>
-
-
-        <div class="swiper-slide">
-          <div class="bg-white p-3 rounded-[2rem] shadow-lg">
-
-            <img
-              src="/images/water-heater.jpg"
-              class="w-full h-[260px] object-cover rounded-[1.5rem]"
-            >
-
-          </div>
-        </div>
-
+  <!-- What We Stand For 3 Cards -->
+  <section class="py-16 bg-[#F8F9FA]">
+    <div class="max-w-[1140px] mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <p class="eyebrow-label mb-3">WHAT WE STAND FOR</p>
+        <h2 class="section-h2-lg mb-3">
+          Dedicated to Protecting Your Home
+        </h2>
+        <p class="section-para">
+          Our core values guide every emergency dispatch, hot water tank installation, and drain inspection.
+        </p>
       </div>
 
-    </div>
-
-  </div>
-
-</section>
-
-
-
-
-  <!-- Narrative Section -->
-  <section class="py-32 max-w-7xl mx-auto px-6">
-    <div class="grid lg:grid-cols-2 gap-24 items-center">
-      <div class="space-y-12">
-        <div class="space-y-6 text-center lg:text-left">
-          <h2 class="text-5xl font-extrabold text-slate-900 uppercase tracking-tighter leading-none">Innovation meets <br> Tradition.</h2>
-          <p class="text-lg text-slate-500 font-medium leading-relaxed">
-            Founded with a vision to eliminate the stress of plumbing disasters, Toko Rooter has evolved into a trusted choice for specialized repair and installation. We are locally owned and committed to serving our neighbours in Edmonton and surrounding communities.
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="triad-card">
+          <h3 class="section-heading mb-2.5">Respect First</h3>
+          <p class="card-para">
+            We treat every Edmonton home with care and courtesy—keeping work spaces protected and cleaning up thoroughly when the job is complete.
           </p>
         </div>
 
-        <div class="grid grid-cols-1 gap-6">
-          <div class="p-8 bg-white rounded-[2rem] border border-slate-100 flex items-start gap-6 hover:shadow-2xl transition-all duration-500">
-            <div class="w-16 h-16 bg-purple-50 rounded-2xl flex items-center justify-center text-purple-600 text-2xl shrink-0">
-              <i class="fas fa-check-circle"></i>
-            </div>
-            <div>
-              <h3 class="text-xl font-bold text-slate-900 uppercase tracking-tighter mb-2">Locally Owned</h3>
-              <p class="text-slate-500 font-medium text-sm">We take pride in being a Canadian owned small business directly serving the Edmonton metro area.</p>
-            </div>
-          </div>
-          <div class="p-8 bg-white rounded-[2rem] border border-slate-100 flex items-start gap-6 hover:shadow-2xl transition-all duration-500">
-            <div class="w-16 h-16 bg-purple-50 rounded-2xl flex items-center justify-center text-purple-600 text-2xl shrink-0">
-              <i class="fas fa-handshake"></i>
-            </div>
-            <div>
-              <h3 class="text-xl font-bold text-slate-900 uppercase tracking-tighter mb-2">Honest Pricing</h3>
-              <p class="text-slate-500 font-medium text-sm">Upfront quotes with no hidden surprises. We value your trust over everything else.</p>
-            </div>
-          </div>
+        <div class="triad-card">
+          <h3 class="section-heading mb-2.5">Honest Quotes</h3>
+          <p class="card-para">
+            We provide clear upfront quotes with no hidden surprises. We value your trust over everything else and explain practical repair options clearly.
+          </p>
         </div>
-      </div>
 
-      <div class="relative">
-        <div class="grid grid-cols-2 gap-6">
-          <img src="/images/home-tools2.jpg" class="rounded-[2.5rem] h-[500px] object-cover" alt="Plumbing Work">
-          <img src="/images/home-tools1.jpg" class="rounded-[2.5rem] h-[500px] object-cover mt-12 shadow-2xl" alt="Plumbing Work">
-        </div>
-        <div class="absolute bottom-10 right-10 glass p-8 rounded-[2rem] text-center w-56 border border-slate-100">
-          <p class="text-5xl font-extrabold text-purple-600">EDM.</p>
-          <p class="text-[10px] font-bold uppercase tracking-[0.3em] text-slate-800 mt-2">Serving Since day one</p>
+        <div class="triad-card">
+          <h3 class="section-heading mb-2.5">Careful Workmanship</h3>
+          <p class="card-para">
+            We take pride in neat copper and PEX piping, tight dry seals, pressure-tested joints, and reliable fixtures built for Alberta winters.
+          </p>
         </div>
       </div>
     </div>
   </section>
 
-  <%- include('partials/footer') %>
-  <%- include('partials/chatbot') %>
-  
-   <script>
-const aboutSwiper = new Swiper('.aboutSwiper', {
-  slidesPerView: 1,
-  spaceBetween: 30,
-  loop: true,
+  <!-- Ocean-Blue Why Choose Toko Rooter Band -->
+  <section class="ocean-band py-16 md:py-22">
+    <img src="/images/water-heater.jpg" alt="" class="ocean-band-bg" aria-hidden="true" loading="lazy" referrerpolicy="no-referrer">
+    <div class="relative z-10 max-w-[1140px] mx-auto px-4 sm:px-6">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <div class="lg:col-span-5 space-y-4">
+          <p class="eyebrow-label-white">WHY CHOOSE TOKO ROOTER</p>
+          <h2 class="section-h2-lg-white">
+            Edmonton Plumbers You Can Rely On Day or Night
+          </h2>
+          <p class="card-para-white">
+            When you call <%= businessInfo.phoneDisplay %>, you reach a responsive local team focused on fixing your plumbing issue safely, neatly, and at a fair price.
+          </p>
+        </div>
 
-  autoplay: {
-    delay: 3000,
-    disableOnInteraction: false,
-  },
+        <div class="lg:col-span-7 grid sm:grid-cols-2 gap-x-8 gap-y-8">
+          <div class="flex items-start gap-4">
+            <i class="far fa-flag text-white text-2xl mt-1 shrink-0" aria-hidden="true"></i>
+            <div>
+              <h3 class="section-heading-white mb-1.5">Locally Canadian Owned</h3>
+              <p class="card-para-white">
+                Committed to serving neighbours across Edmonton, St. Albert, and Sherwood Park with personal accountability.
+              </p>
+            </div>
+          </div>
 
-  breakpoints: {
-    640: {
-      slidesPerView: 1,
-    },
-    768: {
-      slidesPerView: 2,
-    },
-    1024: {
-      slidesPerView: 3,
-    },
-  },
-});  
+          <div class="flex items-start gap-4">
+            <i class="far fa-clock text-white text-2xl mt-1 shrink-0" aria-hidden="true"></i>
+            <div>
+              <h3 class="section-heading-white mb-1.5">24 Hours / 7 Days</h3>
+              <p class="card-para-white">
+                Round-the-clock dispatch ready for burst pipes, sewer backups, toilet overflows, and leaking tanks.
+              </p>
+            </div>
+          </div>
 
+          <div class="flex items-start gap-4">
+            <i class="fas fa-bolt text-white text-2xl mt-1 shrink-0" aria-hidden="true"></i>
+            <div>
+              <h3 class="section-heading-white mb-1.5">30–60 Minute Dispatch</h3>
+              <p class="card-para-white">
+                Fast emergency response across metro Edmonton to stop water damage before it spreads.
+              </p>
+            </div>
+          </div>
 
+          <div class="flex items-start gap-4">
+            <i class="far fa-check-circle text-white text-2xl mt-1 shrink-0" aria-hidden="true"></i>
+            <div>
+              <h3 class="section-heading-white mb-1.5">Reasonable Transparent Rates</h3>
+              <p class="card-para-white">
+                Clear explanations and straightforward pricing agreed upon before work starts.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-new Swiper(".work-carousel", {
+  <!-- Recent Work Photos -->
+  <section class="py-16 md:py-20 bg-white">
+    <div class="max-w-[1140px] mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <p class="eyebrow-label mb-3">OUR EQUIPMENT &amp; WORK</p>
+        <h2 class="section-h2-lg mb-3">
+          Recent Plumbing &amp; Drain Craftsmanship
+        </h2>
+        <p class="section-para">
+          A closer look at the hot water tanks, sewer inspection gear, drain rooters, and residential fixtures we service daily.
+        </p>
+      </div>
 
-  loop: true,
-  spaceBetween: 30,
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <figure class="bg-white border border-slate-200 rounded overflow-hidden shadow-sm">
+          <img src="/images/water-heater.jpg" alt="Residential hot water tank installation by Toko Rooter" class="w-full h-56 object-cover" loading="lazy" referrerpolicy="no-referrer">
+          <figcaption class="px-4 py-3 font-['Lato',sans-serif] text-sm font-semibold text-[#030c10]">Residential Hot Water Tank Installation</figcaption>
+        </figure>
+        <figure class="bg-white border border-slate-200 rounded overflow-hidden shadow-sm">
+          <img src="/images/pro1.jpg" alt="RIDGID SeeSnake drain inspection camera monitor" class="w-full h-56 object-cover" loading="lazy" referrerpolicy="no-referrer">
+          <figcaption class="px-4 py-3 font-['Lato',sans-serif] text-sm font-semibold text-[#030c10]">Video Drain &amp; Sewer Line Inspection</figcaption>
+        </figure>
+        <figure class="bg-white border border-slate-200 rounded overflow-hidden shadow-sm">
+          <img src="/images/service2.jpg" alt="High-pressure drain clearing and camera check" class="w-full h-56 object-cover" loading="lazy" referrerpolicy="no-referrer">
+          <figcaption class="px-4 py-3 font-['Lato',sans-serif] text-sm font-semibold text-[#030c10]">High-Pressure Drain &amp; Floor Drain Clearing</figcaption>
+        </figure>
+        <figure class="bg-white border border-slate-200 rounded overflow-hidden shadow-sm">
+          <img src="/images/project6.jpg" alt="Installed chrome kitchen faucet and basin" class="w-full h-56 object-cover" loading="lazy" referrerpolicy="no-referrer">
+          <figcaption class="px-4 py-3 font-['Lato',sans-serif] text-sm font-semibold text-[#030c10]">Kitchen Sink &amp; Faucet Installation</figcaption>
+        </figure>
+        <figure class="bg-white border border-slate-200 rounded overflow-hidden shadow-sm">
+          <img src="/images/bathroom-toilet.jpg" alt="Residential bathroom toilet and vanity plumbing" class="w-full h-56 object-cover" loading="lazy" referrerpolicy="no-referrer">
+          <figcaption class="px-4 py-3 font-['Lato',sans-serif] text-sm font-semibold text-[#030c10]">Toilet Replacement &amp; Bathroom Setup</figcaption>
+        </figure>
+        <figure class="bg-white border border-slate-200 rounded overflow-hidden shadow-sm">
+          <img src="/images/sump-pump-installation.jpg" alt="Basement sump pump system with PVC discharge and check valve" class="w-full h-56 object-cover" loading="lazy" referrerpolicy="no-referrer">
+          <figcaption class="px-4 py-3 font-['Lato',sans-serif] text-sm font-semibold text-[#030c10]">Basement Sump Pump Installation &amp; Testing</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
 
-  autoplay: {
-    delay: 2500,
-    disableOnInteraction: false,
-  },
+  <%- include('partials/testimonials', {
+    heading: 'Trusted by Homeowners Across Edmonton',
+    subheading: 'Our reputation is built one careful job at a time. Read real feedback from Edmonton customers.'
+  }) %>
 
-  breakpoints: {
+  <%- include('partials/cta-section', {
+    ctaHeading: 'Need a Dependable Plumber in Edmonton?',
+    ctaText: 'Do not let a minor leak or slow drain become a costly basement repair. Reach out to Toko Rooter 24/7 to book a service call or request a quote.',
+    ctaButtonText: 'Book Now',
+    ctaImage: '/images/home-tools1.jpg',
+    ctaImageAlt: 'Copper piping, brass valves, and pipe wrenches ready for Edmonton dispatch'
+  }) %>
+</main>
 
-    0: {
-      slidesPerView: 1,
-    },
-
-    768: {
-      slidesPerView: 2,
-    },
-
-    1024: {
-      slidesPerView: 3,
-    },
-
-  },
-
-});
-
-
-</script>
-
+<%- include('partials/footer', { footerTinted: false }) %>
+<%- include('partials/chatbot') %>
 </body>
 </html>

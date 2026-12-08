@@ -1,152 +1,291 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact Plumbing services and help | 24/7 Booking</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,900;1,900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <style>
-    body { font-family: 'Plus Jakarta Sans', sans-serif; overflow-x: hidden; }
-    .serif { font-family: 'Playfair Display', serif; }
-    .input-field { 
-      background: #f1f5f9; 
-      border: 2px solid transparent; 
-      border-radius: 1.5rem; 
-      padding: 1.25rem 1.75rem;
-      font-weight: 700;
-      color: #0f172a;
-      transition: all 0.3s ease;
-    }
-    .input-field:focus { 
-      border-color: #4f46e5; 
-      outline: none; 
-      background: white;
-      box-shadow: 0 10px 40px rgba(79, 70, 229, 0.1);
-    }
-  </style>
-</head>
-<body class="bg-[#f8fafc] text-[#0f172a]">
+<%- include('partials/head') %>
+<%- include('partials/navbar') %>
 
-  <%- include('partials/navbar') %>
+<main>
+  <!-- Hero Banner -->
+  <section class="hero-banner">
+    <img
+      src="<%= businessInfo.heroBackdrop %>"
+      alt="Contact Toko Rooter in Edmonton, Alberta"
+      class="hero-banner-bg"
+      referrerpolicy="no-referrer"
+    >
+    <div class="hero-banner-scrim"></div>
 
-  <!-- Header -->
-  <section class="max-w-[1500px] mx-auto px-4 py-4">
-    <div class="bg-slate-950 rounded-[4rem] py-32 px-10 text-center text-white relative overflow-hidden">
-      <div class="absolute inset-0 pointer-events-none">
-        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-purple-700 rounded-full blur-[200px] opacity-30"></div>
+    <div class="relative z-10 max-w-[1140px] mx-auto px-4 sm:px-6 pt-16 pb-24 md:pt-20 md:pb-28 text-center">
+      <div class="max-w-3xl mx-auto space-y-4">
+        <p class="eyebrow-label-white">24/7 DISPATCH · <%= businessInfo.serviceAreaSummary.toUpperCase() %></p>
+        <h1 class="hero-h1">
+          Contact Toko Rooter
+        </h1>
+        <p class="hero-p">
+          Call <%= businessInfo.phoneDisplay %> 24/7 for urgent leaks or submit a quote or general inquiry below.
+        </p>
       </div>
-      <div class="relative z-10 max-w-4xl mx-auto space-y-8">
-        <p class="text-purple-400 font-bold uppercase tracking-[0.4em] text-xs">Direct Access 24/7</p>
-        <h1 class="text-7xl lg:text-8xl font-black tracking-tighter uppercase leading-none">Book Your <br> Service.</h1>
+    </div>
+
+    <%- include('partials/wave-divider', { variant: 'hero' }) %>
+  </section>
+
+  <!-- Main Contact Split Section -->
+  <section class="py-14 md:py-18 bg-white">
+    <div class="max-w-[1140px] mx-auto px-4 sm:px-6">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+        <!-- Left Info + Map Column -->
+        <div class="lg:col-span-5 space-y-6">
+          <div class="space-y-3">
+            <p class="eyebrow-label">EDMONTON PLUMBING &amp; DRAIN DISPATCH</p>
+            <h2 class="section-h2-lg !text-[38px] !leading-[46px]">
+              Get In Touch With Us
+            </h2>
+            <p class="card-para">
+              Whether you have a plumbing question, need an estimate for a hot water tank or fixture install, or require urgent 24/7 dispatch, Toko Rooter is ready to help across Edmonton, St. Albert, and Sherwood Park.
+            </p>
+          </div>
+
+          <div class="space-y-4 pt-1 font-['Lato',sans-serif]">
+            <div class="flex items-start gap-3.5">
+              <i class="fas fa-phone-alt text-[#02668D] text-lg mt-1 shrink-0" aria-hidden="true"></i>
+              <div>
+                <p class="font-['Raleway',sans-serif] font-bold text-[#030c10] text-[16px]">24/7 Phone Line</p>
+                <a href="<%= businessInfo.phoneHref %>" class="text-[17px] font-bold text-[#006B95] hover:underline tabular-nums">
+                  <%= businessInfo.phone %>
+                </a>
+                <p class="text-[14px] text-[#595959] mt-0.5"><%= businessInfo.dispatchTime %> for urgent calls</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5">
+              <i class="fas fa-clock text-[#02668D] text-lg mt-1 shrink-0" aria-hidden="true"></i>
+              <div>
+                <p class="font-['Raleway',sans-serif] font-bold text-[#030c10] text-[16px]">Operating Hours</p>
+                <p class="text-[16px] text-[#595959]"><%= businessInfo.hours %></p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5">
+              <i class="fas fa-map-marker-alt text-[#02668D] text-lg mt-1 shrink-0" aria-hidden="true"></i>
+              <div>
+                <p class="font-['Raleway',sans-serif] font-bold text-[#030c10] text-[16px]">Areas We Serve</p>
+                <p class="text-[16px] text-[#595959]">
+                  <a href="/service-areas/edmonton/" class="text-[#006B95] hover:underline">Edmonton</a> ·
+                  <a href="/service-areas/st-albert/" class="text-[#006B95] hover:underline">St. Albert</a> ·
+                  <a href="/service-areas/sherwood-park/" class="text-[#006B95] hover:underline">Sherwood Park</a>
+                </p>
+              </div>
+            </div>
+
+            <% if (businessInfo.email) { %>
+              <div class="flex items-start gap-3.5">
+                <i class="fas fa-envelope text-[#02668D] text-lg mt-1 shrink-0" aria-hidden="true"></i>
+                <div>
+                  <p class="font-['Raleway',sans-serif] font-bold text-[#030c10] text-[16px]">Email</p>
+                  <a href="mailto:<%= businessInfo.email %>" class="text-[16px] font-semibold text-[#006B95] hover:underline"><%= businessInfo.email %></a>
+                </div>
+              </div>
+            <% } %>
+          </div>
+
+          <div class="rounded overflow-hidden border border-slate-200 shadow-sm h-[280px] bg-slate-100">
+            <iframe
+              title="Edmonton, Alberta Service Region Map"
+              src="<%= businessInfo.edmontonMapEmbed %>"
+              class="w-full h-full border-0"
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+            ></iframe>
+          </div>
+        </div>
+
+        <!-- Right Lead Generation Form Card -->
+        <div id="quote-form" class="lg:col-span-7 scroll-mt-24">
+          <div class="bg-white border border-slate-200 rounded-md shadow-lg p-6 sm:p-8 font-['Lato',sans-serif]">
+            <% if (success) { %>
+              <div class="mb-6 bg-emerald-50 border border-emerald-200 rounded p-4 flex items-start gap-3" role="status">
+                <i class="fas fa-check-circle text-emerald-600 text-lg mt-0.5 shrink-0" aria-hidden="true"></i>
+                <div>
+                  <p class="font-['Raleway',sans-serif] font-bold text-[#030c10] text-sm">Request Received</p>
+                  <p class="text-sm text-emerald-800 mt-0.5"><%= message %></p>
+                </div>
+              </div>
+            <% } %>
+
+            <% if (typeof errorMsg !== 'undefined' && errorMsg) { %>
+              <div class="mb-6 bg-red-50 border border-red-200 rounded p-4 flex items-start gap-3" role="alert">
+                <i class="fas fa-exclamation-circle text-[#BD1E24] text-lg mt-0.5 shrink-0" aria-hidden="true"></i>
+                <div>
+                  <p class="font-['Raleway',sans-serif] font-bold text-[#9C161B] text-sm">Please Check Your Submission</p>
+                  <p class="text-sm text-[#9C161B] mt-0.5"><%= errorMsg %></p>
+                </div>
+              </div>
+            <% } %>
+
+            <!-- Segmented Tabs -->
+            <div class="flex items-center gap-1 p-1 bg-slate-100 rounded mb-6" role="tablist" aria-label="Inquiry Form Type">
+              <button
+                type="button"
+                role="tab"
+                aria-selected="true"
+                data-form-tab="quote"
+                class="flex-1 py-2 px-3 rounded text-xs sm:text-sm font-['Raleway',sans-serif] font-bold bg-white text-[#1A232E] shadow-sm transition-colors"
+              >
+                Request a Quote / Book Service
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-form-tab="general"
+                class="flex-1 py-2 px-3 rounded text-xs sm:text-sm font-['Raleway',sans-serif] font-bold text-slate-600 hover:text-[#1A232E] transition-colors"
+              >
+                General Contact Message
+              </button>
+            </div>
+
+            <!-- Panel 1: Quote / Booking Form -->
+            <div data-form-panel="quote">
+              <form action="/booking" method="POST" enctype="multipart/form-data" data-validated-form class="space-y-4">
+                <input type="hidden" name="formType" value="Quote Request">
+                <input type="text" name="website_url" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
+
+                <div data-form-error class="hidden bg-red-50 border border-red-200 text-[#9C161B] text-sm font-medium p-3 rounded"></div>
+
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="q-name" class="block text-xs font-bold text-[#030c10] mb-1.5">Full Name *</label>
+                    <input id="q-name" type="text" name="name" required placeholder="Your full name" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#02668D]">
+                  </div>
+                  <div>
+                    <label for="q-phone" class="block text-xs font-bold text-[#030c10] mb-1.5">Phone Number *</label>
+                    <input id="q-phone" type="tel" name="phone" required placeholder="(780) 000-0000" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#02668D]">
+                  </div>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="q-email" class="block text-xs font-bold text-[#030c10] mb-1.5">Email Address *</label>
+                    <input id="q-email" type="email" name="email" required placeholder="you@example.com" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#02668D]">
+                  </div>
+                  <div>
+                    <label for="q-location" class="block text-xs font-bold text-[#030c10] mb-1.5">City / Community *</label>
+                    <select id="q-location" name="location" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] bg-white focus:outline-none focus:border-[#02668D]">
+                      <option value="Edmonton, AB" <%= selectedLocation === 'Edmonton, AB' ? 'selected' : '' %>>Edmonton, AB</option>
+                      <option value="St. Albert, AB" <%= selectedLocation === 'St. Albert, AB' ? 'selected' : '' %>>St. Albert, AB</option>
+                      <option value="Sherwood Park, AB" <%= selectedLocation === 'Sherwood Park, AB' ? 'selected' : '' %>>Sherwood Park, AB</option>
+                      <option value="Other Edmonton Region" <%= selectedLocation === 'Other Edmonton Region' ? 'selected' : '' %>>Other Edmonton Area</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="q-service" class="block text-xs font-bold text-[#030c10] mb-1.5">Service Needed *</label>
+                    <select id="q-service" name="service" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] bg-white focus:outline-none focus:border-[#02668D]">
+                      <% const serviceOptions = [
+                        'Plumbing Repair',
+                        'Hot Water Tank',
+                        'Drain & Sewer',
+                        'Toilet Install/Repair',
+                        'Kitchen/Sink/Faucet',
+                        'Sump Pump Service',
+                        '24/7 Emergency Plumbing'
+                      ]; %>
+                      <% serviceOptions.forEach(function(opt) { %>
+                        <option value="<%= opt %>" <%= selectedService === opt ? 'selected' : '' %>><%= opt %></option>
+                      <% }); %>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="q-date" class="block text-xs font-bold text-[#030c10] mb-1.5">Preferred Assessment Date</label>
+                    <input id="q-date" type="date" name="preferredDate" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#02668D]">
+                  </div>
+                </div>
+
+                <div>
+                  <span class="block text-xs font-bold text-[#030c10] mb-1.5">Preferred Arrival Window</span>
+                  <div class="flex flex-wrap gap-4 text-sm text-[#595959]">
+                    <label class="inline-flex items-center gap-2 cursor-pointer">
+                      <input type="radio" name="arrivalWindow" value="Anytime / ASAP" checked class="accent-[#02668D]">
+                      <span>ASAP / Flexible</span>
+                    </label>
+                    <label class="inline-flex items-center gap-2 cursor-pointer">
+                      <input type="radio" name="arrivalWindow" value="Morning" class="accent-[#02668D]">
+                      <span>Morning</span>
+                    </label>
+                    <label class="inline-flex items-center gap-2 cursor-pointer">
+                      <input type="radio" name="arrivalWindow" value="Afternoon" class="accent-[#02668D]">
+                      <span>Afternoon</span>
+                    </label>
+                    <label class="inline-flex items-center gap-2 cursor-pointer">
+                      <input type="radio" name="arrivalWindow" value="Evening" class="accent-[#02668D]">
+                      <span>Evening</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="q-message" class="block text-xs font-bold text-[#030c10] mb-1.5">Project Details &amp; Symptoms *</label>
+                  <textarea id="q-message" name="message" rows="4" required placeholder="Tell us what is happening (e.g., leaking hot water tank base, slow main floor drain, new faucet install)..." class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#02668D]"></textarea>
+                </div>
+
+                <div>
+                  <label for="q-photos" class="block text-xs font-bold text-[#030c10] mb-1.5">Upload Photos of Issue (Optional)</label>
+                  <div class="border border-dashed border-slate-300 rounded bg-[#F8F9FA] p-3.5 text-center">
+                    <input id="q-photos" type="file" name="photos" accept="image/jpeg,image/png,image/webp" multiple data-photo-input class="block w-full text-xs text-slate-600 file:mr-3 file:py-1.5 file:px-3 file:rounded file:border-0 file:text-xs file:font-bold file:bg-[#02668D] file:text-white hover:file:bg-[#005273] cursor-pointer">
+                    <p data-photo-status class="text-xs text-[#595959] mt-2">Optional: Attach up to 5 photos (JPG, PNG, WebP, max 3 MB each)</p>
+                  </div>
+                </div>
+
+                <button type="submit" class="btn-crimson w-full justify-center !py-3">
+                  Submit Quote &amp; Service Request
+                </button>
+              </form>
+            </div>
+
+            <!-- Panel 2: General Contact Form -->
+            <div data-form-panel="general" class="hidden">
+              <form action="/booking" method="POST" data-validated-form class="space-y-4">
+                <input type="hidden" name="formType" value="General Contact">
+                <input type="hidden" name="service" value="General Inquiry">
+                <input type="hidden" name="location" value="Edmonton, AB">
+                <input type="text" name="website_url" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
+
+                <div data-form-error class="hidden bg-red-50 border border-red-200 text-[#9C161B] text-sm font-medium p-3 rounded"></div>
+
+                <div>
+                  <label for="c-name" class="block text-xs font-bold text-[#030c10] mb-1.5">Full Name *</label>
+                  <input id="c-name" type="text" name="name" required placeholder="Your full name" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#02668D]">
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="c-phone" class="block text-xs font-bold text-[#030c10] mb-1.5">Phone Number *</label>
+                    <input id="c-phone" type="tel" name="phone" required placeholder="(780) 000-0000" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#02668D]">
+                  </div>
+                  <div>
+                    <label for="c-email" class="block text-xs font-bold text-[#030c10] mb-1.5">Email Address *</label>
+                    <input id="c-email" type="email" name="email" required placeholder="you@example.com" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#02668D]">
+                  </div>
+                </div>
+
+                <div>
+                  <label for="c-message" class="block text-xs font-bold text-[#030c10] mb-1.5">Message *</label>
+                  <textarea id="c-message" name="message" rows="5" required placeholder="How can our Edmonton plumbing team help you?" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#02668D]"></textarea>
+                </div>
+
+                <button type="submit" class="btn-crimson w-full justify-center !py-3">
+                  Send Message
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
+</main>
 
-  <!-- Contact Form & Info -->
-  <section class="py-32 max-w-7xl mx-auto px-6">
-    <div class="grid lg:grid-cols-5 gap-24">
-      
-      <div class="lg:col-span-3 space-y-16">
-        <% if (success) { %>
-          <div class="bg-emerald-50 border-2 border-emerald-500/20 p-10 rounded-[2.5rem] flex items-center gap-8 animate-bounce">
-            <div class="w-16 h-16 bg-emerald-500 rounded-full flex items-center justify-center text-white text-2xl">
-              <i class="fas fa-check"></i>
-            </div>
-            <div>
-              <p class="text-2xl font-extrabold text-slate-900 uppercase tracking-tighter">Message Received.</p>
-              <p class="text-emerald-700 font-bold"><%= message %></p>
-            </div>
-          </div>
-        <% } %>
-
-        <div class="space-y-6">
-          <h2 class="text-5xl font-extrabold text-slate-900 uppercase tracking-tighter leading-none">Instant Booking.</h2>
-          <p class="text-lg text-slate-500 font-medium">Locally owned. We respond to emergency inquiries within 30-60 minutes. Trusted by homeowners across Edmonton.</p>
-        </div>
-
-        <form action="/booking" method="POST" class="grid grid-cols-1 md:grid-cols-2 gap-8">
-          <div class="space-y-3">
-            <label class="text-[10px] font-bold uppercase tracking-[0.2em] text-slate-400 ml-6">Full Identity</label>
-            <input type="text" name="name" placeholder="Name" class="w-full input-field" required>
-          </div>
-          <div class="space-y-3">
-            <label class="text-[10px] font-bold uppercase tracking-[0.2em] text-slate-400 ml-6">Digital Address</label>
-            <input type="email" name="email" placeholder="Email" class="w-full input-field" required>
-          </div>
-          <div class="space-y-3">
-            <label class="text-[10px] font-bold uppercase tracking-[0.2em] text-slate-400 ml-6">Direct Line</label>
-            <input type="tel" name="phone" placeholder="+1 780-000-0000" class="w-full input-field" required>
-          </div>
-          <div class="space-y-3">
-            <label class="text-[10px] font-bold uppercase tracking-[0.2em] text-slate-400 ml-6">Requirement</label>
-            <select name="service" class="w-full input-field appearance-none">
-              <option>Plumbing Repair</option>
-              <option>Hot Water Tank</option>
-              <option>Drain & Sewer</option>
-              <option>Toilet Install/Repair</option>
-              <option>Kitchen/Sink/Faucet</option>
-              <option>Sump Pump Service</option>
-            </select>
-          </div>
-          <div class="md:col-span-2 space-y-3">
-            <label class="text-[10px] font-bold uppercase tracking-[0.2em] text-slate-400 ml-6">Details</label>
-            <textarea name="message" rows="6" placeholder="How can we help?" class="w-full input-field resize-none" required></textarea>
-          </div>
-          <div class="md:col-span-2 pt-4">
-            <button type="submit" class="w-full bg-slate-950 text-white py-8 rounded-[2rem] font-bold text-2xl hover:bg-purple-600 transition-all shadow-2xl flex items-center justify-center gap-6 group uppercase">
-              SUBMIT SERVICE REQUEST
-              <i class="fas fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
-            </button>
-          </div>
-        </form>
-      </div>
-
-      <div class="lg:col-span-2 space-y-12">
-        <div class="bg-white p-12 rounded-[3.5rem] shadow-2xl border border-slate-100 space-y-12 relative overflow-hidden">
-          <div class="absolute -top-10 -right-10 w-48 h-48 bg-purple-50 rounded-full blur-3xl opacity-50"></div>
-          
-          <div class="relative z-10 space-y-12">
-            <h3 class="text-3xl font-extrabold text-slate-950 uppercase tracking-tighter">Direct Lines</h3>
-            
-            <div class="space-y-10">
-              <div class="flex items-start gap-6 group">
-                <div class="w-14 h-14 bg-purple-50 rounded-2xl flex items-center justify-center text-purple-600 shrink-0 group-hover:bg-purple-600 group-hover:text-white transition-all duration-500">
-                  <i class="fas fa-phone-alt"></i>
-                </div>
-                <div>
-                  <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1">Emergency 24/7</p>
-                  <p class="text-2xl font-bold text-slate-950 tracking-tighter">+1 647-713-5985</p>
-                </div>
-              </div>
-              
-              <div class="flex items-start gap-6 group">
-                <div class="w-14 h-14 bg-purple-50 rounded-2xl flex items-center justify-center text-purple-600 shrink-0 group-hover:bg-purple-600 group-hover:text-white transition-all duration-500">
-                  <i class="fas fa-envelope"></i>
-                </div>
-                <div>
-                  <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1">Contact Email</p>
-                  <p class="text-2xl font-bold text-slate-950 tracking-tighter">info@.ca</p>
-                </div>
-              </div>
-            </div>
-
-            <div class="pt-10">
-              <div class="w-full h-[400px] rounded-[3rem] overflow-hidden border-4 border-slate-50 ring-1 ring-slate-100">
-              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d110471.38047003507!2d-79.86613030273442!3d43.5588354!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882b4115e14378e7%3A0xb694aa9d0a61ce00!2sPlumbing%20services%20and%20help!5e1!3m2!1sen!2s!4v1784660680580!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <%- include('partials/footer') %>
-  <%- include('partials/chatbot') %>
-
+<%- include('partials/footer', { footerTinted: false }) %>
+<%- include('partials/chatbot') %>
 </body>
 </html>

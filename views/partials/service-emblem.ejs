@@ -1,0 +1,55 @@
+<% const label = typeof badgeLabel !== 'undefined' && badgeLabel ? badgeLabel : ''; %>
+<div class="flex flex-col items-center mb-3" aria-hidden="true">
+  <% if (iconKey === 'flame') { %>
+    <svg viewBox="0 0 110 92" class="w-24 h-20">
+      <path d="M55 6 C55 6 24 41 24 62 C24 79 38 90 55 90 C72 90 86 79 86 62 C86 41 55 6 55 6 Z" fill="#A3DEF9" stroke="#030c10" stroke-width="2.5"/>
+      <rect x="41" y="34" width="28" height="40" rx="4" fill="#FFFFFF" stroke="#030c10" stroke-width="2.2"/>
+      <line x1="41" y1="43" x2="69" y2="43" stroke="#030c10" stroke-width="1.8"/>
+      <circle cx="55" cy="59" r="6" fill="#BD1E24"/>
+      <path d="M55 54 C57 57 58 59 55 63 C52 59 53 57 55 54 Z" fill="#FFFFFF"/>
+    </svg>
+  <% } else if (iconKey === 'waves') { %>
+    <svg viewBox="0 0 110 92" class="w-24 h-20">
+      <path d="M55 6 C55 6 24 41 24 62 C24 79 38 90 55 90 C72 90 86 79 86 62 C86 41 55 6 55 6 Z" fill="#A3DEF9" stroke="#030c10" stroke-width="2.5"/>
+      <circle cx="55" cy="56" r="17" fill="#FFFFFF" stroke="#030c10" stroke-width="2.2"/>
+      <circle cx="55" cy="56" r="12" fill="#1BA8DE" stroke="#030c10" stroke-width="1.5"/>
+      <path d="M47 56 L63 56 M55 48 L55 64" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M62 42 L78 28" stroke="#030c10" stroke-width="4" stroke-linecap="round"/>
+    </svg>
+  <% } else if (iconKey === 'droplet') { %>
+    <svg viewBox="0 0 110 92" class="w-24 h-20">
+      <path d="M55 6 C55 6 24 41 24 62 C24 79 38 90 55 90 C72 90 86 79 86 62 C86 41 55 6 55 6 Z" fill="#A3DEF9" stroke="#030c10" stroke-width="2.5"/>
+      <rect x="42" y="32" width="16" height="19" rx="2" fill="#FFFFFF" stroke="#030c10" stroke-width="2"/>
+      <path d="M40 51 L70 51 C70 61 63 68 55 68 C47 68 42 61 40 51 Z" fill="#FFFFFF" stroke="#030c10" stroke-width="2"/>
+      <rect x="47" y="68" width="16" height="8" rx="1" fill="#007BA5" stroke="#030c10" stroke-width="1.8"/>
+    </svg>
+  <% } else if (iconKey === 'faucet') { %>
+    <svg viewBox="0 0 110 92" class="w-24 h-20">
+      <path d="M55 6 C55 6 24 41 24 62 C24 79 38 90 55 90 C72 90 86 79 86 62 C86 41 55 6 55 6 Z" fill="#A3DEF9" stroke="#030c10" stroke-width="2.5"/>
+      <path d="M40 66 L40 44 C40 35 62 35 62 47 L62 52" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+      <path d="M40 66 L40 44 C40 35 62 35 62 47 L62 52" fill="none" stroke="#030c10" stroke-width="2.2" stroke-linecap="round"/>
+      <rect x="33" y="64" width="38" height="6" rx="2" fill="#007BA5" stroke="#030c10" stroke-width="1.8"/>
+      <circle cx="62" cy="60" r="3" fill="#BD1E24"/>
+    </svg>
+  <% } else if (iconKey === 'shield') { %>
+    <svg viewBox="0 0 110 92" class="w-24 h-20">
+      <path d="M55 6 C55 6 24 41 24 62 C24 79 38 90 55 90 C72 90 86 79 86 62 C86 41 55 6 55 6 Z" fill="#A3DEF9" stroke="#030c10" stroke-width="2.5"/>
+      <rect x="41" y="44" width="28" height="28" rx="3" fill="#FFFFFF" stroke="#030c10" stroke-width="2.2"/>
+      <path d="M55 44 L55 27 L67 27" fill="none" stroke="#030c10" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M44 62 L66 62" stroke="#1BA8DE" stroke-width="3"/>
+    </svg>
+  <% } else { %>
+    <svg viewBox="0 0 110 92" class="w-24 h-20">
+      <path d="M55 6 C55 6 24 41 24 62 C24 79 38 90 55 90 C72 90 86 79 86 62 C86 41 55 6 55 6 Z" fill="#A3DEF9" stroke="#030c10" stroke-width="2.5"/>
+      <rect x="33" y="45" width="44" height="12" rx="2" fill="#FFFFFF" stroke="#030c10" stroke-width="2.2"/>
+      <line x1="43" y1="43" x2="43" y2="59" stroke="#030c10" stroke-width="2.5"/>
+      <line x1="67" y1="43" x2="67" y2="59" stroke="#030c10" stroke-width="2.5"/>
+      <path d="M51 64 C51 64 47 70 51 73 C55 76 59 70 55 64 Z" fill="#007BA5"/>
+    </svg>
+  <% } %>
+  <% if (label) { %>
+    <span class="-mt-2 px-2 py-0.5 bg-[#BD1E24] text-white font-['Raleway',sans-serif] text-[10px] font-extrabold tracking-wider uppercase rounded-sm shadow-sm">
+      <%= label %>
+    </span>
+  <% } %>
+</div>

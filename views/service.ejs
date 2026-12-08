@@ -1,90 +1,202 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Our Services | ROOTER KING Plumbing Services</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    body { font-family: 'Plus Jakarta Sans', sans-serif; }
-    .bg-gradient-valvoro { background: linear-gradient(135deg, #0f4392 0%, #1e3a8a 100%); }
-    .rounded-valvoro { border-radius: 3.5rem; }
-  </style>
-</head>
-<body class="bg-[#f8fafc] text-[#0f172a]">
+<%- include('partials/head') %>
+<%- include('partials/navbar') %>
 
-  <%- include('partials/navbar') %>
+<main>
+  <!-- Hero Banner -->
+  <section class="hero-banner">
+    <img
+      src="<%= businessInfo.heroBackdrop %>"
+      alt="Toko Rooter plumbing, hot water tank, and drain services in Edmonton"
+      class="hero-banner-bg"
+      referrerpolicy="no-referrer"
+    >
+    <div class="hero-banner-scrim"></div>
 
-  <!-- Hero Header -->
- <section class="max-w-[1500px] mx-auto px-4 py-4">
-    <div class="bg-slate-950 rounded-[4rem] py-32 px-10 text-center text-white relative overflow-hidden">
-      <div class="absolute inset-0 pointer-events-none">
-        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-purple-700 rounded-full blur-[200px] opacity-30"></div>
+    <div class="relative z-10 max-w-[1140px] mx-auto px-5 sm:px-8 pt-20 pb-32 md:pt-24 md:pb-40 text-center">
+      <div class="max-w-3xl mx-auto space-y-5">
+        <p class="eyebrow-label-white">EDMONTON · ST. ALBERT · SHERWOOD PARK</p>
+        <h1 class="hero-h1">
+          Plumbing, Heating &amp; Drain Services in Edmonton
+        </h1>
+        <p class="hero-p">
+          Comprehensive residential and commercial plumbing solutions—from leak repair and hot water tanks to drain clearing, toilets, kitchen faucets, and sump pumps.
+        </p>
       </div>
-      <div class="relative z-10 max-w-4xl mx-auto space-y-8">
-        <p class="text-purple-400 font-bold uppercase tracking-[0.4em] text-xs">Locally Owned & Operated</p>
-        <h1 class="text-7xl lg:text-8xl font-black tracking-tighter uppercase leading-none">Plumbing <br> Excellence.</h1>
+    </div>
+
+    <%- include('partials/wave-divider', { variant: 'hero' }) %>
+  </section>
+
+  <!-- Overlapping 3 Triad Cards -->
+  <section class="overlap-cards-wrap max-w-[1140px] mx-auto px-5 sm:px-8 pb-16 sm:pb-20">
+    <div class="grid md:grid-cols-3 gap-7 lg:gap-8">
+      <div class="triad-card">
+        <h2 class="section-heading mb-2.5">Cold Showers &amp; Tank Leaks</h2>
+        <p class="card-para">
+          Running out of hot water or spotting moisture around your tank base points to failing components or tank corrosion.
+        </p>
+      </div>
+      <div class="triad-card">
+        <h2 class="section-heading mb-2.5">Slow or Backed-Up Drains</h2>
+        <p class="card-para">
+          Gurgling drains and basement floor backups signal grease or root blockages that need mechanical clearing and camera checks.
+        </p>
+      </div>
+      <div class="triad-card">
+        <h2 class="section-heading mb-2.5">Leaks &amp; Fixture Failures</h2>
+        <p class="card-para">
+          Seized shutoff valves, overflowing toilets, and failed sump pumps need quick, reliable repair to keep your home dry.
+        </p>
       </div>
     </div>
   </section>
 
-  <!-- Service List Section -->
-  <section class="py-24 max-w-7xl mx-auto px-6">
-    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-      <% services.forEach(service => { %>
-        <div class="group bg-white rounded-[3rem] p-4 border border-slate-100 shadow-sm hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 flex flex-col h-full">
-           <div class="relative h-64 overflow-hidden rounded-[2.5rem] mb-8">
-              <img src="<%= service.image %>" alt="<%= service.title %>" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
-             
-           </div>
-           
-           <div class="px-6 pb-8 flex-1 flex flex-col space-y-4">
-              <h3 class="text-2xl font-black text-[#0f172a] uppercase tracking-tighter"><%= service.title %></h3>
-              <p class="text-slate-500 font-medium leading-relaxed mb-6 flex-1"><%= service.description %></p>
-              
-              <ul class="space-y-3 mb-8">
-                <% (service.features || []).slice(0, 3).forEach(feature => { %>
-                    <li class="flex items-center gap-3 font-bold text-slate-700 text-sm">
-                       <div class="w-5 h-5 bg-blue-50 text-[#0f4392] rounded flex items-center justify-center">
-                          <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>
-                       </div>
-                       <%= feature %>
-                    </li>
-                 <% }) %>
+  <!-- Alternating Left/Right Detailed Service Showcases -->
+  <section class="pt-6 pb-20 sm:pt-10 sm:pb-24 lg:pt-12 lg:pb-28 bg-white">
+    <div class="max-w-[1140px] mx-auto px-5 sm:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <p class="eyebrow-label mb-3">OUR EXPERTISE</p>
+        <h2 class="section-h2-lg mb-4">
+          Complete Plumbing Solutions for Edmonton Homes
+        </h2>
+        <p class="section-para">
+          Explore each of our specialized services below—every service has its own dedicated page with details, process steps, and FAQs.
+        </p>
+      </div>
+
+      <div class="space-y-16 md:space-y-20">
+        <% services.forEach(function(svc, idx) { const reverse = idx % 2 === 1; %>
+          <article class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center <%= idx > 0 ? 'pt-12 border-t border-slate-100' : '' %>">
+            <div class="lg:col-span-6 <%= reverse ? 'lg:order-2' : '' %>">
+              <div class="img-fallback-wrap rounded-lg shadow-md overflow-hidden h-[340px] sm:h-[400px]">
+                <img
+                  src="<%= svc.cardImage %>"
+                  alt="<%= svc.cardAlt %>"
+                  class="w-full h-full object-cover"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                >
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 space-y-4 <%= reverse ? 'lg:order-1' : '' %>">
+              <p class="eyebrow-label"><%= svc.introEyebrow %></p>
+              <h3 class="section-h2-lg !text-[34px] !leading-[42px] md:!text-[38px] md:!leading-[46px]">
+                <%= svc.name %> Edmonton
+              </h3>
+              <p class="card-para">
+                <%= svc.introText %>
+              </p>
+
+              <ul class="space-y-2 pt-1 font-['Lato',sans-serif]">
+                <% svc.includedItems.slice(0, 5).forEach(function(pt) { %>
+                  <li class="flex items-start gap-2.5 text-[15.5px] text-[#030c10] font-medium">
+                    <i class="fas fa-check-circle text-[#BD1E24] mt-1 shrink-0" aria-hidden="true"></i>
+                    <span><%= pt %></span>
+                  </li>
+                <% }); %>
               </ul>
 
-              <a href="/contact" class="flex items-center justify-between bg-slate-50 group-hover:bg-[#22d3ee] group-hover:text-[#0f172a] p-4 rounded-2xl transition-all font-black uppercase text-sm">
-                 <span>Enquire Now</span>
-                 <div class="bg-white/50 rounded-full p-1 group-hover:bg-[#0f4392] group-hover:text-white transition-all">
-                    <svg class="w-4 h-4 rotate-[-45deg]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                 </div>
+              <div class="pt-3 flex flex-wrap items-center gap-4">
+                <a href="/services/<%= svc.slug %>/" class="btn-crimson">
+                  Learn More About <%= svc.shortName %>
+                </a>
+                <a href="/contact/?service=<%= encodeURIComponent(svc.formValue) %>#quote-form" class="font-['Raleway',sans-serif] text-[15px] font-bold text-[#006B95] hover:underline px-2 py-1">
+                  Request a Quote →
+                </a>
+              </div>
+            </div>
+          </article>
+        <% }); %>
+
+        <!-- Dedicated 24/7 Emergency Plumbing Row -->
+        <article class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center pt-12 border-t border-slate-100">
+          <div class="lg:col-span-6 lg:order-1">
+            <div class="img-fallback-wrap rounded-lg shadow-md overflow-hidden h-[340px] sm:h-[400px]">
+              <img
+                src="/images/emergency-plumbing-repair.jpg"
+                alt="24/7 Emergency plumber repairing copper shutoff valve in Edmonton"
+                class="w-full h-full object-cover"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              >
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 space-y-4 lg:order-2">
+            <p class="eyebrow-label">FAST RESPONSE 24/7</p>
+            <h3 class="section-h2-lg !text-[34px] !leading-[42px] md:!text-[38px] md:!leading-[46px]">
+              24/7 Emergency Plumbing
+            </h3>
+            <p class="card-para">
+              Burst pipes, flooded basements, and main sewer backups do not wait for regular office hours. Toko Rooter answers the phone 24/7 at <%= businessInfo.phoneDisplay %> with a <%= businessInfo.dispatchTime %> target across metro Edmonton.
+            </p>
+            <ul class="space-y-2 pt-1 font-['Lato',sans-serif]">
+              <li class="flex items-start gap-2.5 text-[15.5px] text-[#030c10] font-medium"><i class="fas fa-check-circle text-[#BD1E24] mt-1 shrink-0" aria-hidden="true"></i><span>24 Hours / 7 Days a Week live dispatch</span></li>
+              <li class="flex items-start gap-2.5 text-[15.5px] text-[#030c10] font-medium"><i class="fas fa-check-circle text-[#BD1E24] mt-1 shrink-0" aria-hidden="true"></i><span>Phone guidance to shut off your main water valve right away</span></li>
+              <li class="flex items-start gap-2.5 text-[15.5px] text-[#030c10] font-medium"><i class="fas fa-check-circle text-[#BD1E24] mt-1 shrink-0" aria-hidden="true"></i><span>Immediate response for burst pipes, sewer backups &amp; failed sump pumps</span></li>
+            </ul>
+            <div class="pt-3 flex flex-wrap items-center gap-4">
+              <a href="/emergency-plumbing/" class="btn-crimson">
+                View Emergency Plumbing
               </a>
-           </div>
-        </div>
-      <% }) %>
+              <a href="<%= businessInfo.phoneHref %>" class="font-['Raleway',sans-serif] text-[15px] font-bold text-[#006B95] hover:underline tabular-nums px-2 py-1">
+                Call <%= businessInfo.phoneDisplay %> →
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
     </div>
   </section>
 
-  <!-- CTA Banner -->
-  <section class="pb-24 px-6 max-w-7xl mx-auto">
-     <div class="bg-indigo-950  rounded-[3.5rem] p-12 lg:p-20 text-center text-white relative overflow-hidden">
-        <div class="absolute top-0 right-0 w-96 h-96 bg-cyan-400 rounded-full bg-indigo-700 rounded-full blur-[200px] opacity-20 -mr-20 -mt-20"></div>
-        <div class="relative z-10 max-w-3xl mx-auto">
-           <h2 class="text-4xl lg:text-6xl font-black uppercase tracking-tighter mb-8 leading-none">Don't See What You Need?</h2>
-           <p class="text-xl font-medium opacity-80 mb-10 leading-relaxed">
-             Our expertise spans across all specialty plumbing tasks. Contact us for a custom quote on your unique project.
-           </p>
-           <a href="/contact" class="bg-[#22d3ee] text-[#0f172a] px-12 py-6 rounded-full font-black text-xl hover:bg-white transition-all inline-block shadow-2xl">
-             Contact Specialist
-           </a>
+  <!-- Simple 3-Step Process -->
+  <section class="py-16 bg-[#F8F9FA] border-t border-slate-200/70">
+    <div class="max-w-[1140px] mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <p class="eyebrow-label mb-3">SIMPLE PROCESS</p>
+        <h2 class="section-h2-lg">
+          Getting the Plumbing Help You Need
+        </h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="step-card">
+          <span class="step-ribbon">STEP 1</span>
+          <i class="fas fa-phone-alt text-[#165E84] text-2xl mb-4 block" aria-hidden="true"></i>
+          <h3 class="section-heading mb-2.5">Request a Service</h3>
+          <p class="card-para">Call <%= businessInfo.phoneDisplay %> or complete our online quote form with your service type and location.</p>
         </div>
-     </div>
+        <div class="step-card">
+          <span class="step-ribbon">STEP 2</span>
+          <i class="fas fa-clipboard-list text-[#165E84] text-2xl mb-4 block" aria-hidden="true"></i>
+          <h3 class="section-heading mb-2.5">On-Site Assessment</h3>
+          <p class="card-para">We diagnose the root plumbing issue clearly and review an upfront estimate before starting work.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-ribbon">STEP 3</span>
+          <i class="fas fa-tools text-[#165E84] text-2xl mb-4 block" aria-hidden="true"></i>
+          <h3 class="section-heading mb-2.5">Clean Execution &amp; Testing</h3>
+          <p class="card-para">We complete the repair or installation properly, verify zero leaks, and clean up the work area.</p>
+        </div>
+      </div>
+    </div>
   </section>
 
-  <%- include('partials/footer') %>
+  <%- include('partials/testimonials', {
+    heading: 'Trusted by Edmonton Homeowners',
+    subheading: 'See what Edmonton neighbours say about Toko Rooter’s hot water tank, drain clearing, and fixture work.'
+  }) %>
 
+  <%- include('partials/cta-section', {
+    ctaHeading: 'Ready to Fix Your Plumbing Problem?',
+    ctaText: 'Reach out to Toko Rooter 24/7 for honest advice and reliable plumbing, hot water tank, and drain solutions across Edmonton, St. Albert, and Sherwood Park.',
+    ctaButtonText: 'Book Now',
+    ctaImage: '/images/water-heater.jpg',
+    ctaImageAlt: 'Residential hot water tank service in Edmonton'
+  }) %>
+</main>
+
+<%- include('partials/footer', { footerTinted: false }) %>
+<%- include('partials/chatbot') %>
 </body>
 </html>

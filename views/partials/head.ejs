@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= seo.title %></title>
+  <meta name="description" content="<%= seo.description %>">
+  <% if (seo.keywords) { %>
+    <meta name="keywords" content="<%= seo.keywords %>">
+  <% } %>
+  <meta name="robots" content="<%= seo.noindex ? 'noindex, nofollow' : 'index, follow' %>">
+  <% if (!seo.noindex && seo.canonicalUrl) { %>
+    <link rel="canonical" href="<%= seo.canonicalUrl %>">
+  <% } %>
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:type" content="<%= seo.ogType || 'website' %>">
+  <meta property="og:site_name" content="<%= businessInfo.name %>">
+  <meta property="og:title" content="<%= seo.title %>">
+  <meta property="og:description" content="<%= seo.description %>">
+  <% if (seo.canonicalUrl) { %>
+    <meta property="og:url" content="<%= seo.canonicalUrl %>">
+  <% } %>
+  <% if (seo.ogImage) { %>
+    <meta property="og:image" content="<%= seo.ogImage %>">
+  <% } %>
+
+  <!-- Twitter / X Meta -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="<%= seo.title %>">
+  <meta name="twitter:description" content="<%= seo.description %>">
+  <% if (seo.ogImage) { %>
+    <meta name="twitter:image" content="<%= seo.ogImage %>">
+  <% } %>
+
+  <!-- Geo Meta for Edmonton Local SEO -->
+  <meta name="geo.region" content="CA-AB">
+  <meta name="geo.placename" content="Edmonton, Alberta">
+
+  <link rel="icon" type="image/jpeg" href="<%= businessInfo.favicon %>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700;900&family=Raleway:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/css/theme.css">
+  <script src="/js/main.js" defer></script>
+
+  <% if (!seo.noindex && seo.schemas && seo.schemas.length > 0) { %>
+    <% seo.schemas.forEach(function(schemaObj) { %>
+      <script type="application/ld+json"><%- JSON.stringify(schemaObj) %></script>
+    <% }); %>
+  <% } %>
+</head>
+<body class="bg-white text-[#595959]">

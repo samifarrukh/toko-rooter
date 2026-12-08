@@ -1,17 +1,20 @@
 {
   "name": "plumber-website",
   "version": "1.0.0",
-  "description": "",
+  "description": "Toko Rooter plumbing services website and booking portal",
   "license": "ISC",
   "author": "",
   "type": "module",
   "main": "index.js",
   "scripts": {
+    "dev": "node index.js",
+    "start": "node index.js",
+    "build": "node --check index.js && node --check routes/routes.js && node --check models/plumber.js && node --check data/siteData.js && node --check utils/seo.js",
+    "lint": "node --check index.js && node --check routes/routes.js && node --check models/plumber.js && node --check data/siteData.js && node --check utils/seo.js && node --check public/js/main.js && node --check public/js/chatbot.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
     "@google/genai": "^2.3.0",
-    "@google/generative-ai": "^0.24.1",
     "dotenv": "^17.4.2",
     "ejs": "^5.0.2",
     "express": "^5.2.1",

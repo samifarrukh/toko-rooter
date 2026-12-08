@@ -1,5 +1,6 @@
 import { configDotenv } from 'dotenv';
 configDotenv();
+import crypto from 'crypto';
 import e from 'express';
 import mongoose from "mongoose";
 import session from "express-session";
@@ -11,36 +12,54 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 const app = e();
+app.set('trust proxy', 1);
 
 // 1. Middlewares
 app.use(e.json());
 app.use(e.urlencoded({ extended: true }));
-app.use(e.static('public'));
+app.use(e.static(path.join(__dirname, 'public')));
+app.set('views', path.join(__dirname, 'views'));
 app.set('view engine', 'ejs');
 
+const runtimeSessionSecret = process.env.SESSION_SECRET || crypto.randomBytes(32).toString('hex');
 app.use(session({
-  secret: process.env.SESSION_SECRET || 'plumber-secret',
+  secret: runtimeSessionSecret,
   resave: false,
   saveUninitialized: false
 }));
 
-// 2. Database Connection
-mongoose.connect(process.env.DB_URL, { 
-    dbName: "plumberSite",
-    serverSelectionTimeoutMS: 5000, // Timeout after 5s instead of hanging
-    bufferCommands: false // Fail fast if not connected
-})
-    .then(() => console.log("✅ Database Connected Successfully to 'plumberSite'"))
-    .catch(err => {
-        console.error("❌ DB Connection Error:", err.message);
-        if (err.message.includes("Could not connect to any servers") || err.message.includes("selection timed out")) {
-            console.error("CRITICAL: IP NOT WHITELISTED or WRONG CREDENTIALS. Please ensure 0.0.0.0/0 is whitelisted in MongoDB Atlas and your password is correct.");
-        }
-    });
+// 2. Database Connection (fail-fast when offline)
+mongoose.set('bufferCommands', false);
+const dbUrl = process.env.DB_URL || process.env.MONGODB_URI;
+if (dbUrl) {
+  mongoose.connect(dbUrl, {
+      dbName: "plumberSite",
+      serverSelectionTimeoutMS: 5000,
+      bufferCommands: false
+  })
+      .then(() => console.log("✅ Database Connected Successfully to 'plumberSite'"))
+      .catch(err => {
+          console.warn("⚠️ MongoDB not connected — using in-memory fallback:", err.message);
+      });
+} else {
+  console.warn("⚠️ DB_URL not configured — running with in-memory booking store");
+}
 
 // 3. IMPORTANT: Use the router correctly
 // This maps all routes in routes.js to the root "/"
 app.use('/', router);
+
+// Graceful fallback middleware for database errors
+app.use((err, req, res, next) => {
+  if (err && (err.name === 'MongooseError' || err.name === 'MongoNetworkError' || err.name === 'MongoServerSelectionError' || (err.message && err.message.includes('buffering timed out')))) {
+    console.warn('[AI Studio] Database offline — returning mock empty response');
+    if (req.method === 'GET') {
+      return res.json(req.path.endsWith('s') || req.path.endsWith('s/') ? [] : {});
+    }
+    return res.status(503).json({ error: 'Service temporarily unavailable (database offline)' });
+  }
+  next(err);
+});
 
 // 4. Start Server
 const PORT = 3000;

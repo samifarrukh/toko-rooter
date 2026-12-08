@@ -1,0 +1,15 @@
+<% if (typeof variant !== 'undefined' && variant === 'footer') { %>
+  <div class="wave-divider-footer <%= typeof tinted !== 'undefined' && tinted ? 'is-tinted' : '' %>" aria-hidden="true">
+    <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
+      <path d="M0,44 C320,108 660,-8 1040,44 C1240,72 1360,54 1440,32 L1440,110 L0,110 Z" fill="#5AC8F5" fill-opacity="0.72"></path>
+      <path d="M0,62 C360,0 740,104 1140,46 C1290,24 1380,38 1440,56 L1440,110 L0,110 Z" fill="#1BA8DE"></path>
+    </svg>
+  </div>
+<% } else { %>
+  <div class="wave-divider-hero" aria-hidden="true">
+    <svg viewBox="0 0 1440 110" preserveAspectRatio="none">
+      <path d="M0,38 C320,96 670,-4 1060,44 C1250,68 1370,48 1440,26 L1440,110 L0,110 Z" fill="#45C0F0" fill-opacity="0.78"></path>
+      <path d="M0,62 C360,4 740,94 1120,44 C1280,22 1380,38 1440,58 L1440,110 L0,110 Z" fill="#1BA8DE"></path>
+    </svg>
+  </div>
+<% } %>

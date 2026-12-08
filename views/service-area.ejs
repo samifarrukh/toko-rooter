@@ -1,0 +1,184 @@
+<%- include('partials/head') %>
+<%- include('partials/navbar') %>
+
+<main>
+  <!-- Location-Specific Hero Section -->
+  <section class="hero-banner">
+    <img
+      src="<%= businessInfo.heroBackdrop %>"
+      alt="Toko Rooter plumbing, hot water tank, and drain service in <%= area.fullLabel %>"
+      class="hero-banner-bg"
+      referrerpolicy="no-referrer"
+    >
+    <div class="hero-banner-scrim"></div>
+
+    <div class="relative z-10 max-w-[1140px] mx-auto px-4 sm:px-6 pt-14 pb-28 md:pt-18 md:pb-32 text-center">
+      <div class="max-w-3xl mx-auto">
+        <nav aria-label="Breadcrumb" class="mb-4 font-['Lato',sans-serif] text-[13px] font-semibold text-[#BFEFFF] flex items-center justify-center gap-2">
+          <a href="/" class="hover:underline">Home</a>
+          <span aria-hidden="true">/</span>
+          <span class="text-white font-bold"><%= area.fullLabel %></span>
+        </nav>
+        <h1 class="hero-h1 mb-4">
+          <%= area.heroH1 %>
+        </h1>
+        <p class="hero-p mb-6">
+          <%= area.heroSubtitle %>
+        </p>
+        <div class="flex flex-wrap items-center justify-center gap-3.5">
+          <a href="/contact/?location=<%= encodeURIComponent(area.fullLabel) %>#quote-form" class="btn-crimson">
+            Book a Plumber in <%= area.city %>
+          </a>
+          <a href="<%= businessInfo.phoneHref %>" class="btn-hero-outline tabular-nums">
+            Call <%= businessInfo.phoneDisplay %>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <%- include('partials/wave-divider', { variant: 'hero' }) %>
+  </section>
+
+  <!-- Location Intro & Local Neighbourhoods -->
+  <section class="py-16 bg-white">
+    <div class="max-w-[1140px] mx-auto px-4 sm:px-6">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-7 space-y-4">
+          <p class="eyebrow-label">LOCAL PLUMBING COVERAGE</p>
+          <h2 class="section-h2-lg !text-[38px] !leading-[46px]">
+            <%= area.introHeading %>
+          </h2>
+          <% area.introParagraphs.forEach(function(para) { %>
+            <p class="card-para"><%= para %></p>
+          <% }); %>
+
+          <div class="pt-4">
+            <h3 class="section-heading mb-3">
+              Common Plumbing Challenges We Solve in <%= area.city %>
+            </h3>
+            <div class="space-y-3">
+              <% area.localChallenges.forEach(function(ch) { %>
+                <div class="bg-[#F8F9FA] border border-slate-200 rounded p-5">
+                  <h4 class="font-['Raleway',sans-serif] font-bold text-[18px] text-[#006B95] mb-1"><%= ch.title %></h4>
+                  <p class="card-para"><%= ch.text %></p>
+                </div>
+              <% }); %>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 space-y-6">
+          <div class="bg-[#F8F9FA] border border-slate-200 rounded p-6">
+            <h3 class="section-heading mb-3">
+              <%= area.city %> Communities We Serve
+            </h3>
+            <ul class="space-y-2.5 mb-5 font-['Lato',sans-serif]">
+              <% area.neighbourhoodHighlights.forEach(function(hood) { %>
+                <li class="flex items-start gap-2.5 text-[15px] text-[#595959]">
+                  <i class="fas fa-map-marker-alt text-[#BD1E24] mt-1 shrink-0" aria-hidden="true"></i>
+                  <span><%= hood %></span>
+                </li>
+              <% }); %>
+            </ul>
+            <div class="border-t border-slate-200 pt-4 space-y-1.5 font-['Lato',sans-serif]">
+              <p class="font-['Raleway',sans-serif] font-bold text-[#030c10]">24/7 Local Dispatch: <a href="<%= businessInfo.phoneHref %>" class="text-[#006B95] hover:underline tabular-nums"><%= businessInfo.phoneDisplay %></a></p>
+              <p class="text-sm text-[#595959]"><%= businessInfo.hours %> · <%= businessInfo.dispatchTime %></p>
+            </div>
+          </div>
+
+          <div class="bg-white border border-slate-200 rounded p-6 shadow-sm">
+            <h3 class="font-['Raleway',sans-serif] font-bold text-[18px] text-[#030c10] mb-3">Other Metro Edmonton Areas</h3>
+            <div class="flex flex-wrap gap-2 font-['Lato',sans-serif]">
+              <% serviceAreas.forEach(function(otherArea) { %>
+                <a
+                  href="/service-areas/<%= otherArea.slug %>/"
+                  class="px-3.5 py-1.5 rounded text-sm font-bold border transition-colors <%= otherArea.slug === area.slug ? 'bg-[#02668D] text-white border-[#02668D]' : 'bg-white text-[#030c10] border-slate-300 hover:border-[#02668D]' %>"
+                >
+                  <%= otherArea.fullLabel %>
+                </a>
+              <% }); %>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Available in This Location -->
+  <section class="py-16 bg-[#F8F9FA] border-y border-slate-200/70">
+    <div class="max-w-[1140px] mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <p class="eyebrow-label mb-2">SERVICES IN <%= area.city.toUpperCase() %></p>
+        <h2 class="section-h2-lg mb-3">
+          Plumbing Services in <%= area.city %>
+        </h2>
+        <p class="section-para">
+          Select a service below to review what is included, FAQs, and booking options.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <% services.forEach(function(svc) { %>
+          <div class="bg-white border border-slate-200 border-b-4 border-b-[#BD1E24] rounded p-6 shadow-sm flex flex-col justify-between">
+            <div>
+              <h3 class="section-heading-blue mb-2"><%= svc.name %> in <%= area.city %></h3>
+              <p class="card-para mb-5"><%= svc.cardSummary %></p>
+            </div>
+            <a href="/services/<%= svc.slug %>/" class="font-['Raleway',sans-serif] inline-flex items-center gap-2 text-[15px] font-bold text-[#BD1E24] hover:underline">
+              <span>Explore <%= svc.shortName %></span>
+              <i class="fas fa-arrow-right text-xs" aria-hidden="true"></i>
+            </a>
+          </div>
+        <% }); %>
+      </div>
+    </div>
+  </section>
+
+  <%- include('partials/testimonials', {
+    heading: 'Trusted Across the Edmonton Region',
+    subheading: 'Read genuine 5-star customer reviews for Toko Rooter.'
+  }) %>
+
+  <!-- Location FAQs -->
+  <section class="py-16 bg-white border-t border-slate-100">
+    <div class="max-w-[1000px] mx-auto px-4 sm:px-6">
+      <div class="text-center mb-10">
+        <p class="eyebrow-label mb-2">LOCAL QUESTIONS</p>
+        <h2 class="section-h2-lg">
+          <%= area.city %> Plumbing FAQs
+        </h2>
+      </div>
+      <div class="space-y-3 faq-group">
+        <% area.faqs.forEach(function(item, idx) { %>
+          <div class="faq-item">
+            <button
+              type="button"
+              class="faq-trigger"
+              aria-expanded="<%= idx === 0 ? 'true' : 'false' %>"
+              aria-controls="area-faq-<%= idx %>"
+            >
+              <span><%= item.q %></span>
+              <i class="fas fa-chevron-down text-xs faq-chevron" aria-hidden="true"></i>
+            </button>
+            <div id="area-faq-<%= idx %>" class="faq-panel <%= idx === 0 ? '' : 'hidden' %>">
+              <%= item.a %>
+            </div>
+          </div>
+        <% }); %>
+      </div>
+    </div>
+  </section>
+
+  <%- include('partials/cta-section', {
+    ctaHeading: 'Need a Plumber in ' + area.fullLabel + '?',
+    ctaText: 'Call Toko Rooter 24/7 at ' + businessInfo.phoneDisplay + ' or request a service quote online for your ' + area.city + ' property.',
+    ctaButtonText: 'Book Now',
+    ctaImage: '/images/water-heater.jpg',
+    ctaImageAlt: 'Toko Rooter plumbing service in ' + area.fullLabel
+  }) %>
+</main>
+
+<%- include('partials/footer', { footerTinted: false }) %>
+<%- include('partials/chatbot') %>
+</body>
+</html>

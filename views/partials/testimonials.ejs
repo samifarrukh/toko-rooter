@@ -1,0 +1,76 @@
+<section class="py-20 sm:py-24 lg:py-28 bg-[#F8F9FA]">
+  <div class="max-w-[1140px] mx-auto px-5 sm:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <p class="eyebrow-label mb-3">WHAT OUR CUSTOMERS SAY</p>
+      <h2 class="section-h2-lg mb-4">
+        <%= typeof heading !== 'undefined' && heading ? heading : 'Trusted by Edmonton Homeowners' %>
+      </h2>
+      <p class="section-para">
+        <%= typeof subheading !== 'undefined' && subheading ? subheading : 'Do not just take our word for it. See what your neighbours in Edmonton, St. Albert & Sherwood Park are saying about working with Toko Rooter.' %>
+      </p>
+    </div>
+
+    <div class="grid lg:grid-cols-12 gap-6 items-center">
+      <!-- Verified Summary Block matching Screenshot 7 -->
+      <div class="lg:col-span-3 flex items-center lg:flex-col lg:items-start gap-4 px-2">
+        <div class="flex items-center gap-3">
+          <img src="/images/Google__G__logo.svg.png" alt="Google Reviews" class="w-10 h-10 object-contain shrink-0" referrerpolicy="no-referrer">
+          <div>
+            <p class="font-['Raleway',sans-serif] font-bold text-[#030c10] text-[16px] leading-tight"><%= businessInfo.name %></p>
+            <div class="flex items-center gap-1.5 mt-1">
+              <span class="font-['Lato',sans-serif] font-extrabold text-[#E88504] text-[15px] tabular-nums">5.0</span>
+              <span class="text-[#E88504] text-sm tracking-tight" aria-label="5 out of 5 stars">★★★★★</span>
+            </div>
+          </div>
+        </div>
+        <div class="font-['Lato',sans-serif] text-[14px] text-[#595959] leading-snug">
+          <p class="font-semibold text-[#030c10]">Based on <%= testimonials.length %> verified reviews</p>
+          <p class="mt-0.5 text-[13px]">Serving <%= businessInfo.serviceAreaSummary %></p>
+        </div>
+      </div>
+
+      <!-- Review Carousel Track on Right matching Screenshot 7 -->
+      <div class="lg:col-span-9 relative px-2 sm:px-6">
+        <button id="reviews-prev" type="button" aria-label="Previous review" class="hidden sm:flex absolute left-0 top-1/2 -translate-y-1/2 z-10 w-9 h-9 rounded-full bg-white border border-slate-200 shadow text-[#595959] hover:border-[#006B95] hover:text-[#006B95] items-center justify-center transition-colors">
+          <i class="fas fa-chevron-left text-xs" aria-hidden="true"></i>
+        </button>
+
+        <div id="reviews-track" class="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-2 scroll-smooth" style="scrollbar-width: none;">
+          <% testimonials.forEach(function(review) { %>
+            <article data-review-card class="min-w-[265px] sm:min-w-[280px] flex-1 snap-start bg-white border border-slate-200/80 rounded-md p-5 shadow-sm flex flex-col justify-between min-h-[195px]">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <div class="flex items-center gap-2.5">
+                    <div class="w-10 h-10 rounded-full bg-[#02668D] text-white font-['Raleway',sans-serif] font-bold text-xs flex items-center justify-center shrink-0">
+                      <%= review.initials %>
+                    </div>
+                    <div>
+                      <h3 class="font-['Raleway',sans-serif] font-bold text-[#030c10] text-[15px] leading-snug"><%= review.name %></h3>
+                      <p class="font-['Lato',sans-serif] text-[12px] text-[#595959]"><%= review.location %> · <%= review.service %></p>
+                    </div>
+                  </div>
+                  <img src="/images/Google__G__logo.svg.png" alt="Google" class="w-4 h-4 object-contain shrink-0" referrerpolicy="no-referrer">
+                </div>
+                <div class="text-[#E88504] text-sm mb-2.5" aria-label="<%= review.rating %> out of 5 stars">★★★★★</div>
+                <p class="font-['Lato',sans-serif] text-[15px] font-medium text-[#595959] leading-[22px]">"<%= review.quote %>"</p>
+              </div>
+            </article>
+          <% }); %>
+        </div>
+
+        <button id="reviews-next" type="button" aria-label="Next review" class="hidden sm:flex absolute right-0 top-1/2 -translate-y-1/2 z-10 w-9 h-9 rounded-full bg-white border border-slate-200 shadow text-[#595959] hover:border-[#006B95] hover:text-[#006B95] items-center justify-center transition-colors">
+          <i class="fas fa-chevron-right text-xs" aria-hidden="true"></i>
+        </button>
+
+        <div class="flex sm:hidden items-center justify-center gap-3 mt-4">
+          <button type="button" onclick="document.getElementById('reviews-prev').click()" aria-label="Previous review" class="w-9 h-9 rounded-full bg-white border border-slate-200 text-[#030c10] flex items-center justify-center">
+            <i class="fas fa-chevron-left text-xs" aria-hidden="true"></i>
+          </button>
+          <button type="button" onclick="document.getElementById('reviews-next').click()" aria-label="Next review" class="w-9 h-9 rounded-full bg-white border border-slate-200 text-[#030c10] flex items-center justify-center">
+            <i class="fas fa-chevron-right text-xs" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

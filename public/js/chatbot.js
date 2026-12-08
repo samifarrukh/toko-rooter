@@ -7,66 +7,58 @@ document.addEventListener("DOMContentLoaded", () => {
   const chatInput = document.getElementById("chat-input");
   const chatMessages = document.getElementById("chat-messages");
 
+  if (!chatToggle || !chatWindow || !chatForm) return;
+
   let isOpen = false;
 
-  // OPEN / CLOSE CHAT
   chatToggle.addEventListener("click", () => {
     isOpen = !isOpen;
-
     chatWindow.classList.toggle("opacity-0", !isOpen);
     chatWindow.classList.toggle("pointer-events-none", !isOpen);
-    chatWindow.classList.toggle("translate-y-10", !isOpen);
-
-    chatIcon.classList.toggle("hidden", isOpen);
-    closeIcon.classList.toggle("hidden", !isOpen);
+    chatWindow.classList.toggle("translate-y-6", !isOpen);
+    if (chatIcon && closeIcon) {
+      chatIcon.classList.toggle("hidden", isOpen);
+      closeIcon.classList.toggle("hidden", !isOpen);
+    }
   });
 
-  // SEND MESSAGE
   chatForm.addEventListener("submit", async (e) => {
     e.preventDefault();
-
     const message = chatInput.value.trim();
     if (!message) return;
 
     addMessage(message, "user");
     chatInput.value = "";
 
-    const typingId = addMessage("Typing...", "ai", true);
+    const typingId = addMessage("Checking...", "ai");
 
     try {
       const res = await fetch("/api/chat", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ message }),
+        body: JSON.stringify({ message })
       });
-
       const data = await res.json();
-
       removeMessage(typingId);
-      addMessage(data.reply, "ai");
+      addMessage(data.reply || "Please call +1 780-709-1080 or visit our Contact page.", "ai");
     } catch (err) {
       removeMessage(typingId);
-      addMessage("Error connecting to server.", "ai");
+      addMessage("Unable to reach chat right now. Call +1 780-709-1080 for immediate assistance.", "ai");
     }
   });
 
-  function addMessage(text, type, isTyping = false) {
+  function addMessage(text, type) {
     const div = document.createElement("div");
-
-    const id = "msg_" + Date.now();
+    const id = "msg_" + Date.now() + "_" + Math.floor(Math.random() * 1000);
     div.id = id;
-
     div.className =
-      "text-sm p-3 rounded-xl max-w-[80%] " +
+      "text-sm p-3 rounded-lg max-w-[85%] " +
       (type === "user"
-        ? "bg-purple-600 text-white ml-auto"
-        : "bg-white border");
-
+        ? "bg-[#007BA5] text-white ml-auto"
+        : "bg-white border border-slate-200 text-[#1A232E]");
     div.textContent = text;
-
     chatMessages.appendChild(div);
     chatMessages.scrollTop = chatMessages.scrollHeight;
-
     return id;
   }
 
