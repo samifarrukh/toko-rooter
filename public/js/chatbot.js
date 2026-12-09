@@ -40,10 +40,10 @@ document.addEventListener("DOMContentLoaded", () => {
       });
       const data = await res.json();
       removeMessage(typingId);
-      addMessage(data.reply || "Please call +1 (780) 604-6878 or visit our Contact page.", "ai");
+      addMessage(data.reply || "Please call 780-709-1080 or visit our Contact page.", "ai");
     } catch (err) {
       removeMessage(typingId);
-      addMessage("Unable to reach chat right now. Call +1 (780) 604-6878 for immediate assistance.", "ai");
+      addMessage("Unable to reach chat right now. Call 780-709-1080 for immediate assistance.", "ai");
     }
   });
 

@@ -132,7 +132,9 @@
             Why Trust Toko Rooter for <%= service.name %>
           </h2>
           <p class="card-para-white">
-            <%= businessInfo.ownership %>. We serve <a href="/service-areas/edmonton/" class="underline font-bold">Edmonton</a>, <a href="/service-areas/st-albert/" class="underline font-bold">St. Albert</a>, and <a href="/service-areas/sherwood-park/" class="underline font-bold">Sherwood Park</a> 24/7 with honest diagnostics and clear pricing.
+            <%= businessInfo.ownership %>. We serve
+            <% serviceAreas.forEach(function(area, idx) { %><a href="/service-areas/<%= area.slug %>/" class="underline font-bold"><%= area.city %></a><%= idx < serviceAreas.length - 1 ? (idx === serviceAreas.length - 2 ? ', and ' : ', ') : '' %><% }); %>
+            24/7 with honest diagnostics, clear pricing, and senior discounts available.
           </p>
           <div class="pt-2">
             <a href="#service-inquiry" class="btn-crimson">Schedule <%= service.shortName %></a>
@@ -249,7 +251,7 @@
             Request Your <%= service.shortName %> Estimate in Edmonton
           </h2>
           <p class="card-para">
-            Need help with <%= service.name.toLowerCase() %> today? Submit your details below or call us directly at <%= businessInfo.phoneDisplay %> for 24/7 dispatch across Edmonton, St. Albert, and Sherwood Park.
+            Need help with <%= service.name.toLowerCase() %> today? Submit your details below or call us directly at <%= businessInfo.phoneDisplay %> for 24/7 dispatch across <%= businessInfo.serviceAreaSummary %>.
           </p>
 
           <div class="bg-[#F8F9FA] border border-slate-200 rounded p-5 space-y-3 font-['Lato',sans-serif]">
@@ -298,9 +300,9 @@
               <div>
                 <label for="svc-location" class="block text-xs font-bold text-[#030c10] mb-1.5">Location *</label>
                 <select id="svc-location" name="location" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] bg-white focus:outline-none focus:border-[#027EC8]">
-                  <option value="Edmonton, AB">Edmonton, AB</option>
-                  <option value="St. Albert, AB">St. Albert, AB</option>
-                  <option value="Sherwood Park, AB">Sherwood Park, AB</option>
+                  <% serviceAreas.forEach(function(area) { %>
+                    <option value="<%= area.fullLabel %>"><%= area.fullLabel %></option>
+                  <% }); %>
                   <option value="Other Edmonton Region">Other Edmonton Region</option>
                 </select>
               </div>

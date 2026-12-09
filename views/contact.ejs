@@ -38,10 +38,10 @@
             <h2 class="section-h2-lg sm:!text-[38px] sm:!leading-[46px]">
               Get In Touch With Us
             </h2>
-            <p class="card-para">
-              Whether you have a plumbing question, need an estimate for a hot water tank or fixture install, or require urgent 24/7 dispatch, Toko Rooter is ready to help across Edmonton, St. Albert, and Sherwood Park.
-            </p>
-          </div>
+              <p class="card-para">
+                Whether you have a plumbing question, need an estimate for a hot water tank or fixture install, or require urgent 24/7 dispatch, Toko Rooter is ready to help across <%= businessInfo.serviceAreaSummary %>.
+              </p>
+            </div>
 
           <div class="space-y-4 pt-1 font-['Lato',sans-serif]">
             <div class="flex items-start gap-3.5">
@@ -51,7 +51,7 @@
                 <a href="<%= businessInfo.phoneHref %>" class="text-[17px] font-bold text-[#027EC8] hover:underline tabular-nums">
                   <%= businessInfo.phone %>
                 </a>
-                <p class="text-[14px] text-[#595959] mt-0.5"><%= businessInfo.dispatchTime %> for urgent calls</p>
+                <p class="text-[14px] text-[#595959] mt-0.5"><%= businessInfo.dispatchTime %> · Senior Discounts Available</p>
               </div>
             </div>
 
@@ -64,13 +64,21 @@
             </div>
 
             <div class="flex items-start gap-3.5">
+              <i class="fas fa-globe text-[#027EC8] text-lg mt-1 shrink-0" aria-hidden="true"></i>
+              <div>
+                <p class="font-['Raleway',sans-serif] font-bold text-[#030c10] text-[16px]">Website</p>
+                <a href="<%= businessInfo.website %>" target="_blank" rel="noopener noreferrer" class="text-[16px] font-semibold text-[#027EC8] hover:underline">
+                  <%= businessInfo.website %>
+                </a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5">
               <i class="fas fa-map-marker-alt text-[#027EC8] text-lg mt-1 shrink-0" aria-hidden="true"></i>
               <div>
                 <p class="font-['Raleway',sans-serif] font-bold text-[#030c10] text-[16px]">Areas We Serve</p>
-                <p class="text-[16px] text-[#595959]">
-                  <a href="/service-areas/edmonton/" class="text-[#027EC8] hover:underline">Edmonton</a> ·
-                  <a href="/service-areas/st-albert/" class="text-[#027EC8] hover:underline">St. Albert</a> ·
-                  <a href="/service-areas/sherwood-park/" class="text-[#027EC8] hover:underline">Sherwood Park</a>
+                <p class="text-[16px] text-[#595959] leading-relaxed">
+                  <% serviceAreas.forEach(function(area, idx) { %><a href="/service-areas/<%= area.slug %>/" class="text-[#027EC8] hover:underline"><%= area.city %></a><%= idx < serviceAreas.length - 1 ? ' · ' : '' %><% }); %>
                 </p>
               </div>
             </div>
@@ -169,9 +177,9 @@
                   <div>
                     <label for="q-location" class="block text-xs font-bold text-[#030c10] mb-1.5">City / Community *</label>
                     <select id="q-location" name="location" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] bg-white focus:outline-none focus:border-[#027EC8]">
-                      <option value="Edmonton, AB" <%= selectedLocation === 'Edmonton, AB' ? 'selected' : '' %>>Edmonton, AB</option>
-                      <option value="St. Albert, AB" <%= selectedLocation === 'St. Albert, AB' ? 'selected' : '' %>>St. Albert, AB</option>
-                      <option value="Sherwood Park, AB" <%= selectedLocation === 'Sherwood Park, AB' ? 'selected' : '' %>>Sherwood Park, AB</option>
+                      <% serviceAreas.forEach(function(area) { %>
+                        <option value="<%= area.fullLabel %>" <%= selectedLocation === area.fullLabel ? 'selected' : '' %>><%= area.fullLabel %></option>
+                      <% }); %>
                       <option value="Other Edmonton Region" <%= selectedLocation === 'Other Edmonton Region' ? 'selected' : '' %>>Other Edmonton Area</option>
                     </select>
                   </div>
@@ -182,12 +190,7 @@
                     <label for="q-service" class="block text-xs font-bold text-[#030c10] mb-1.5">Service Needed *</label>
                     <select id="q-service" name="service" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] bg-white focus:outline-none focus:border-[#027EC8]">
                       <% const serviceOptions = [
-                        'Plumbing Repair',
-                        'Hot Water Tank',
-                        'Drain & Sewer',
-                        'Toilet Install/Repair',
-                        'Kitchen/Sink/Faucet',
-                        'Sump Pump Service',
+                        ...services.map(s => s.formValue),
                         '24/7 Emergency Plumbing'
                       ]; %>
                       <% serviceOptions.forEach(function(opt) { %>

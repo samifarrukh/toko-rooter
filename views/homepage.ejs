@@ -18,13 +18,17 @@
           Trusted Residential &amp; Commercial Plumbing Solutions in Edmonton.
         </h1>
         <p class="hero-p max-w-[590px]">
-          From a leaking hot water tank to a blocked drain, Toko Rooter gets the job done right the first time. Locally Canadian owned and serving Edmonton, St. Albert, and Sherwood Park 24/7 with honest quotes.
+          Locally Canadian Owned &amp; Operated. 24/7 plumbing and sewer drain solutions across Edmonton, St. Albert, Sherwood Park, Leduc, Spruce Grove &amp; Stony Plain—Senior Discounts Available.
         </p>
         <div class="pt-2 sm:pt-3 flex flex-wrap items-center gap-3 sm:gap-4">
-          <a href="/contact/#quote-form" class="btn-crimson">
+          <a href="<%= businessInfo.phoneHref %>" class="btn-crimson tabular-nums">
+            <i class="fas fa-phone-alt text-xs" aria-hidden="true"></i>
+            <span>Call <%= businessInfo.phoneDisplay %></span>
+          </a>
+          <a href="/contact/#quote-form" class="btn-hero-outline !hidden sm:!inline-flex">
             Book Now
           </a>
-          <a href="/services/" class="btn-hero-outline">
+          <a href="/services/" class="btn-hero-outline !hidden sm:!inline-flex">
             Our Services
           </a>
         </div>
@@ -69,13 +73,13 @@
           Trusted Residential Plumbing Solutions in Edmonton
         </h2>
         <p class="section-para">
-          Whether it is a simple pipe repair or a full hot water tank replacement, we bring the same care and quality to every job. Serving Edmonton, St. Albert, and Sherwood Park 24/7.
+          Whether it is a simple pipe repair, drain cleaning, hot water tank replacement, or leaky basement repair, we bring the same care and quality to every job across Greater Edmonton.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-x-9 lg:gap-y-12">
+      <div class="flex flex-wrap justify-center gap-7 sm:gap-8 lg:gap-x-9 lg:gap-y-12 items-stretch">
         <% services.forEach(function(svc) { %>
-          <article class="service-card-photo-box">
+          <article class="service-card-photo-box w-full sm:w-[calc(50%-1rem)] lg:w-[calc(33.333%-1.5rem)]">
             <div class="service-card-photo-wrap">
               <img
                 src="<%= svc.cardImage %>"
@@ -114,7 +118,7 @@
             Edmonton Plumbers Who Put You First
           </h2>
           <p class="card-para-white">
-            Toko Rooter is locally Canadian owned and operated. We are committed to serving our neighbours across Edmonton, St. Albert, and Sherwood Park with honest quotes and no hidden surprises.
+            Toko Rooter is locally Canadian owned and operated, committed to serving our neighbours across <%= businessInfo.serviceAreaSummary %> with honest quotes, fast service, and senior discounts.
           </p>
           <div class="pt-2 sm:pt-3 flex flex-wrap items-center gap-3 sm:gap-4">
             <a href="/about/" class="btn-crimson">
@@ -128,11 +132,21 @@
 
         <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-x-9 gap-y-6 sm:gap-y-9">
           <div class="flex items-start gap-4">
-            <i class="far fa-handshake text-white text-3xl mt-1 shrink-0" aria-hidden="true"></i>
+            <i class="far fa-flag text-white text-3xl mt-1 shrink-0" aria-hidden="true"></i>
             <div>
-              <h3 class="section-heading-white mb-2">Honest Advice &amp; Quotes</h3>
+              <h3 class="section-heading-white mb-2">Locally Canadian Owned &amp; Operated</h3>
               <p class="card-para-white">
-                We are plumbers first, not salespeople. Upfront quotes with no hidden surprises and clear repair options.
+                Proudly serving Edmonton and surrounding Alberta communities with honest quotes and zero hidden surprises.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <i class="fas fa-tools text-white text-2xl mt-1.5 shrink-0" aria-hidden="true"></i>
+            <div>
+              <h3 class="section-heading-white mb-2">Fast, Reliable &amp; Professional</h3>
+              <p class="card-para-white">
+                Prompt 30–60 minute dispatch and neat, careful workmanship for residential and commercial properties.
               </p>
             </div>
           </div>
@@ -140,29 +154,19 @@
           <div class="flex items-start gap-4">
             <i class="far fa-clock text-white text-3xl mt-1 shrink-0" aria-hidden="true"></i>
             <div>
-              <h3 class="section-heading-white mb-2">24/7 Service Availability</h3>
+              <h3 class="section-heading-white mb-2">24/7 Plumbing &amp; Sewer Drain Solutions</h3>
               <p class="card-para-white">
-                Open 24 Hours / 7 Days a Week so burst pipes, sewer backups, and no-hot-water calls never wait until morning.
+                Available 24 Hours / 7 Days a Week for leaks, hot water tanks, clogged drains, sump pumps, and leaky basements.
               </p>
             </div>
           </div>
 
           <div class="flex items-start gap-4">
-            <i class="fas fa-shipping-fast text-white text-2xl mt-1.5 shrink-0" aria-hidden="true"></i>
+            <i class="fas fa-tags text-white text-2xl mt-1.5 shrink-0" aria-hidden="true"></i>
             <div>
-              <h3 class="section-heading-white mb-2">30–60 Min Dispatch</h3>
+              <h3 class="section-heading-white mb-2">Senior Discounts Available</h3>
               <p class="card-para-white">
-                Fast mobile dispatch across metro Edmonton, St. Albert, and Sherwood Park when every minute counts.
-              </p>
-            </div>
-          </div>
-
-          <div class="flex items-start gap-4">
-            <i class="fas fa-check-circle text-white text-2xl mt-1.5 shrink-0" aria-hidden="true"></i>
-            <div>
-              <h3 class="section-heading-white mb-2">Careful Workmanship</h3>
-              <p class="card-para-white">
-                Recommended by Edmonton homeowners for careful hot water tank installs, neat vanity work, and clean cleanups.
+                Fair, transparent upfront pricing with dedicated senior discounts across all our plumbing and drain services.
               </p>
             </div>
           </div>
@@ -230,11 +234,11 @@
           Serving Edmonton &amp; Surrounding Areas
         </h2>
         <p class="section-para">
-          Local 24/7 dispatch across Edmonton, St. Albert, and Sherwood Park.
+          Local 24/7 dispatch across <%= businessInfo.serviceAreaSummary %>.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-7 lg:gap-8">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-7 lg:gap-8">
         <% serviceAreas.forEach(function(area) { %>
           <div class="bg-white border border-slate-200 rounded p-5 sm:p-7 lg:p-8 shadow-sm flex flex-col justify-between">
             <div>

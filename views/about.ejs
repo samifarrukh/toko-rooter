@@ -19,7 +19,7 @@
           About Toko Rooter
         </h1>
         <p class="hero-p">
-          Toko Rooter is locally Canadian owned and operated, serving Edmonton, St. Albert, and Sherwood Park 24/7 with honest quotes and dependable workmanship.
+          Toko Rooter is locally Canadian owned and operated, serving <%= businessInfo.serviceAreaSummary %> 24/7 with honest quotes, dependable workmanship, and senior discounts.
         </p>
       </div>
     </div>
@@ -51,7 +51,9 @@
             We are locally Canadian owned and operated—committed to serving our neighbours with honest quotes and no hidden surprises. Whether your home needs a leaking hot water tank removed and installed neatly, a backed-up sewer cleared with high-pressure and camera equipment, a bathroom vanity and toilet installed properly, or basement sump pump protection, we do the job carefully the first time.
           </p>
           <p class="card-para">
-            We proudly serve <a href="/service-areas/edmonton/" class="text-[#027EC8] font-bold hover:underline">Edmonton</a>, <a href="/service-areas/st-albert/" class="text-[#027EC8] font-bold hover:underline">St. Albert</a>, and <a href="/service-areas/sherwood-park/" class="text-[#027EC8] font-bold hover:underline">Sherwood Park</a> 24 Hours / 7 Days a Week.
+            We proudly serve
+            <% serviceAreas.forEach(function(area, idx) { %><a href="/service-areas/<%= area.slug %>/" class="text-[#027EC8] font-bold hover:underline"><%= area.city %></a><%= idx < serviceAreas.length - 1 ? (idx === serviceAreas.length - 2 ? ', and ' : ', ') : '' %><% }); %>
+            24 Hours / 7 Days a Week—with Senior Discounts Available.
           </p>
         </div>
       </div>
@@ -115,19 +117,9 @@
           <div class="flex items-start gap-4">
             <i class="far fa-flag text-white text-2xl mt-1 shrink-0" aria-hidden="true"></i>
             <div>
-              <h3 class="section-heading-white mb-1.5">Locally Canadian Owned</h3>
+              <h3 class="section-heading-white mb-1.5">Locally Canadian Owned &amp; Operated</h3>
               <p class="card-para-white">
-                Committed to serving neighbours across Edmonton, St. Albert, and Sherwood Park with personal accountability.
-              </p>
-            </div>
-          </div>
-
-          <div class="flex items-start gap-4">
-            <i class="far fa-clock text-white text-2xl mt-1 shrink-0" aria-hidden="true"></i>
-            <div>
-              <h3 class="section-heading-white mb-1.5">24 Hours / 7 Days</h3>
-              <p class="card-para-white">
-                Round-the-clock dispatch ready for burst pipes, sewer backups, toilet overflows, and leaking tanks.
+                Committed to serving neighbours across Edmonton, St. Albert, Sherwood Park, Leduc, Spruce Grove, and Stony Plain.
               </p>
             </div>
           </div>
@@ -135,19 +127,29 @@
           <div class="flex items-start gap-4">
             <i class="fas fa-bolt text-white text-2xl mt-1 shrink-0" aria-hidden="true"></i>
             <div>
-              <h3 class="section-heading-white mb-1.5">30–60 Minute Dispatch</h3>
+              <h3 class="section-heading-white mb-1.5">Fast, Reliable &amp; Professional</h3>
               <p class="card-para-white">
-                Fast emergency response across metro Edmonton to stop water damage before it spreads.
+                30–60 minute dispatch target across Greater Edmonton with clean, respectful residential and commercial workmanship.
               </p>
             </div>
           </div>
 
           <div class="flex items-start gap-4">
-            <i class="far fa-check-circle text-white text-2xl mt-1 shrink-0" aria-hidden="true"></i>
+            <i class="far fa-clock text-white text-2xl mt-1 shrink-0" aria-hidden="true"></i>
             <div>
-              <h3 class="section-heading-white mb-1.5">Reasonable Transparent Rates</h3>
+              <h3 class="section-heading-white mb-1.5">24/7 Plumbing &amp; Sewer Drain Solutions</h3>
               <p class="card-para-white">
-                Clear explanations and straightforward pricing agreed upon before work starts.
+                Round-the-clock dispatch ready for burst pipes, sewer backups, toilet overflows, leaking tanks, and leaky basements.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <i class="fas fa-tags text-white text-2xl mt-1 shrink-0" aria-hidden="true"></i>
+            <div>
+              <h3 class="section-heading-white mb-1.5">Senior Discounts Available</h3>
+              <p class="card-para-white">
+                Clear explanations, transparent upfront rates, and senior discounts available on all our plumbing and drain services.
               </p>
             </div>
           </div>

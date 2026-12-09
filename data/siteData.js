@@ -2,17 +2,24 @@ export const businessInfo = {
   name: "Toko Rooter",
   legalDisplay: "Toko Rooter — Plumbing, Heating & Drain Services",
   tagline: "Plumbing, Heating & Drain Services",
-  ownership: "Locally Canadian owned and operated",
-  phone: "+1 (780) 604-6878",
-  phoneDisplay: "+1 (780) 604-6878",
-  phoneHref: "tel:+17806046878",
-  whatsappHref: "https://wa.me/17806046878",
+  ownership: "Locally Canadian Owned & Operated",
+  phone: "780-709-1080",
+  phoneDisplay: "780-709-1080",
+  phoneHref: "tel:+17807091080",
+  whatsappHref: "https://wa.me/17807091080",
+  website: "https://www.tokorooter.ca/",
   email: process.env.BUSINESS_EMAIL && process.env.BUSINESS_EMAIL.includes("@") ? process.env.BUSINESS_EMAIL : null,
   hours: "24 Hours / 7 Days a Week",
-  hoursShort: "Open 24/7 Emergency & Scheduled Service",
+  hoursShort: "Open 24/7 Plumbing & Sewer Drain Solutions",
   dispatchTime: "30-60 Minutes Dispatch",
   region: "Edmonton, Alberta, Canada",
-  serviceAreaSummary: "Edmonton, St. Albert & Sherwood Park",
+  serviceAreaSummary: "Edmonton, St. Albert, Sherwood Park, Leduc, Spruce Grove & Stony Plain",
+  highlights: [
+    "Locally Canadian Owned & Operated",
+    "Fast, Reliable & Professional",
+    "24/7 Plumbing and Sewer Drain Solutions",
+    "Senior Discounts Available"
+  ],
   logo: "/images/toko-rooter-logo.jpg",
   favicon: "/images/toko-rooter-logo.jpg",
   heroBackdrop: "/assets/aistudio/53608_7ddca9c8.jpg",
@@ -68,9 +75,9 @@ export const testimonials = [
 export const services = [
   {
     slug: "plumbing-repair",
-    name: "Plumbing & Repair",
-    shortName: "Plumbing Repair",
-    formValue: "Plumbing Repair",
+    name: "Plumbing Services",
+    shortName: "Plumbing Services",
+    formValue: "Plumbing Services",
     iconKey: "wrench",
     badgeShortLabel: "REPAIR",
     cardImage: "/images/home-tools1.jpg",
@@ -142,18 +149,18 @@ export const services = [
     benefits: [
       { title: "Stops Water Damage Fast", text: "Prompt leak repair protects drywall, flooring, and cabinets from hidden moisture spread." },
       { title: "Honest Pricing", text: "Upfront quotes with no hidden surprises. We value your trust over everything else." },
-      { title: "24/7 Emergency Support", text: "Call +1 (780) 604-6878 any hour with a 30-60 minute dispatch target across Edmonton." },
+      { title: "24/7 Emergency Support", text: "Call 780-709-1080 any hour with a 30-60 minute dispatch target across Edmonton." },
       { title: "Locally Canadian Owned", text: "Committed to serving our neighbours in Edmonton, St. Albert, and Sherwood Park." }
     ],
     processSteps: [
-      { step: "STEP 1", title: "Book Online or Call", text: "Call +1 (780) 604-6878 or submit our online form to tell us what pipe or fixture is leaking." },
+      { step: "STEP 1", title: "Book Online or Call", text: "Call 780-709-1080 or submit our online form to tell us what pipe or fixture is leaking." },
       { step: "STEP 2", title: "On-Site Assessment", text: "We inspect the affected plumbing, explain what is needed, and confirm clear pricing upfront." },
       { step: "STEP 3", title: "We Fix It Right", text: "Once approved, we complete the repair properly, test water flow, and leave your home clean." }
     ],
     faqs: [
       {
         q: "What should I do if a water pipe starts leaking inside my Edmonton home?",
-        a: "Shut off your main water shutoff valve right away, open a cold tap on the lowest level to relieve pressure, and call Toko Rooter at +1 (780) 604-6878."
+        a: "Shut off your main water shutoff valve right away, open a cold tap on the lowest level to relieve pressure, and call Toko Rooter at 780-709-1080."
       },
       {
         q: "Do you handle small plumbing repairs as well as larger pipe replacements?",
@@ -172,9 +179,9 @@ export const services = [
   },
   {
     slug: "hot-water-tanks",
-    name: "Hot Water Tanks",
+    name: "Hot Water Tank Replacement and Repair",
     shortName: "Hot Water Tanks",
-    formValue: "Hot Water Tank",
+    formValue: "Hot Water Tank Replacement and Repair",
     iconKey: "flame",
     badgeShortLabel: "HOT WATER",
     cardImage: "/images/water-heater.jpg",
@@ -269,16 +276,16 @@ export const services = [
       },
       {
         q: "Are hot water tank emergencies covered 24/7 in Edmonton?",
-        a: "Yes. Call +1 (780) 604-6878 any hour if your tank is leaking or has stopped heating."
+        a: "Yes. Call 780-709-1080 any hour if your tank is leaking or has stopped heating."
       }
     ],
     relatedSlugs: ["plumbing-repair", "sump-pumps", "drain-and-sewer"]
   },
   {
     slug: "drain-and-sewer",
-    name: "Drain & Sewer",
-    shortName: "Drain & Sewer",
-    formValue: "Drain & Sewer",
+    name: "Drain Cleaning",
+    shortName: "Drain Cleaning",
+    formValue: "Drain Cleaning",
     iconKey: "waves",
     badgeShortLabel: "DRAIN & SEWER",
     cardImage: "/images/pro1.jpg",
@@ -373,16 +380,16 @@ export const services = [
       },
       {
         q: "Do you clear backed-up basement drains 24/7?",
-        a: "Yes. Call +1 (780) 604-6878 any time for emergency drain clearing in Edmonton, St. Albert, and Sherwood Park."
+        a: "Yes. Call 780-709-1080 any time for emergency drain clearing in Edmonton, St. Albert, and Sherwood Park."
       }
     ],
     relatedSlugs: ["emergency-plumbing", "toilet-services", "sump-pumps"]
   },
   {
     slug: "toilet-services",
-    name: "Toilet Services",
+    name: "Toilet Installation and Repair",
     shortName: "Toilet Services",
-    formValue: "Toilet Install/Repair",
+    formValue: "Toilet Installation and Repair",
     iconKey: "droplet",
     badgeShortLabel: "TOILET CARE",
     cardImage: "/images/bathroom-toilet.jpg",
@@ -458,7 +465,7 @@ export const services = [
       { title: "Clean Workmanship", text: "Careful handling in tight bathrooms with spotless cleanup." }
     ],
     processSteps: [
-      { step: "STEP 1", title: "Turn Off Toilet Valve", text: "Close the small shutoff valve behind the toilet if it is overflowing and call +1 (780) 604-6878." },
+      { step: "STEP 1", title: "Turn Off Toilet Valve", text: "Close the small shutoff valve behind the toilet if it is overflowing and call 780-709-1080." },
       { step: "STEP 2", title: "Diagnose Tank, Seal or Clog", text: "We assess whether clearing, internal rebuild, or a new installation is best and quote upfront." },
       { step: "STEP 3", title: "Repair & Flush Test", text: "We complete the job neatly and verify leak-free flushes." }
     ],
@@ -484,9 +491,9 @@ export const services = [
   },
   {
     slug: "kitchen-and-faucets",
-    name: "Kitchen & Faucets",
+    name: "Kitchen, Vent and Sink Faucet Installation",
     shortName: "Kitchen & Faucets",
-    formValue: "Kitchen/Sink/Faucet",
+    formValue: "Kitchen, Vent and Sink Faucet Installation",
     iconKey: "faucet",
     badgeShortLabel: "KITCHEN & TAP",
     cardImage: "/images/project6.jpg",
@@ -588,9 +595,9 @@ export const services = [
   },
   {
     slug: "sump-pumps",
-    name: "Sump Pumps",
+    name: "Sump Pump New Installation and Repair",
     shortName: "Sump Pumps",
-    formValue: "Sump Pump Service",
+    formValue: "Sump Pump New Installation and Repair",
     iconKey: "shield",
     badgeShortLabel: "SUMP PUMPS",
     cardImage: "/images/sump-pump-installation.jpg",
@@ -662,7 +669,7 @@ export const services = [
     benefits: [
       { title: "Protects Basements", text: "Safeguards drywall, flooring, furnaces, and stored items from groundwater backups." },
       { title: "Quieter Shutdowns", text: "Fresh check valves prevent water hammer and shorten pump cycles." },
-      { title: "24/7 Melt & Storm Dispatch", text: "Call +1 (780) 604-6878 any hour if your sump pit is rising." },
+      { title: "24/7 Melt & Storm Dispatch", text: "Call 780-709-1080 any hour if your sump pit is rising." },
       { title: "Upfront Honest Quotes", text: "Clear pricing with zero pushy upsells." }
     ],
     processSteps: [
@@ -685,10 +692,114 @@ export const services = [
       },
       {
         q: "Do you respond 24/7 if a sump pump fails during a storm?",
-        a: "Yes. Call +1 (780) 604-6878 day or night across Edmonton, St. Albert, and Sherwood Park."
+        a: "Yes. Call 780-709-1080 day or night across Edmonton, St. Albert, and Sherwood Park."
       }
     ],
-    relatedSlugs: ["plumbing-repair", "drain-and-sewer", "hot-water-tanks"]
+    relatedSlugs: ["plumbing-repair", "drain-and-sewer", "leaky-basement-repair"]
+  },
+  {
+    slug: "leaky-basement-repair",
+    name: "Leaky Basement Repair",
+    shortName: "Leaky Basement Repair",
+    formValue: "Leaky Basement Repair",
+    iconKey: "basement",
+    badgeShortLabel: "BASEMENT",
+    cardImage: "/images/pipe-inside2.jpg",
+    cardAlt: "Basement drain, weeping tile, and leak repair service by Toko Rooter in Edmonton",
+    heroImage: "/images/sump-pump-installation.jpg",
+    heroAlt: "Basement water protection and leaky basement plumbing repair in Edmonton",
+    detailImage: "/images/home-tools2.jpg",
+    detailAlt: "Plumber repairing basement water lines and drain connections",
+    cardSummary: "Fast leak detection and lasting repairs for damp basements, weeping floor drains, foundation pipe seepage, and sump backups.",
+    seo: {
+      title: "Leaky Basement Repair Edmonton | Basement Leak & Drain Pros | Toko Rooter",
+      description: "Protect your lower level with leaky basement repair in Edmonton, AB. Toko Rooter fixes basement pipe leaks, weeping drains, and sump backups 24/7.",
+      keywords: "leaky basement repair Edmonton, basement leak plumber Edmonton, basement floor drain backup, weeping tile plumber Edmonton"
+    },
+    heroH1: "Leaky Basement Repair in Edmonton",
+    heroSubtitle: "Pinpoint basement leak diagnostics, drain and weeping-line clearing, and sump system protection across Edmonton, St. Albert, Sherwood Park, Leduc, Spruce Grove, and Stony Plain.",
+    topIssues: [
+      {
+        title: "Damp Floors & Seepage",
+        text: "Moisture pooling near basement walls, utility rooms, or floor drains needs prompt inspection before mold or structural damage sets in."
+      },
+      {
+        title: "Floor Drain Backups",
+        text: "Water rising out of basement floor drains or backing up during heavy rain signals blocked weeping lines or main sewer buildup."
+      },
+      {
+        title: "Leaking Utility Piping",
+        text: "Weeping shutoff valves, sweating cold lines, or failing basement rough-ins quietly soak framing, drywall, and basement flooring."
+      }
+    ],
+    introEyebrow: "BASEMENT PROTECTION",
+    introHeading: "Reliable Leaky Basement Repair & Moisture Prevention",
+    introText: "Spring snowmelt, heavy Alberta storms, and hidden basement pipe leaks can quickly turn a finished lower level into a headache. Toko Rooter traces the exact source—whether a backed-up floor drain, leaking mechanical room pipe, or overwhelmed sump system—and fixes it cleanly with honest upfront quotes.",
+    solutionsHeading: "Leaky Basement Solutions",
+    solutionsSubheading: "Thorough diagnostics and permanent plumbing repairs to keep your basement dry year-round.",
+    solutions: [
+      {
+        title: "Basement Pipe & Valve Repair",
+        image: "/images/home-tools2.jpg",
+        imageAlt: "Technician fixing basement supply lines and shutoff valves",
+        summary: "Tracking and repairing hidden supply leaks, split hose-bib lines, and corroded basement shutoff valves.",
+        points: ["Pressurized supply line checks", "Copper & PEX section replacement", "Drywall-safe targeted repairs"]
+      },
+      {
+        title: "Floor Drain & Weeping Line Clearing",
+        image: "/images/pipe-inside2.jpg",
+        imageAlt: "Auger clearing residential basement floor drain",
+        summary: "Clearing clogged basement floor drains and inspecting weeping tile connections to stop groundwater backups.",
+        points: ["Mechanical drain clearing", "Backwater valve inspection", "Camera check for roots & silt"]
+      },
+      {
+        title: "Sump Pit & Discharge Upgrades",
+        image: "/images/sump-pump-installation.jpg",
+        imageAlt: "Basement sump pump system with sealed lid and PVC check valve",
+        summary: "Installing or repairing sump pumps and check valves so groundwater is pumped safely away from your foundation.",
+        points: ["Submersible pump installation", "Check valve & discharge repair", "Live water-fill testing"]
+      }
+    ],
+    whyUpgradeHeading: "Stop Basement Leaks at the Source",
+    whyUpgradeText: "Mopping up puddles only treats the symptom. Toko Rooter inspects your basement piping, floor drains, backwater valves, and sump pit together so your lower level stays dry through every season.",
+    includedItems: [
+      "Full visual and pressure check of basement water lines and shutoffs",
+      "Floor drain, P-trap, and backwater valve inspection",
+      "Drain clearing and video camera check when backups occur",
+      "Sump pump operation, float, and check-valve verification",
+      "Upfront honest pricing with senior discounts available",
+      "Clean, dry workspace left tidy when finished"
+    ],
+    benefits: [
+      { title: "Protects Finished Basements", text: "Prevents costly damage to carpets, baseboards, drywall, and basement suites." },
+      { title: "24/7 Rapid Response", text: "Call 780-709-1080 day or night when water starts appearing in your basement." },
+      { title: "Complete System Check", text: "We inspect pipes, drains, and sump pumps together so nothing is missed." },
+      { title: "Senior Discounts Available", text: "Honest upfront quotes and fair pricing from a locally Canadian owned team." }
+    ],
+    processSteps: [
+      { step: "STEP 1", title: "Call or Book Online", text: "Call 780-709-1080 or send photos online so we can dispatch quickly across Greater Edmonton." },
+      { step: "STEP 2", title: "Pinpoint Leak Source", text: "We trace the exact pipe, drain, or sump issue causing basement moisture and confirm pricing upfront." },
+      { step: "STEP 3", title: "Fix & Test Dry", text: "We complete the repair cleanly, test drainage and pressure under load, and verify your basement stays dry." }
+    ],
+    faqs: [
+      {
+        q: "What causes water around a basement floor drain in Edmonton?",
+        a: "Water backing up around a floor drain usually indicates a main sewer obstruction, clogged weeping connection, or heavy spring melt exceeding sump capacity."
+      },
+      {
+        q: "Can a leaking basement pipe be fixed without tearing out the whole ceiling?",
+        a: "In most cases, yes. We isolate the exact leaking fitting or pipe section to keep repairs targeted and clean."
+      },
+      {
+        q: "Do you inspect backwater valves and sump pumps during a basement leak call?",
+        a: "Yes. Checking floor drains, backwater valves, and sump discharge lines together ensures all basement water-entry points are protected."
+      },
+      {
+        q: "Do you offer 24/7 dispatch for sudden basement flooding?",
+        a: "Yes. Call 780-709-1080 24 Hours / 7 Days a Week across Edmonton, St. Albert, Sherwood Park, Leduc, Spruce Grove, and Stony Plain."
+      }
+    ],
+    relatedSlugs: ["sump-pumps", "drain-and-sewer", "plumbing-repair"]
   }
 ];
 
@@ -704,7 +815,7 @@ export const emergencyPageData = {
   topCards: [
     {
       title: "Burst Pipes",
-      text: "A burst water pipe can flood flooring and ceilings fast. Shut off your main water valve and call +1 (780) 604-6878 immediately."
+      text: "A burst water pipe can flood flooring and ceilings fast. Shut off your main water valve and call 780-709-1080 immediately."
     },
     {
       title: "Sewer Backups",
@@ -780,7 +891,7 @@ export const emergencyPageData = {
   faqs: [
     {
       q: "What should I do first during a burst pipe emergency?",
-      a: "Turn off your main water shutoff valve right away, open a low tap to drain pressure, and call +1 (780) 604-6878."
+      a: "Turn off your main water shutoff valve right away, open a low tap to drain pressure, and call 780-709-1080."
     },
     {
       q: "Are you open 24/7 for plumbing emergencies?",
@@ -792,7 +903,7 @@ export const emergencyPageData = {
     },
     {
       q: "What if I want to send details before calling for a non-urgent leak?",
-      a: "Use our Contact & Quote page to submit details, or call +1 (780) 604-6878 any time."
+      a: "Use our Contact & Quote page to submit details, or call 780-709-1080 any time."
     }
   ]
 };
@@ -845,7 +956,7 @@ export const serviceAreas = [
       },
       {
         q: "Do you handle both 24/7 emergencies and routine fixture installs in Edmonton?",
-        a: "Yes. Call +1 (780) 604-6878 any hour for emergencies or book hot water tanks, toilets, sinks, and sump pump services online."
+        a: "Yes. Call 780-709-1080 any hour for emergencies or book hot water tanks, toilets, sinks, and sump pump services online."
       },
       {
         q: "What is your typical emergency response time in Edmonton?",
@@ -868,7 +979,7 @@ export const serviceAreas = [
     introHeading: "Dependable Plumbing Services in St. Albert",
     introParagraphs: [
       "Toko Rooter serves St. Albert homeowners across Grandin, Braeside, Akinsdale, Lacombe Park, Erin Ridge, and Sturgeon Heights with upfront quotes and careful, respectful workmanship.",
-      "From leaking hot water tanks and kitchen vanity setups to stubborn main line sewer clogs and sump pump testing, call +1 (780) 604-6878 any time—24 Hours / 7 Days a Week."
+      "From leaking hot water tanks and kitchen vanity setups to stubborn main line sewer clogs and sump pump testing, call 780-709-1080 any time—24 Hours / 7 Days a Week."
     ],
     neighbourhoodHighlights: [
       "Grandin, Braeside & Mission",
@@ -899,7 +1010,7 @@ export const serviceAreas = [
       },
       {
         q: "Can you respond to St. Albert emergencies at night or weekends?",
-        a: "Yes. Call +1 (780) 604-6878 any time for burst pipes, overflows, or sewer backups."
+        a: "Yes. Call 780-709-1080 any time for burst pipes, overflows, or sewer backups."
       },
       {
         q: "Do you run sewer camera inspections in St. Albert?",
@@ -914,7 +1025,7 @@ export const serviceAreas = [
     fullLabel: "Sherwood Park, AB",
     seo: {
       title: "Plumber Sherwood Park AB | Hot Water Tanks, Drains & 24/7 Service | Toko Rooter",
-      description: "Trusted plumber serving Sherwood Park, AB 24/7. Call Toko Rooter at +1 (780) 604-6878 for plumbing repairs, hot water tanks, drain cleaning & sump pumps.",
+      description: "Trusted plumber serving Sherwood Park, AB 24/7. Call Toko Rooter at 780-709-1080 for plumbing repairs, hot water tanks, drain cleaning & sump pumps.",
       keywords: "plumber Sherwood Park, Sherwood Park plumbing repair, hot water tank Sherwood Park, drain cleaning Sherwood Park, emergency plumber Sherwood Park"
     },
     heroH1: "Trusted Plumber Serving Sherwood Park, AB",
@@ -922,7 +1033,7 @@ export const serviceAreas = [
     introHeading: "Honest Plumbing & Drain Service in Sherwood Park",
     introParagraphs: [
       "Sherwood Park residents in Glen Allan, Brentwood, Mills Haven, Heritage Hills, Emerald Hills, and Summerwood count on Toko Rooter for straightforward plumbing advice and upfront pricing.",
-      "We are locally Canadian owned and available 24 Hours / 7 Days a Week at +1 (780) 604-6878 for urgent leaks, tank swaps, drain clearing, and residential fixture installations."
+      "We are locally Canadian owned and available 24 Hours / 7 Days a Week at 780-709-1080 for urgent leaks, tank swaps, drain clearing, and residential fixture installations."
     ],
     neighbourhoodHighlights: [
       "Glen Allan, Brentwood & Mills Haven",
@@ -949,7 +1060,7 @@ export const serviceAreas = [
     faqs: [
       {
         q: "Does Toko Rooter dispatch 24/7 to Sherwood Park?",
-        a: "Yes. Call +1 (780) 604-6878 any hour for emergency or scheduled plumbing in Sherwood Park."
+        a: "Yes. Call 780-709-1080 any hour for emergency or scheduled plumbing in Sherwood Park."
       },
       {
         q: "What plumbing services do you provide in Sherwood Park?",
@@ -957,7 +1068,169 @@ export const serviceAreas = [
       },
       {
         q: "How do I book a quote in Sherwood Park?",
-        a: "Select Sherwood Park on our Contact & Quote page or call +1 (780) 604-6878 directly."
+        a: "Select Sherwood Park on our Contact & Quote page or call 780-709-1080 directly."
+      }
+    ]
+  },
+  {
+    slug: "leduc",
+    city: "Leduc",
+    province: "Alberta",
+    fullLabel: "Leduc, AB",
+    seo: {
+      title: "Plumber Leduc AB | 24/7 Plumbing, Hot Water Tanks & Drain Cleaning | Toko Rooter",
+      description: "Locally Canadian owned plumber serving Leduc, AB 24/7. Call Toko Rooter at 780-709-1080 for plumbing services, drain cleaning, hot water tanks & leaky basement repair.",
+      keywords: "plumber Leduc, Leduc plumbing repair, drain cleaning Leduc, hot water tank Leduc, emergency plumber Leduc"
+    },
+    heroH1: "Trusted Plumber Serving Leduc, AB",
+    heroSubtitle: "Fast, reliable 24/7 plumbing services, drain cleaning, hot water tank replacement, sump pumps, and leaky basement repair for Leduc homes and businesses.",
+    introHeading: "24/7 Plumbing & Drain Services in Leduc",
+    introParagraphs: [
+      "Toko Rooter serves Leduc homeowners and commercial properties across Linsford Park, Meadowview, Southfork, Deer Valley, and Willow Park with honest quotes and dependable workmanship.",
+      "Whether you need urgent burst pipe repair, hot water tank replacement, drain cleaning, or leaky basement repair, call 780-709-1080 24 Hours / 7 Days a Week—with Senior Discounts Available."
+    ],
+    neighbourhoodHighlights: [
+      "Linsford Park, Alexandra Park & Corinthia Park",
+      "Meadowview, Southfork & Deer Valley",
+      "Willow Park, Caledonia & Tribute",
+      "Blackstone, Robinson & Woodbend",
+      "Bridgeport, Lakeside & Suntree",
+      "Leduc Business Park & Commercial"
+    ],
+    localChallenges: [
+      {
+        title: "Hot Water Tank Replacements",
+        text: "Fast, neat removal and installation of standard and tankless water heaters for busy Leduc households."
+      },
+      {
+        title: "Leaky Basement & Sump Care",
+        text: "Protecting Leduc basements during spring snowmelt and summer storms with sump pump installs and leak repair."
+      },
+      {
+        title: "Main Line Drain Cleaning",
+        text: "Thorough mechanical rooter clearing and camera inspections for slow or backed-up drains."
+      }
+    ],
+    faqs: [
+      {
+        q: "Does Toko Rooter provide 24/7 plumbing service in Leduc?",
+        a: "Yes. Call 780-709-1080 any hour for emergency or scheduled plumbing and sewer drain solutions in Leduc."
+      },
+      {
+        q: "Do you offer senior discounts in Leduc?",
+        a: "Yes. Senior Discounts Available on our residential plumbing, hot water tank, and drain services."
+      },
+      {
+        q: "What services do you offer in Leduc?",
+        a: "Plumbing services, drain cleaning, hot water tank replacement and repair, kitchen/vent/sink faucet installation, toilet installation and repair, sump pumps, and leaky basement repair."
+      }
+    ]
+  },
+  {
+    slug: "spruce-grove",
+    city: "Spruce Grove",
+    province: "Alberta",
+    fullLabel: "Spruce Grove, AB",
+    seo: {
+      title: "Plumber Spruce Grove AB | 24/7 Plumbing, Drains & Hot Water Tanks | Toko Rooter",
+      description: "Reliable 24/7 plumber in Spruce Grove, AB. Call Toko Rooter at 780-709-1080 for plumbing repairs, drain cleaning, hot water tanks, sump pumps & leaky basement repair.",
+      keywords: "plumber Spruce Grove, Spruce Grove plumbing services, drain cleaning Spruce Grove, hot water tank Spruce Grove, emergency plumber Spruce Grove"
+    },
+    heroH1: "Reliable Plumber Serving Spruce Grove, AB",
+    heroSubtitle: "24/7 residential and commercial plumbing services, drain cleaning, hot water tanks, fixture installs, and basement leak protection in Spruce Grove.",
+    introHeading: "Dependable Plumbing & Drain Solutions in Spruce Grove",
+    introParagraphs: [
+      "Spruce Grove families in Woodhaven, Harvest Ridge, Prescott, Kenton, Deer Park, and Jespersen trust Toko Rooter for fast, professional service and upfront pricing.",
+      "From sump pump installations and leaky basement repairs to kitchen faucet hookups and 24/7 sewer drain solutions, call 780-709-1080 any time."
+    ],
+    neighbourhoodHighlights: [
+      "Woodhaven, Broxton Park & Brookwood",
+      "Harvest Ridge, Prescott & Tonewood",
+      "Deer Park, Kenton & Jespersen",
+      "Stoneshire, Legacy Park & Links",
+      "Aspen Glen, Grove Meadows & Hilldowns",
+      "Spruce Grove Commercial Corridor"
+    ],
+    localChallenges: [
+      {
+        title: "Sump Pumps & Basement Leaks",
+        text: "Keeping lower levels dry with reliable sump pump installs, check valve replacements, and leaky basement repairs."
+      },
+      {
+        title: "Kitchen, Sink & Toilet Installs",
+        text: "Clean installation and repair of kitchen faucets, sink vents, vanities, and toilets for all major brands."
+      },
+      {
+        title: "24/7 Drain & Tank Service",
+        text: "Rapid response when a hot water tank leaks or a main drain backs up after hours."
+      }
+    ],
+    faqs: [
+      {
+        q: "Can Toko Rooter dispatch to Spruce Grove 24/7?",
+        a: "Yes. We provide 24/7 plumbing and sewer drain solutions across Spruce Grove—call 780-709-1080."
+      },
+      {
+        q: "Are senior discounts available for Spruce Grove homeowners?",
+        a: "Yes. Senior Discounts Available—mention it when calling 780-709-1080 or submitting your quote request."
+      },
+      {
+        q: "Do you handle both residential and commercial plumbing in Spruce Grove?",
+        a: "Yes. We handle residential and commercial plumbing repairs, drain cleaning, hot water tanks, and fixtures."
+      }
+    ]
+  },
+  {
+    slug: "stony-plain",
+    city: "Stony Plain",
+    province: "Alberta",
+    fullLabel: "Stony Plain, AB",
+    seo: {
+      title: "Plumber Stony Plain AB | 24/7 Plumbing & Drain Cleaning | Toko Rooter",
+      description: "Trusted plumber serving Stony Plain, AB 24/7. Call Toko Rooter at 780-709-1080 for plumbing services, drain cleaning, hot water tanks, sump pumps & leaky basement repair.",
+      keywords: "plumber Stony Plain, Stony Plain plumbing repair, drain cleaning Stony Plain, hot water tank Stony Plain, emergency plumber Stony Plain"
+    },
+    heroH1: "Trusted Plumber Serving Stony Plain, AB",
+    heroSubtitle: "Locally Canadian owned 24/7 plumbing, drain cleaning, hot water tank repair, sump pump installation, and leaky basement repair in Stony Plain.",
+    introHeading: "Honest Plumbing & Sewer Drain Service in Stony Plain",
+    introParagraphs: [
+      "Homeowners and businesses in Stony Plain—from Genesis on the Lakes and Silverstone to Meridian Heights, Woodlands, and High Park—count on Toko Rooter for prompt, honest plumbing care.",
+      "Call 780-709-1080 24 Hours / 7 Days a Week for upfront quotes, careful workmanship, and Senior Discounts Available."
+    ],
+    neighbourhoodHighlights: [
+      "Meridian Heights, High Park & Woodlands",
+      "Silverstone, Genesis on the Lakes & Brickyard",
+      "Forest Green, Lake Westerra & Southridge",
+      "Fairways, St. Andrews & Willow Park",
+      "Downtown Stony Plain & Jutland Ridge",
+      "North Business Park"
+    ],
+    localChallenges: [
+      {
+        title: "Older Home Sewer Clearing",
+        text: "Clearing tree roots and buildup from mature Stony Plain sewer laterals using rooters and inspection cameras."
+      },
+      {
+        title: "Winter Pipe & Tank Protection",
+        text: "Repairing cold-weather pipe leaks and replacing failing hot water tanks quickly."
+      },
+      {
+        title: "Sump Pump & Basement Repair",
+        text: "Preventing spring melt flooding with sump pump maintenance and leaky basement repairs."
+      }
+    ],
+    faqs: [
+      {
+        q: "Does Toko Rooter serve Stony Plain 24/7?",
+        a: "Yes. Call 780-709-1080 day or night for emergency or scheduled plumbing service in Stony Plain."
+      },
+      {
+        q: "Do you offer senior discounts in Stony Plain?",
+        a: "Yes. Senior Discounts Available on our plumbing, hot water tank, and drain services."
+      },
+      {
+        q: "How do I book a plumber in Stony Plain?",
+        a: "Call 780-709-1080 directly or select Stony Plain on our Contact & Quote page."
       }
     ]
   }
@@ -1017,7 +1290,7 @@ export const faqCategories = [
     items: [
       {
         q: "What should I do during a burst pipe or sudden water leak?",
-        a: "Turn off your main water shutoff valve right away, relieve tap pressure, and call Toko Rooter at +1 (780) 604-6878."
+        a: "Turn off your main water shutoff valve right away, relieve tap pressure, and call Toko Rooter at 780-709-1080."
       },
       {
         q: "Why does my toilet keep running after flushing?",
@@ -1063,7 +1336,11 @@ export const faqCategories = [
       },
       {
         q: "What areas around Edmonton do you service?",
-        a: "We serve Edmonton, St. Albert, and Sherwood Park—locally Canadian owned and operated."
+        a: "We serve Edmonton, St. Albert, Sherwood Park, Leduc, Spruce Grove, and Stony Plain—locally Canadian owned and operated."
+      },
+      {
+        q: "Do you offer senior discounts?",
+        a: "Yes. Senior Discounts Available on our residential plumbing, hot water tank, and drain cleaning services."
       },
       {
         q: "How fast can you dispatch for urgent plumbing issues?",
@@ -1071,7 +1348,7 @@ export const faqCategories = [
       },
       {
         q: "How do I request a quote or book a service call?",
-        a: "Call +1 (780) 604-6878 any hour or submit your details on our Contact page."
+        a: "Call 780-709-1080 any hour or submit your details on our Contact page."
       }
     ]
   }

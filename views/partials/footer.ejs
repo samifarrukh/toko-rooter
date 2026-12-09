@@ -14,7 +14,7 @@
           >
         </a>
         <p class="font-['Lato',sans-serif] text-[13.5px] sm:text-[15px] font-medium text-white/95 leading-[19px] sm:leading-[22px]">
-          <%= businessInfo.name %> provides honest, dependable plumbing, hot water tank, and drain services in Edmonton. <%= businessInfo.ownership %>.
+          <%= businessInfo.name %> — <%= businessInfo.tagline %>. <%= businessInfo.ownership %> · Senior Discounts Available.
         </p>
       </div>
 
@@ -52,6 +52,14 @@
             </div>
           </div>
 
+          <div class="flex items-start gap-2 sm:gap-3">
+            <i class="fas fa-globe mt-1 text-white shrink-0 text-xs sm:text-sm" aria-hidden="true"></i>
+            <div class="min-w-0">
+              <p class="font-bold text-white">Website</p>
+              <a href="<%= businessInfo.website %>" target="_blank" rel="noopener noreferrer" class="font-semibold hover:underline break-all">www.tokorooter.ca</a>
+            </div>
+          </div>
+
           <% if (businessInfo.email) { %>
             <div class="flex items-start gap-2 sm:gap-3">
               <i class="fas fa-envelope mt-1 text-white shrink-0 text-xs sm:text-sm" aria-hidden="true"></i>
@@ -60,19 +68,17 @@
                 <a href="mailto:<%= businessInfo.email %>" class="font-semibold hover:underline break-all"><%= businessInfo.email %></a>
               </div>
             </div>
-          <% } else { %>
-            <div class="flex items-start gap-2 sm:gap-3">
-              <i class="fas fa-map-marker-alt mt-1 text-white shrink-0 text-xs sm:text-sm" aria-hidden="true"></i>
-              <div>
-                <p class="font-bold text-white">Areas Served</p>
-                <p class="text-[12.5px] sm:text-[14px] leading-snug">
-                  <a href="/service-areas/edmonton/" class="hover:underline">Edmonton</a>,
-                  <a href="/service-areas/st-albert/" class="hover:underline">St. Albert</a>,
-                  <a href="/service-areas/sherwood-park/" class="hover:underline">Sherwood Park</a>
-                </p>
-              </div>
-            </div>
           <% } %>
+
+          <div class="flex items-start gap-2 sm:gap-3">
+            <i class="fas fa-map-marker-alt mt-1 text-white shrink-0 text-xs sm:text-sm" aria-hidden="true"></i>
+            <div>
+              <p class="font-bold text-white">Areas Served</p>
+              <p class="text-[12.5px] sm:text-[14px] leading-snug">
+                <% serviceAreas.forEach(function(area, idx) { %><a href="/service-areas/<%= area.slug %>/" class="hover:underline"><%= area.city %></a><%= idx < serviceAreas.length - 1 ? ', ' : '' %><% }); %>
+              </p>
+            </div>
+          </div>
         </div>
       </div>
 

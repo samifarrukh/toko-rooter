@@ -15,15 +15,19 @@ export function buildPlumberSchema(baseUrl) {
     "@type": "Plumber",
     "@id": `${baseUrl}/#plumber`,
     name: businessInfo.name,
-    description: `${businessInfo.ownership}. 24/7 plumbing repair, hot water tanks, drain and sewer cleaning, toilet services, kitchen faucets, and sump pumps across Edmonton, St. Albert, and Sherwood Park, Alberta.`,
+    description: `${businessInfo.ownership}. 24/7 plumbing services, drain cleaning, hot water tank replacement and repair, kitchen/vent/sink faucet installation, toilet installation and repair, sump pump installation and repair, and leaky basement repair across Edmonton, St. Albert, Sherwood Park, Leduc, Spruce Grove, and Stony Plain, Alberta.`,
     url: baseUrl,
+    sameAs: [businessInfo.website],
     telephone: businessInfo.phone,
     logo: `${baseUrl}${businessInfo.logo}`,
     image: `${baseUrl}/assets/aistudio/53608_7ddca9c8.jpg`,
     areaServed: [
       { "@type": "City", name: "Edmonton", addressRegion: "AB", addressCountry: "CA" },
       { "@type": "City", name: "St. Albert", addressRegion: "AB", addressCountry: "CA" },
-      { "@type": "City", name: "Sherwood Park", addressRegion: "AB", addressCountry: "CA" }
+      { "@type": "City", name: "Sherwood Park", addressRegion: "AB", addressCountry: "CA" },
+      { "@type": "City", name: "Leduc", addressRegion: "AB", addressCountry: "CA" },
+      { "@type": "City", name: "Spruce Grove", addressRegion: "AB", addressCountry: "CA" },
+      { "@type": "City", name: "Stony Plain", addressRegion: "AB", addressCountry: "CA" }
     ],
     openingHoursSpecification: [
       {
@@ -82,7 +86,10 @@ export function buildServiceSchema(baseUrl, service, canonicalPath) {
     areaServed: [
       { "@type": "City", name: "Edmonton" },
       { "@type": "City", name: "St. Albert" },
-      { "@type": "City", name: "Sherwood Park" }
+      { "@type": "City", name: "Sherwood Park" },
+      { "@type": "City", name: "Leduc" },
+      { "@type": "City", name: "Spruce Grove" },
+      { "@type": "City", name: "Stony Plain" }
     ]
   };
 }
