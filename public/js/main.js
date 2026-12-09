@@ -125,40 +125,139 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // Form validation feedback before submit
+  // Form validation + immediate WhatsApp redirect on submit
   document.querySelectorAll("form[data-validated-form]").forEach((form) => {
     form.addEventListener("submit", (e) => {
+      e.preventDefault();
+
       const errorBox = form.querySelector("[data-form-error]");
+      const statusBox = form.querySelector("[data-whatsapp-status]");
+      const honeypotInput = form.querySelector("[name='website_url']");
       const nameInput = form.querySelector("[name='name']");
       const phoneInput = form.querySelector("[name='phone']");
       const emailInput = form.querySelector("[name='email']");
+      const addressInput = form.querySelector("[name='address']");
+      const locationInput = form.querySelector("[name='location']");
+      const serviceInput = form.querySelector("[name='service']");
+      const dateInput = form.querySelector("[name='preferredDate']");
+      const timeChecked = form.querySelector("[name='arrivalWindow']:checked") || form.querySelector("[name='arrivalWindow']");
       const msgInput = form.querySelector("[name='message']");
-      const errors = [];
+      const photoInput = form.querySelector("input[type='file'][name='photos']");
 
-      if (nameInput && nameInput.value.trim().length < 2) {
+      if (honeypotInput && honeypotInput.value.trim().length > 0) {
+        return;
+      }
+
+      const errors = [];
+      const nameVal = nameInput ? nameInput.value.trim() : "";
+      const phoneVal = phoneInput ? phoneInput.value.trim() : "";
+      const emailVal = emailInput ? emailInput.value.trim() : "";
+      const addressVal = addressInput ? addressInput.value.trim() : "";
+      const locationVal = locationInput ? locationInput.value.trim() : "";
+      const serviceVal = serviceInput ? serviceInput.value.trim() : "Plumbing Services";
+      const dateVal = dateInput ? dateInput.value.trim() : "";
+      const timeVal = timeChecked ? timeChecked.value.trim() : "";
+      const msgVal = msgInput ? msgInput.value.trim() : "";
+
+      if (nameInput && nameVal.length < 2) {
         errors.push("Please enter your full name.");
       }
       if (phoneInput) {
-        const digits = phoneInput.value.replace(/\D/g, "");
+        const digits = phoneVal.replace(/\D/g, "");
         if (digits.length < 10) {
           errors.push("Please provide a valid 10-digit phone number.");
         }
       }
-      if (emailInput && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailInput.value.trim())) {
+      if (emailInput && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailVal)) {
         errors.push("Please enter a valid email address.");
       }
-      if (msgInput && msgInput.value.trim().length < 5) {
+      if (addressInput && addressInput.hasAttribute("required") && addressVal.length < 3) {
+        errors.push("Please enter your property street address.");
+      }
+      if (msgInput && msgVal.length < 3) {
         errors.push("Please describe how we can help.");
       }
 
       if (errors.length > 0) {
-        e.preventDefault();
+        if (statusBox) statusBox.classList.add("hidden");
         if (errorBox) {
           errorBox.textContent = errors.join(" ");
           errorBox.classList.remove("hidden");
         }
-      } else if (errorBox) {
+        return;
+      }
+
+      if (errorBox) {
         errorBox.classList.add("hidden");
+      }
+
+      const fullAddress = [addressVal, locationVal].filter(Boolean).join(", ") || "Not specified";
+      const photoNames = photoInput && photoInput.files && photoInput.files.length > 0
+        ? Array.from(photoInput.files).slice(0, 5).map((f) => f.name).join(", ")
+        : "";
+
+      const detailParts = [msgVal];
+      if (photoNames) {
+        detailParts.push(`Attached Photos: ${photoNames}`);
+      }
+
+      const whatsappLines = [
+        "Hello! I would like to book a plumbing service.",
+        `Name: ${nameVal}`,
+        `Phone: ${phoneVal}`,
+        `Email: ${emailVal}`,
+        `Service Required: ${serviceVal || "Plumbing Services"}`,
+        `Preferred Date: ${dateVal || "Flexible / As soon as possible"}`,
+        `Preferred Time: ${timeVal || "ASAP / Flexible"}`,
+        `Property Address: ${fullAddress}`,
+        `Additional Details: ${detailParts.join(" | ")}`,
+        "",
+        "Please contact me to confirm my appointment."
+      ];
+
+      const whatsappBase = form.getAttribute("data-whatsapp-url") || "https://wa.me/17806046878";
+      const whatsappUrl = `${whatsappBase}?text=${encodeURIComponent(whatsappLines.join("\n"))}`;
+
+      // Save lead to backend asynchronously without blocking or redirecting to a thank-you page
+      try {
+        fetch(form.getAttribute("action") || "/booking", {
+          method: "POST",
+          body: new FormData(form)
+        }).catch(() => {});
+      } catch (_err) {}
+
+      if (statusBox) {
+        statusBox.textContent = "";
+        const textSpan = document.createElement("span");
+        textSpan.textContent = "Opening WhatsApp with your booking details...";
+        const actionLink = document.createElement("a");
+        actionLink.href = whatsappUrl;
+        actionLink.target = "_blank";
+        actionLink.rel = "noopener noreferrer";
+        actionLink.className = "font-bold text-[#027EC8] underline whitespace-nowrap";
+        actionLink.textContent = "Open WhatsApp Now →";
+        statusBox.appendChild(textSpan);
+        statusBox.appendChild(actionLink);
+        statusBox.classList.remove("hidden");
+      }
+
+      let isInIframe = false;
+      try {
+        isInIframe = window.self !== window.top;
+      } catch (_err) {
+        isInIframe = true;
+      }
+
+      if (isInIframe) {
+        const tempLink = document.createElement("a");
+        tempLink.href = whatsappUrl;
+        tempLink.target = "_blank";
+        tempLink.rel = "noopener noreferrer";
+        document.body.appendChild(tempLink);
+        tempLink.click();
+        tempLink.remove();
+      } else {
+        window.location.assign(whatsappUrl);
       }
     });
   });

@@ -6,7 +6,7 @@ export const businessInfo = {
   phone: "780-709-1080",
   phoneDisplay: "780-709-1080",
   phoneHref: "tel:+17807091080",
-  whatsappHref: "https://wa.me/17807091080",
+  whatsappHref: "https://wa.me/17806046878",
   website: "https://www.tokorooter.ca/",
   email: process.env.BUSINESS_EMAIL && process.env.BUSINESS_EMAIL.includes("@") ? process.env.BUSINESS_EMAIL : null,
   hours: "24 Hours / 7 Days a Week",
@@ -915,6 +915,7 @@ export const serviceAreas = [
     city: "Edmonton",
     province: "Alberta",
     fullLabel: "Edmonton, AB",
+    cardImage: "/assets/aistudio/edmonton-2__1__4f2294f2.jpg",
     seo: {
       title: "Plumber Edmonton AB | 24/7 Plumbing, Hot Water Tanks & Drain Service | Toko Rooter",
       description: "Locally Canadian owned and operated. Toko Rooter provides 24/7 plumbing repair, hot water tanks, drain & sewer cleaning, and sump pumps across Edmonton, AB.",
@@ -969,6 +970,7 @@ export const serviceAreas = [
     city: "St. Albert",
     province: "Alberta",
     fullLabel: "St. Albert, AB",
+    cardImage: "/assets/aistudio/st-Albert-hero-downtown.-large__1__5b417e13.jpg",
     seo: {
       title: "Plumber St. Albert AB | 24/7 Plumbing & Drain Cleaning | Toko Rooter",
       description: "Reliable 24/7 plumbing repair, hot water tanks, drain & sewer cleaning, toilet repairs & sump pumps in St. Albert, AB from Toko Rooter.",
@@ -1023,6 +1025,7 @@ export const serviceAreas = [
     city: "Sherwood Park",
     province: "Alberta",
     fullLabel: "Sherwood Park, AB",
+    cardImage: "/assets/aistudio/Sherwood_Park__AB_95029fb1.jpg",
     seo: {
       title: "Plumber Sherwood Park AB | Hot Water Tanks, Drains & 24/7 Service | Toko Rooter",
       description: "Trusted plumber serving Sherwood Park, AB 24/7. Call Toko Rooter at 780-709-1080 for plumbing repairs, hot water tanks, drain cleaning & sump pumps.",
@@ -1077,6 +1080,7 @@ export const serviceAreas = [
     city: "Leduc",
     province: "Alberta",
     fullLabel: "Leduc, AB",
+    cardImage: "/assets/aistudio/Leduc__AB_2e78d5f6.jpg",
     seo: {
       title: "Plumber Leduc AB | 24/7 Plumbing, Hot Water Tanks & Drain Cleaning | Toko Rooter",
       description: "Locally Canadian owned plumber serving Leduc, AB 24/7. Call Toko Rooter at 780-709-1080 for plumbing services, drain cleaning, hot water tanks & leaky basement repair.",
@@ -1131,6 +1135,7 @@ export const serviceAreas = [
     city: "Spruce Grove",
     province: "Alberta",
     fullLabel: "Spruce Grove, AB",
+    cardImage: "/assets/aistudio/Spruce_Grove__AB_e61de29a.jpg",
     seo: {
       title: "Plumber Spruce Grove AB | 24/7 Plumbing, Drains & Hot Water Tanks | Toko Rooter",
       description: "Reliable 24/7 plumber in Spruce Grove, AB. Call Toko Rooter at 780-709-1080 for plumbing repairs, drain cleaning, hot water tanks, sump pumps & leaky basement repair.",
@@ -1185,6 +1190,8 @@ export const serviceAreas = [
     city: "Stony Plain",
     province: "Alberta",
     fullLabel: "Stony Plain, AB",
+    cardImage: "/assets/aistudio/Stony_Plain__AB_c6b3cb48.jpg",
+    cardImagePos: "object-[center_72%]",
     seo: {
       title: "Plumber Stony Plain AB | 24/7 Plumbing & Drain Cleaning | Toko Rooter",
       description: "Trusted plumber serving Stony Plain, AB 24/7. Call Toko Rooter at 780-709-1080 for plumbing services, drain cleaning, hot water tanks, sump pumps & leaky basement repair.",

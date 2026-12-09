@@ -5,9 +5,9 @@
   <!-- Location-Specific Hero Section -->
   <section class="hero-banner">
     <img
-      src="<%= businessInfo.heroBackdrop %>"
+      src="<%= area.cardImage || businessInfo.heroBackdrop %>"
       alt="Toko Rooter plumbing, hot water tank, and drain service in <%= area.fullLabel %>"
-      class="hero-banner-bg"
+      class="hero-banner-bg <%= area.cardImagePos || 'object-center' %>"
       referrerpolicy="no-referrer"
     >
     <div class="hero-banner-scrim"></div>

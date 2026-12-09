@@ -6,6 +6,7 @@ const plumberSchema = new mongoose.Schema({
   phone: { type: String, required: true, trim: true },
   service: { type: String, required: true, trim: true },
   location: { type: String, default: "Edmonton, AB", trim: true },
+  address: { type: String, default: "", trim: true },
   formType: { type: String, default: "Service Request", trim: true },
   preferredDate: { type: String, default: "", trim: true },
   arrivalWindow: { type: String, default: "", trim: true },

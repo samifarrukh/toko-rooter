@@ -238,7 +238,7 @@ router.get("/service-areas/:slug", (req, res, next) => {
     description: area.seo.description,
     keywords: area.seo.keywords,
     canonicalPath,
-    ogImage: "/assets/aistudio/53608_7ddca9c8.jpg",
+    ogImage: area.cardImage || "/assets/aistudio/53608_7ddca9c8.jpg",
     breadcrumbs: [
       { name: "Home", path: "/" },
       { name: area.fullLabel, path: canonicalPath }
@@ -364,8 +364,9 @@ router.post("/booking", handleOptionalUpload, async (req, res) => {
     const name = asCleanString(req.body.name, 120);
     const email = asCleanString(req.body.email, 160);
     const phone = asCleanString(req.body.phone, 40);
-    const service = asCleanString(req.body.service, 100) || "Plumbing Repair";
+    const service = asCleanString(req.body.service, 100) || "Plumbing Services";
     const location = asCleanString(req.body.location, 100) || "Edmonton, AB";
+    const address = asCleanString(req.body.address, 200);
     const formType = asCleanString(req.body.formType, 100) || "Service Request";
     const preferredDate = asCleanString(req.body.preferredDate, 40);
     const arrivalWindow = asCleanString(req.body.arrivalWindow, 40);
@@ -388,6 +389,7 @@ router.post("/booking", handleOptionalUpload, async (req, res) => {
       phone,
       service,
       location,
+      address,
       formType,
       preferredDate,
       arrivalWindow,

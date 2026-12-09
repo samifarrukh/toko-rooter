@@ -152,7 +152,7 @@
 
             <!-- Panel 1: Quote / Booking Form -->
             <div data-form-panel="quote">
-              <form action="/booking" method="POST" enctype="multipart/form-data" data-validated-form class="space-y-4">
+              <form action="/booking" method="POST" enctype="multipart/form-data" data-validated-form data-whatsapp-url="<%= businessInfo.whatsappHref %>" class="space-y-4">
                 <input type="hidden" name="formType" value="Quote Request">
                 <input type="text" name="website_url" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
 
@@ -183,6 +183,11 @@
                       <option value="Other Edmonton Region" <%= selectedLocation === 'Other Edmonton Region' ? 'selected' : '' %>>Other Edmonton Area</option>
                     </select>
                   </div>
+                </div>
+
+                <div>
+                  <label for="q-address" class="block text-xs font-bold text-[#030c10] mb-1.5">Property Street Address *</label>
+                  <input id="q-address" type="text" name="address" required placeholder="e.g., 12345 100 Ave NW" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#027EC8]">
                 </div>
 
                 <div class="grid sm:grid-cols-2 gap-4">
@@ -239,18 +244,20 @@
                   </div>
                 </div>
 
+                <div data-whatsapp-status class="hidden bg-emerald-50 border border-emerald-200 text-emerald-900 text-sm p-3.5 rounded flex flex-wrap items-center justify-between gap-3"></div>
+
                 <button type="submit" class="btn-crimson w-full justify-center !py-3">
-                  Submit Quote &amp; Service Request
+                  <i class="fab fa-whatsapp text-base" aria-hidden="true"></i>
+                  <span>Book Appointment via WhatsApp</span>
                 </button>
               </form>
             </div>
 
             <!-- Panel 2: General Contact Form -->
             <div data-form-panel="general" class="hidden">
-              <form action="/booking" method="POST" data-validated-form class="space-y-4">
+              <form action="/booking" method="POST" data-validated-form data-whatsapp-url="<%= businessInfo.whatsappHref %>" class="space-y-4">
                 <input type="hidden" name="formType" value="General Contact">
                 <input type="hidden" name="service" value="General Inquiry">
-                <input type="hidden" name="location" value="Edmonton, AB">
                 <input type="text" name="website_url" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
 
                 <div data-form-error class="hidden bg-red-50 border border-red-200 text-[#9C161B] text-sm font-medium p-3 rounded"></div>
@@ -271,13 +278,32 @@
                   </div>
                 </div>
 
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="c-location" class="block text-xs font-bold text-[#030c10] mb-1.5">City / Community</label>
+                    <select id="c-location" name="location" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] bg-white focus:outline-none focus:border-[#027EC8]">
+                      <% serviceAreas.forEach(function(area) { %>
+                        <option value="<%= area.fullLabel %>" <%= selectedLocation === area.fullLabel ? 'selected' : '' %>><%= area.fullLabel %></option>
+                      <% }); %>
+                      <option value="Other Edmonton Region">Other Edmonton Area</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="c-address" class="block text-xs font-bold text-[#030c10] mb-1.5">Property Address (Optional)</label>
+                    <input id="c-address" type="text" name="address" placeholder="Street address" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#027EC8]">
+                  </div>
+                </div>
+
                 <div>
                   <label for="c-message" class="block text-xs font-bold text-[#030c10] mb-1.5">Message *</label>
                   <textarea id="c-message" name="message" rows="5" required placeholder="How can our Edmonton plumbing team help you?" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#027EC8]"></textarea>
                 </div>
 
+                <div data-whatsapp-status class="hidden bg-emerald-50 border border-emerald-200 text-emerald-900 text-sm p-3.5 rounded flex flex-wrap items-center justify-between gap-3"></div>
+
                 <button type="submit" class="btn-crimson w-full justify-center !py-3">
-                  Send Message
+                  <i class="fab fa-whatsapp text-base" aria-hidden="true"></i>
+                  <span>Submit &amp; Send via WhatsApp</span>
                 </button>
               </form>
             </div>
