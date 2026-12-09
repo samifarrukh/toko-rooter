@@ -19,7 +19,7 @@ export function buildPlumberSchema(baseUrl) {
     url: baseUrl,
     telephone: businessInfo.phone,
     logo: `${baseUrl}${businessInfo.logo}`,
-    image: `${baseUrl}/images/hero-plumbing-backdrop.jpg`,
+    image: `${baseUrl}/assets/aistudio/53608_7ddca9c8.jpg`,
     areaServed: [
       { "@type": "City", name: "Edmonton", addressRegion: "AB", addressCountry: "CA" },
       { "@type": "City", name: "St. Albert", addressRegion: "AB", addressCountry: "CA" },
@@ -108,7 +108,7 @@ export function buildSeoPayload(req, {
   description,
   keywords,
   canonicalPath,
-  ogImage = "/images/hero-plumbing-backdrop.jpg",
+  ogImage = "/assets/aistudio/53608_7ddca9c8.jpg",
   ogType = "website",
   noindex = false,
   breadcrumbs = null,

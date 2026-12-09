@@ -136,7 +136,7 @@ router.get("/", (req, res) => {
     description: "Locally Canadian owned and operated. 24/7 plumbing repair, hot water tanks, drain & sewer clearing, toilets, faucets, and sump pumps in Edmonton, AB.",
     keywords: "plumber Edmonton, Toko Rooter, 24/7 plumbing Edmonton, hot water tanks Edmonton, drain cleaning Edmonton, sump pumps Edmonton",
     canonicalPath: "/",
-    ogImage: "/images/hero-plumbing-backdrop.jpg",
+    ogImage: "/assets/aistudio/53608_7ddca9c8.jpg",
     extraSchemas: [buildFaqSchema(homepageFaqs)]
   });
   res.render("homepage", { seo, homepageFaqs });
@@ -217,7 +217,7 @@ router.get("/emergency-plumbing", (req, res) => {
     description: emergencyPageData.seo.description,
     keywords: emergencyPageData.seo.keywords,
     canonicalPath: "/emergency-plumbing/",
-    ogImage: "/images/emergency-plumbing-repair.jpg",
+    ogImage: "/assets/aistudio/53608_7ddca9c8.jpg",
     breadcrumbs: [
       { name: "Home", path: "/" },
       { name: "Emergency Plumbing", path: "/emergency-plumbing/" }
@@ -238,7 +238,7 @@ router.get("/service-areas/:slug", (req, res, next) => {
     description: area.seo.description,
     keywords: area.seo.keywords,
     canonicalPath,
-    ogImage: "/images/hero-plumbing-backdrop.jpg",
+    ogImage: "/assets/aistudio/53608_7ddca9c8.jpg",
     breadcrumbs: [
       { name: "Home", path: "/" },
       { name: area.fullLabel, path: canonicalPath }

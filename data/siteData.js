@@ -74,7 +74,7 @@ export const services = [
     badgeShortLabel: "REPAIR",
     cardImage: "/images/home-tools1.jpg",
     cardAlt: "Plumbing repair tools, copper pipes, and shutoff valves used by Toko Rooter in Edmonton",
-    heroImage: "/images/emergency-plumbing-repair.jpg",
+    heroImage: "/assets/aistudio/53608_7ddca9c8.jpg",
     heroAlt: "Plumber repairing residential copper water pipes and shutoff valve in Edmonton",
     detailImage: "/images/home-tools2.jpg",
     detailAlt: "Plumbing technician tightening chrome P-trap pipe under residential sink",
@@ -108,7 +108,7 @@ export const services = [
     solutions: [
       {
         title: "Leak Repair & Detection",
-        image: "/images/emergency-plumbing-repair.jpg",
+        image: "/assets/aistudio/53608_7ddca9c8.jpg",
         imageAlt: "Technician fixing leaking copper pipe and shutoff valve",
         summary: "Targeted leak detection and repair for pressurized supply pipes, shutoff valves, hose bibs, and basement utility lines.",
         points: ["Pressurized water line checks", "Copper & PEX section repairs", "Clean workspace protection"]
@@ -219,7 +219,7 @@ export const services = [
       },
       {
         title: "Fast Tank Repairs",
-        image: "/images/emergency-plumbing-repair.jpg",
+        image: "/assets/aistudio/53608_7ddca9c8.jpg",
         imageAlt: "Plumber testing water heater shutoff valves",
         summary: "Troubleshooting pilot lights, gas control valves, dripping relief valves, and inconsistent hot water temperatures.",
         points: ["Thermostat & burner checks", "Relief & drain valve service", "Honest repair vs. replace advice"]
@@ -635,7 +635,7 @@ export const services = [
       },
       {
         title: "Rapid Repair Services",
-        image: "/images/emergency-plumbing-repair.jpg",
+        image: "/assets/aistudio/53608_7ddca9c8.jpg",
         imageAlt: "Plumber servicing basement mechanical room valves and lines",
         summary: "Fast repairs when your sump pump quits, runs non-stop, or leaks along the discharge pipe.",
         points: ["Float & impeller checks", "Discharge blockage clearing", "24/7 wet-weather dispatch"]
@@ -717,7 +717,7 @@ export const emergencyPageData = {
   solutions: [
     {
       title: "Burst Pipe Repair",
-      image: "/images/emergency-plumbing-repair.jpg",
+      image: "/assets/aistudio/53608_7ddca9c8.jpg",
       imageAlt: "Emergency plumber repairing split copper water pipe",
       summary: "Rapid shutoff and permanent pipe repair for burst or frozen copper and PEX lines across Edmonton.",
       link: "/services/plumbing-repair/"
