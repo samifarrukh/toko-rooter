@@ -84,40 +84,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // 4. Sticky Bottom Bar & Chatbot Offset Coordination
-  const stickyBar = document.getElementById("sticky-bottom-bar");
-  const stickyClose = document.getElementById("sticky-bar-close");
-  const chatToggle = document.getElementById("chat-toggle");
-  const chatWindow = document.getElementById("chat-window");
-
-  function syncChatOffset(barVisible) {
-    if (chatToggle) {
-      chatToggle.style.bottom = barVisible ? "3.75rem" : "1.5rem";
-    }
-    if (chatWindow) {
-      chatWindow.style.bottom = barVisible ? "8.25rem" : "6rem";
-    }
-  }
-
-  if (stickyBar) {
-    const dismissed = sessionStorage.getItem("toko_sticky_dismissed") === "1";
-    if (dismissed) {
-      stickyBar.classList.add("hidden");
-      syncChatOffset(false);
-    } else {
-      syncChatOffset(true);
-    }
-
-    if (stickyClose) {
-      stickyClose.addEventListener("click", () => {
-        stickyBar.classList.add("hidden");
-        sessionStorage.setItem("toko_sticky_dismissed", "1");
-        syncChatOffset(false);
-      });
-    }
-  }
-
-  // 6. Contact & Quote Form Tabs + Client-side Validation
+  // 4. Contact & Quote Form Tabs + Client-side Validation
   const tabButtons = document.querySelectorAll("[data-form-tab]");
   const tabPanels = document.querySelectorAll("[data-form-panel]");
 

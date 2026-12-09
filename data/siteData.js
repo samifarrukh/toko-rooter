@@ -6,6 +6,7 @@ export const businessInfo = {
   phone: "+1 (780) 604-6878",
   phoneDisplay: "+1 (780) 604-6878",
   phoneHref: "tel:+17806046878",
+  whatsappHref: "https://wa.me/17806046878",
   email: process.env.BUSINESS_EMAIL && process.env.BUSINESS_EMAIL.includes("@") ? process.env.BUSINESS_EMAIL : null,
   hours: "24 Hours / 7 Days a Week",
   hoursShort: "Open 24/7 Emergency & Scheduled Service",

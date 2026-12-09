@@ -93,7 +93,7 @@
   </div>
 
   <!-- Solid Black Copyright Bar -->
-  <div class="bg-[#000000] text-white text-[12px] sm:text-[13px] py-3 pb-14 sm:pb-14 md:py-3.5 md:pb-3.5 font-['Lato',sans-serif]">
+  <div class="bg-[#000000] text-white text-[12px] sm:text-[13px] py-3 md:py-3.5 font-['Lato',sans-serif]">
     <div class="max-w-[1140px] mx-auto px-4 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-1.5 sm:gap-2 text-center">
       <p>Copyright © <%= businessInfo.name %>. <%= new Date().getFullYear() %>. All Rights Reserved.</p>
       <div class="flex items-center gap-4 text-slate-300 text-xs">
@@ -105,22 +105,19 @@
   </div>
 </footer>
 
-<!-- Bottom Sticky Quick Action Bar (slim, non-intrusive) -->
-<div id="sticky-bottom-bar" class="sticky-bottom-bar py-1.5 px-4" role="region" aria-label="Quick booking bar">
-  <div class="max-w-5xl mx-auto flex items-center justify-center gap-3 pr-8">
-    <p class="font-['Lato',sans-serif] text-xs sm:text-[13.5px] font-medium text-[#030c10] truncate">
-      <span class="hidden sm:inline">Need a quote or 24/7 plumber in Edmonton? </span>Call <a href="<%= businessInfo.phoneHref %>" class="font-bold text-[#027EC8] hover:underline tabular-nums"><%= businessInfo.phoneDisplay %></a><span class="hidden sm:inline"> or book online.</span>
-    </p>
-    <a href="/contact/#quote-form" class="inline-flex items-center justify-center bg-[#BD1E24] hover:bg-[#9C161B] text-white font-['Lato',sans-serif] font-bold text-xs px-4 py-1.5 rounded whitespace-nowrap shrink-0 transition-colors">
-      Book Now
-    </a>
-  </div>
-  <button
-    id="sticky-bar-close"
-    type="button"
-    aria-label="Dismiss booking bar"
-    class="absolute right-2.5 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full text-slate-600 hover:text-black hover:bg-black/10 flex items-center justify-center"
+<!-- Floating WhatsApp Button -->
+<a
+  id="floating-whatsapp"
+  href="<%= businessInfo.whatsappHref %>"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Chat with Toko Rooter on WhatsApp"
+  title="Chat on WhatsApp"
+  class="fixed bottom-[5.25rem] md:bottom-[5.75rem] right-4 sm:right-5 z-[90] w-12 h-12 md:w-14 md:h-14 rounded-full bg-white shadow-xl border border-slate-200 flex items-center justify-center hover:scale-105 transition-transform"
+>
+  <img
+    src="/assets/aistudio/062b83d4e3e10d2968fbf72b14cd24a7_51cf997b.png"
+    alt="WhatsApp"
+    class="w-8 h-8 md:w-9 md:h-9 object-contain"
   >
-    <i class="fas fa-times text-xs" aria-hidden="true"></i>
-  </button>
-</div>
+</a>
