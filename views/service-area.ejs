@@ -14,7 +14,7 @@
 
     <div class="relative z-10 max-w-[1140px] mx-auto px-4 sm:px-6 pt-14 pb-28 md:pt-18 md:pb-32 text-center">
       <div class="max-w-3xl mx-auto">
-        <nav aria-label="Breadcrumb" class="mb-4 font-['Lato',sans-serif] text-[13px] font-semibold text-[#BFEFFF] flex items-center justify-center gap-2">
+        <nav aria-label="Breadcrumb" class="mb-4 font-['Lato',sans-serif] text-[13px] font-semibold text-[#D5EEFC] flex items-center justify-center gap-2">
           <a href="/" class="hover:underline">Home</a>
           <span aria-hidden="true">/</span>
           <span class="text-white font-bold"><%= area.fullLabel %></span>
@@ -59,7 +59,7 @@
             <div class="space-y-3">
               <% area.localChallenges.forEach(function(ch) { %>
                 <div class="bg-[#F8F9FA] border border-slate-200 rounded p-5">
-                  <h4 class="font-['Raleway',sans-serif] font-bold text-[18px] text-[#006B95] mb-1"><%= ch.title %></h4>
+                  <h4 class="font-['Raleway',sans-serif] font-bold text-[18px] text-[#027EC8] mb-1"><%= ch.title %></h4>
                   <p class="card-para"><%= ch.text %></p>
                 </div>
               <% }); %>
@@ -81,7 +81,7 @@
               <% }); %>
             </ul>
             <div class="border-t border-slate-200 pt-4 space-y-1.5 font-['Lato',sans-serif]">
-              <p class="font-['Raleway',sans-serif] font-bold text-[#030c10]">24/7 Local Dispatch: <a href="<%= businessInfo.phoneHref %>" class="text-[#006B95] hover:underline tabular-nums"><%= businessInfo.phoneDisplay %></a></p>
+              <p class="font-['Raleway',sans-serif] font-bold text-[#030c10]">24/7 Local Dispatch: <a href="<%= businessInfo.phoneHref %>" class="text-[#027EC8] hover:underline tabular-nums"><%= businessInfo.phoneDisplay %></a></p>
               <p class="text-sm text-[#595959]"><%= businessInfo.hours %> · <%= businessInfo.dispatchTime %></p>
             </div>
           </div>
@@ -92,7 +92,7 @@
               <% serviceAreas.forEach(function(otherArea) { %>
                 <a
                   href="/service-areas/<%= otherArea.slug %>/"
-                  class="px-3.5 py-1.5 rounded text-sm font-bold border transition-colors <%= otherArea.slug === area.slug ? 'bg-[#02668D] text-white border-[#02668D]' : 'bg-white text-[#030c10] border-slate-300 hover:border-[#02668D]' %>"
+                  class="px-3.5 py-1.5 rounded text-sm font-bold border transition-colors <%= otherArea.slug === area.slug ? 'bg-[#027EC8] text-white border-[#027EC8]' : 'bg-white text-[#030c10] border-slate-300 hover:border-[#027EC8]' %>"
                 >
                   <%= otherArea.fullLabel %>
                 </a>

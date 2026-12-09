@@ -45,10 +45,10 @@
 
           <div class="space-y-4 pt-1 font-['Lato',sans-serif]">
             <div class="flex items-start gap-3.5">
-              <i class="fas fa-phone-alt text-[#02668D] text-lg mt-1 shrink-0" aria-hidden="true"></i>
+              <i class="fas fa-phone-alt text-[#027EC8] text-lg mt-1 shrink-0" aria-hidden="true"></i>
               <div>
                 <p class="font-['Raleway',sans-serif] font-bold text-[#030c10] text-[16px]">24/7 Phone Line</p>
-                <a href="<%= businessInfo.phoneHref %>" class="text-[17px] font-bold text-[#006B95] hover:underline tabular-nums">
+                <a href="<%= businessInfo.phoneHref %>" class="text-[17px] font-bold text-[#027EC8] hover:underline tabular-nums">
                   <%= businessInfo.phone %>
                 </a>
                 <p class="text-[14px] text-[#595959] mt-0.5"><%= businessInfo.dispatchTime %> for urgent calls</p>
@@ -56,7 +56,7 @@
             </div>
 
             <div class="flex items-start gap-3.5">
-              <i class="fas fa-clock text-[#02668D] text-lg mt-1 shrink-0" aria-hidden="true"></i>
+              <i class="fas fa-clock text-[#027EC8] text-lg mt-1 shrink-0" aria-hidden="true"></i>
               <div>
                 <p class="font-['Raleway',sans-serif] font-bold text-[#030c10] text-[16px]">Operating Hours</p>
                 <p class="text-[16px] text-[#595959]"><%= businessInfo.hours %></p>
@@ -64,23 +64,23 @@
             </div>
 
             <div class="flex items-start gap-3.5">
-              <i class="fas fa-map-marker-alt text-[#02668D] text-lg mt-1 shrink-0" aria-hidden="true"></i>
+              <i class="fas fa-map-marker-alt text-[#027EC8] text-lg mt-1 shrink-0" aria-hidden="true"></i>
               <div>
                 <p class="font-['Raleway',sans-serif] font-bold text-[#030c10] text-[16px]">Areas We Serve</p>
                 <p class="text-[16px] text-[#595959]">
-                  <a href="/service-areas/edmonton/" class="text-[#006B95] hover:underline">Edmonton</a> ·
-                  <a href="/service-areas/st-albert/" class="text-[#006B95] hover:underline">St. Albert</a> ·
-                  <a href="/service-areas/sherwood-park/" class="text-[#006B95] hover:underline">Sherwood Park</a>
+                  <a href="/service-areas/edmonton/" class="text-[#027EC8] hover:underline">Edmonton</a> ·
+                  <a href="/service-areas/st-albert/" class="text-[#027EC8] hover:underline">St. Albert</a> ·
+                  <a href="/service-areas/sherwood-park/" class="text-[#027EC8] hover:underline">Sherwood Park</a>
                 </p>
               </div>
             </div>
 
             <% if (businessInfo.email) { %>
               <div class="flex items-start gap-3.5">
-                <i class="fas fa-envelope text-[#02668D] text-lg mt-1 shrink-0" aria-hidden="true"></i>
+                <i class="fas fa-envelope text-[#027EC8] text-lg mt-1 shrink-0" aria-hidden="true"></i>
                 <div>
                   <p class="font-['Raleway',sans-serif] font-bold text-[#030c10] text-[16px]">Email</p>
-                  <a href="mailto:<%= businessInfo.email %>" class="text-[16px] font-semibold text-[#006B95] hover:underline"><%= businessInfo.email %></a>
+                  <a href="mailto:<%= businessInfo.email %>" class="text-[16px] font-semibold text-[#027EC8] hover:underline"><%= businessInfo.email %></a>
                 </div>
               </div>
             <% } %>
@@ -153,22 +153,22 @@
                 <div class="grid sm:grid-cols-2 gap-4">
                   <div>
                     <label for="q-name" class="block text-xs font-bold text-[#030c10] mb-1.5">Full Name *</label>
-                    <input id="q-name" type="text" name="name" required placeholder="Your full name" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#02668D]">
+                    <input id="q-name" type="text" name="name" required placeholder="Your full name" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#027EC8]">
                   </div>
                   <div>
                     <label for="q-phone" class="block text-xs font-bold text-[#030c10] mb-1.5">Phone Number *</label>
-                    <input id="q-phone" type="tel" name="phone" required placeholder="(780) 000-0000" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#02668D]">
+                    <input id="q-phone" type="tel" name="phone" required placeholder="(780) 000-0000" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#027EC8]">
                   </div>
                 </div>
 
                 <div class="grid sm:grid-cols-2 gap-4">
                   <div>
                     <label for="q-email" class="block text-xs font-bold text-[#030c10] mb-1.5">Email Address *</label>
-                    <input id="q-email" type="email" name="email" required placeholder="you@example.com" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#02668D]">
+                    <input id="q-email" type="email" name="email" required placeholder="you@example.com" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#027EC8]">
                   </div>
                   <div>
                     <label for="q-location" class="block text-xs font-bold text-[#030c10] mb-1.5">City / Community *</label>
-                    <select id="q-location" name="location" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] bg-white focus:outline-none focus:border-[#02668D]">
+                    <select id="q-location" name="location" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] bg-white focus:outline-none focus:border-[#027EC8]">
                       <option value="Edmonton, AB" <%= selectedLocation === 'Edmonton, AB' ? 'selected' : '' %>>Edmonton, AB</option>
                       <option value="St. Albert, AB" <%= selectedLocation === 'St. Albert, AB' ? 'selected' : '' %>>St. Albert, AB</option>
                       <option value="Sherwood Park, AB" <%= selectedLocation === 'Sherwood Park, AB' ? 'selected' : '' %>>Sherwood Park, AB</option>
@@ -180,7 +180,7 @@
                 <div class="grid sm:grid-cols-2 gap-4">
                   <div>
                     <label for="q-service" class="block text-xs font-bold text-[#030c10] mb-1.5">Service Needed *</label>
-                    <select id="q-service" name="service" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] bg-white focus:outline-none focus:border-[#02668D]">
+                    <select id="q-service" name="service" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] bg-white focus:outline-none focus:border-[#027EC8]">
                       <% const serviceOptions = [
                         'Plumbing Repair',
                         'Hot Water Tank',
@@ -197,7 +197,7 @@
                   </div>
                   <div>
                     <label for="q-date" class="block text-xs font-bold text-[#030c10] mb-1.5">Preferred Assessment Date</label>
-                    <input id="q-date" type="date" name="preferredDate" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#02668D]">
+                    <input id="q-date" type="date" name="preferredDate" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#027EC8]">
                   </div>
                 </div>
 
@@ -205,19 +205,19 @@
                   <span class="block text-xs font-bold text-[#030c10] mb-1.5">Preferred Arrival Window</span>
                   <div class="flex flex-wrap gap-4 text-sm text-[#595959]">
                     <label class="inline-flex items-center gap-2 cursor-pointer">
-                      <input type="radio" name="arrivalWindow" value="Anytime / ASAP" checked class="accent-[#02668D]">
+                      <input type="radio" name="arrivalWindow" value="Anytime / ASAP" checked class="accent-[#027EC8]">
                       <span>ASAP / Flexible</span>
                     </label>
                     <label class="inline-flex items-center gap-2 cursor-pointer">
-                      <input type="radio" name="arrivalWindow" value="Morning" class="accent-[#02668D]">
+                      <input type="radio" name="arrivalWindow" value="Morning" class="accent-[#027EC8]">
                       <span>Morning</span>
                     </label>
                     <label class="inline-flex items-center gap-2 cursor-pointer">
-                      <input type="radio" name="arrivalWindow" value="Afternoon" class="accent-[#02668D]">
+                      <input type="radio" name="arrivalWindow" value="Afternoon" class="accent-[#027EC8]">
                       <span>Afternoon</span>
                     </label>
                     <label class="inline-flex items-center gap-2 cursor-pointer">
-                      <input type="radio" name="arrivalWindow" value="Evening" class="accent-[#02668D]">
+                      <input type="radio" name="arrivalWindow" value="Evening" class="accent-[#027EC8]">
                       <span>Evening</span>
                     </label>
                   </div>
@@ -225,13 +225,13 @@
 
                 <div>
                   <label for="q-message" class="block text-xs font-bold text-[#030c10] mb-1.5">Project Details &amp; Symptoms *</label>
-                  <textarea id="q-message" name="message" rows="4" required placeholder="Tell us what is happening (e.g., leaking hot water tank base, slow main floor drain, new faucet install)..." class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#02668D]"></textarea>
+                  <textarea id="q-message" name="message" rows="4" required placeholder="Tell us what is happening (e.g., leaking hot water tank base, slow main floor drain, new faucet install)..." class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#027EC8]"></textarea>
                 </div>
 
                 <div>
                   <label for="q-photos" class="block text-xs font-bold text-[#030c10] mb-1.5">Upload Photos of Issue (Optional)</label>
                   <div class="border border-dashed border-slate-300 rounded bg-[#F8F9FA] p-3.5 text-center">
-                    <input id="q-photos" type="file" name="photos" accept="image/jpeg,image/png,image/webp" multiple data-photo-input class="block w-full text-xs text-slate-600 file:mr-3 file:py-1.5 file:px-3 file:rounded file:border-0 file:text-xs file:font-bold file:bg-[#02668D] file:text-white hover:file:bg-[#005273] cursor-pointer">
+                    <input id="q-photos" type="file" name="photos" accept="image/jpeg,image/png,image/webp" multiple data-photo-input class="block w-full text-xs text-slate-600 file:mr-3 file:py-1.5 file:px-3 file:rounded file:border-0 file:text-xs file:font-bold file:bg-[#027EC8] file:text-white hover:file:bg-[#02639E] cursor-pointer">
                     <p data-photo-status class="text-xs text-[#595959] mt-2">Optional: Attach up to 5 photos (JPG, PNG, WebP, max 3 MB each)</p>
                   </div>
                 </div>
@@ -254,23 +254,23 @@
 
                 <div>
                   <label for="c-name" class="block text-xs font-bold text-[#030c10] mb-1.5">Full Name *</label>
-                  <input id="c-name" type="text" name="name" required placeholder="Your full name" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#02668D]">
+                  <input id="c-name" type="text" name="name" required placeholder="Your full name" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#027EC8]">
                 </div>
 
                 <div class="grid sm:grid-cols-2 gap-4">
                   <div>
                     <label for="c-phone" class="block text-xs font-bold text-[#030c10] mb-1.5">Phone Number *</label>
-                    <input id="c-phone" type="tel" name="phone" required placeholder="(780) 000-0000" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#02668D]">
+                    <input id="c-phone" type="tel" name="phone" required placeholder="(780) 000-0000" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#027EC8]">
                   </div>
                   <div>
                     <label for="c-email" class="block text-xs font-bold text-[#030c10] mb-1.5">Email Address *</label>
-                    <input id="c-email" type="email" name="email" required placeholder="you@example.com" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#02668D]">
+                    <input id="c-email" type="email" name="email" required placeholder="you@example.com" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#027EC8]">
                   </div>
                 </div>
 
                 <div>
                   <label for="c-message" class="block text-xs font-bold text-[#030c10] mb-1.5">Message *</label>
-                  <textarea id="c-message" name="message" rows="5" required placeholder="How can our Edmonton plumbing team help you?" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#02668D]"></textarea>
+                  <textarea id="c-message" name="message" rows="5" required placeholder="How can our Edmonton plumbing team help you?" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#027EC8]"></textarea>
                 </div>
 
                 <button type="submit" class="btn-crimson w-full justify-center !py-3">

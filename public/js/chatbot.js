@@ -54,8 +54,8 @@ document.addEventListener("DOMContentLoaded", () => {
     div.className =
       "text-sm p-3 rounded-lg max-w-[85%] " +
       (type === "user"
-        ? "bg-[#007BA5] text-white ml-auto"
-        : "bg-white border border-slate-200 text-[#1A232E]");
+        ? "bg-[#027EC8] text-white ml-auto"
+        : "bg-white border border-slate-200 text-[#030c10]");
     div.textContent = text;
     chatMessages.appendChild(div);
     chatMessages.scrollTop = chatMessages.scrollHeight;

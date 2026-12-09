@@ -84,25 +84,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // 4. Testimonial Carousel Controls (smooth horizontal scroll / step)
-  const track = document.getElementById("reviews-track");
-  const prevBtn = document.getElementById("reviews-prev");
-  const nextBtn = document.getElementById("reviews-next");
-
-  if (track && prevBtn && nextBtn) {
-    const scrollStep = () => {
-      const card = track.querySelector("[data-review-card]");
-      return card ? card.getBoundingClientRect().width + 16 : 300;
-    };
-    prevBtn.addEventListener("click", () => {
-      track.scrollBy({ left: -scrollStep(), behavior: "smooth" });
-    });
-    nextBtn.addEventListener("click", () => {
-      track.scrollBy({ left: scrollStep(), behavior: "smooth" });
-    });
-  }
-
-  // 5. Sticky Bottom Bar & Chatbot Offset Coordination
+  // 4. Sticky Bottom Bar & Chatbot Offset Coordination
   const stickyBar = document.getElementById("sticky-bottom-bar");
   const stickyClose = document.getElementById("sticky-bar-close");
   const chatToggle = document.getElementById("chat-toggle");

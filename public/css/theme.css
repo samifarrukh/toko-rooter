@@ -1,12 +1,12 @@
 :root {
-  --brand-topbar: #02668D;
-  --brand-sky: #1BA8DE;
-  --brand-wave-back: #45C0F0;
-  --brand-blue-link: #006B95;
+  --brand-blue: #027EC8;
+  --brand-blue-dark: #02639E;
+  --brand-blue-wave-back: #47A7E0;
+  --brand-blue-link: #027EC8;
   --brand-red: #BD1E24;
   --brand-red-hover: #9C161B;
-  --brand-ocean-start: #144B6B;
-  --brand-ocean-end: #1B638C;
+  --brand-ocean-start: #01598F;
+  --brand-ocean-end: #027EC8;
   --ink-heading: #030c10;
   --ink-body: #595959;
   --surface-white: #FFFFFF;
@@ -77,7 +77,7 @@ body {
   font-size: 22px;
   font-weight: 700;
   line-height: 27px;
-  color: #006B95;
+  color: #027EC8;
 }
 
 .section-heading-white {
@@ -155,7 +155,7 @@ body {
     font-size: 24px;
     font-weight: 700;
     line-height: 29px;
-    color: #006B95;
+    color: #027EC8;
   }
   .section-heading-white {
     font-size: 24px;
@@ -201,7 +201,7 @@ body {
   font-weight: 700;
   letter-spacing: 1.5px;
   text-transform: uppercase;
-  color: #006B95;
+  color: #027EC8;
 }
 
 .eyebrow-label-white {
@@ -317,7 +317,7 @@ body {
 /* Hero Banner matching Screenshot 3 */
 .hero-banner {
   position: relative;
-  background-color: #163749;
+  background-color: #09263A;
   overflow: hidden;
 }
 
@@ -333,7 +333,7 @@ body {
 .hero-banner-scrim {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgba(14, 38, 52, 0.82) 0%, rgba(18, 48, 66, 0.62) 55%, rgba(16, 42, 58, 0.42) 100%);
+  background: linear-gradient(90deg, rgba(6, 32, 52, 0.84) 0%, rgba(8, 42, 68, 0.64) 55%, rgba(10, 50, 80, 0.44) 100%);
 }
 
 /* Wave Dividers matching Screenshots 1, 3, 9 */
@@ -416,7 +416,7 @@ body {
   border-radius: 4px 4px 0 0;
   height: 250px;
   width: 100%;
-  background-color: #EBF5FA;
+  background-color: #EAF4FC;
 }
 
 .service-card-photo {
@@ -460,10 +460,10 @@ body {
   }
 }
 
-/* Dark Ocean Blue Band matching Screenshot 10 */
+/* Dark Brand Blue Band matching Screenshot 10 */
 .ocean-band {
   position: relative;
-  background: linear-gradient(115deg, #164C6D 0%, #195E84 55%, #1E6D96 100%);
+  background: linear-gradient(115deg, #01598F 0%, #026FB0 55%, #027EC8 100%);
   color: #FFFFFF;
   overflow: hidden;
 }
@@ -484,7 +484,7 @@ body {
 .step-card {
   position: relative;
   background: #FFFFFF;
-  border: 1px dashed #6DB8D9;
+  border: 1px dashed #027EC8;
   border-radius: 4px;
   padding: 34px 28px;
   height: 100%;
@@ -530,7 +530,7 @@ body {
 }
 
 .faq-trigger[aria-expanded="true"] {
-  background-color: #165E84;
+  background-color: #027EC8;
   color: #FFFFFF;
 }
 
@@ -565,7 +565,7 @@ body {
   min-width: 240px;
   background: #FFFFFF;
   border: 1px solid #DCE5EE;
-  border-top: 3px solid var(--brand-sky);
+  border-top: 3px solid var(--brand-blue);
   border-radius: 0 0 4px 4px;
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
   padding: 6px 0;
@@ -601,7 +601,7 @@ body {
 }
 
 .img-fallback-wrap {
-  background-color: #EBF5FA;
+  background-color: #EAF4FC;
   overflow: hidden;
 }
 

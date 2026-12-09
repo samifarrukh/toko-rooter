@@ -812,7 +812,7 @@ export const serviceAreas = [
     heroSubtitle: "Toko Rooter provides elite plumbing, heating and sewer drain services across Edmonton and surrounding areas. Reliable. Honest. Professionals.",
     introHeading: "24/7 Plumbing & Drain Services Across Edmonton",
     introParagraphs: [
-      "Founded with a vision to eliminate the stress of plumbing disasters, Toko Rooter is locally owned and committed to serving our neighbours in Edmonton and surrounding communities with honest quotes and careful workmanship.",
+      "Toko Rooter is locally Canadian owned and operated, committed to serving our neighbours in Edmonton and surrounding communities with honest quotes and careful workmanship.",
       "Whether your central Edmonton bungalow needs main sewer rooter clearing and camera inspection, or your South, West, North, or East Edmonton home needs a hot water tank replacement, kitchen faucet install, or sump pump check, our team is ready 24 Hours / 7 Days a Week."
     ],
     neighbourhoodHighlights: [

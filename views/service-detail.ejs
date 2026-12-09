@@ -14,7 +14,7 @@
 
     <div class="relative z-10 max-w-[1140px] mx-auto px-5 sm:px-8 pt-20 pb-32 md:pt-24 md:pb-40 text-center">
       <div class="max-w-3xl mx-auto">
-        <nav aria-label="Breadcrumb" class="mb-5 font-['Lato',sans-serif] text-[13px] font-semibold text-[#BFEFFF] flex items-center justify-center gap-2">
+        <nav aria-label="Breadcrumb" class="mb-5 font-['Lato',sans-serif] text-[13px] font-semibold text-[#D5EEFC] flex items-center justify-center gap-2">
           <a href="/" class="hover:underline">Home</a>
           <span aria-hidden="true">/</span>
           <a href="/services/" class="hover:underline">Services</a>
@@ -254,15 +254,15 @@
 
           <div class="bg-[#F8F9FA] border border-slate-200 rounded p-5 space-y-3 font-['Lato',sans-serif]">
             <div class="flex items-center gap-3">
-              <i class="fas fa-phone-alt text-[#02668D]" aria-hidden="true"></i>
-              <a href="<%= businessInfo.phoneHref %>" class="font-['Raleway',sans-serif] font-bold text-[#030c10] hover:text-[#006B95] tabular-nums"><%= businessInfo.phone %></a>
+              <i class="fas fa-phone-alt text-[#027EC8]" aria-hidden="true"></i>
+              <a href="<%= businessInfo.phoneHref %>" class="font-['Raleway',sans-serif] font-bold text-[#030c10] hover:text-[#027EC8] tabular-nums"><%= businessInfo.phone %></a>
             </div>
             <div class="flex items-center gap-3 text-[15px] text-[#595959]">
-              <i class="fas fa-clock text-[#02668D]" aria-hidden="true"></i>
+              <i class="fas fa-clock text-[#027EC8]" aria-hidden="true"></i>
               <span><%= businessInfo.hours %> · <%= businessInfo.dispatchTime %></span>
             </div>
             <div class="flex items-center gap-3 text-[15px] text-[#595959]">
-              <i class="fas fa-map-marker-alt text-[#02668D]" aria-hidden="true"></i>
+              <i class="fas fa-map-marker-alt text-[#027EC8]" aria-hidden="true"></i>
               <span><%= businessInfo.serviceAreaSummary %></span>
             </div>
           </div>
@@ -282,22 +282,22 @@
             <div class="grid sm:grid-cols-2 gap-4">
               <div>
                 <label for="svc-name" class="block text-xs font-bold text-[#030c10] mb-1.5">Full Name *</label>
-                <input id="svc-name" type="text" name="name" required placeholder="Your full name" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#02668D]">
+                <input id="svc-name" type="text" name="name" required placeholder="Your full name" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#027EC8]">
               </div>
               <div>
                 <label for="svc-phone" class="block text-xs font-bold text-[#030c10] mb-1.5">Phone Number *</label>
-                <input id="svc-phone" type="tel" name="phone" required placeholder="(780) 000-0000" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#02668D]">
+                <input id="svc-phone" type="tel" name="phone" required placeholder="(780) 000-0000" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#027EC8]">
               </div>
             </div>
 
             <div class="grid sm:grid-cols-2 gap-4">
               <div>
                 <label for="svc-email" class="block text-xs font-bold text-[#030c10] mb-1.5">Email Address *</label>
-                <input id="svc-email" type="email" name="email" required placeholder="you@example.com" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#02668D]">
+                <input id="svc-email" type="email" name="email" required placeholder="you@example.com" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#027EC8]">
               </div>
               <div>
                 <label for="svc-location" class="block text-xs font-bold text-[#030c10] mb-1.5">Location *</label>
-                <select id="svc-location" name="location" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] bg-white focus:outline-none focus:border-[#02668D]">
+                <select id="svc-location" name="location" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] bg-white focus:outline-none focus:border-[#027EC8]">
                   <option value="Edmonton, AB">Edmonton, AB</option>
                   <option value="St. Albert, AB">St. Albert, AB</option>
                   <option value="Sherwood Park, AB">Sherwood Park, AB</option>
@@ -308,7 +308,7 @@
 
             <div>
               <label for="svc-message" class="block text-xs font-bold text-[#030c10] mb-1.5">How Can We Help With <%= service.shortName %>? *</label>
-              <textarea id="svc-message" name="message" rows="4" required placeholder="Describe the symptom, location in your home, or preferred timing..." class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#02668D]"></textarea>
+              <textarea id="svc-message" name="message" rows="4" required placeholder="Describe the symptom, location in your home, or preferred timing..." class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] focus:outline-none focus:border-[#027EC8]"></textarea>
             </div>
 
             <button type="submit" class="btn-crimson w-full justify-center !py-3">

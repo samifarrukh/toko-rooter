@@ -1,50 +1,22 @@
 <header class="sticky top-0 z-50 bg-white border-b border-slate-200/80 shadow-sm">
-  <!-- Top Utility Contact Bar matching Screenshot 3 (#02668D) -->
-  <div class="bg-[#02668D] text-white text-[13px]">
-    <div class="max-w-[1140px] mx-auto px-5 sm:px-8 py-2.5 flex flex-wrap items-center justify-between gap-2">
-      <div class="flex flex-wrap items-center gap-x-6 gap-y-1">
-        <a href="<%= businessInfo.phoneHref %>" class="inline-flex items-center gap-2 font-semibold hover:text-[#BFEFFF] transition-colors whitespace-nowrap">
-          <i class="fas fa-phone-alt text-[11px]" aria-hidden="true"></i>
-          <span>Contact: <strong class="font-bold tabular-nums"><%= businessInfo.phoneDisplay %></strong></span>
-        </a>
-        <% if (businessInfo.email) { %>
-          <a href="mailto:<%= businessInfo.email %>" class="inline-flex items-center gap-2 font-semibold hover:text-[#BFEFFF] transition-colors whitespace-nowrap">
-            <i class="fas fa-envelope text-[11px]" aria-hidden="true"></i>
-            <span><%= businessInfo.email %></span>
-          </a>
-        <% } else { %>
-          <a href="/contact/" class="hidden sm:inline-flex items-center gap-2 font-semibold hover:text-[#BFEFFF] transition-colors whitespace-nowrap">
-            <i class="fas fa-map-marker-alt text-[11px]" aria-hidden="true"></i>
-            <span><%= businessInfo.serviceAreaSummary %></span>
-          </a>
-        <% } %>
-      </div>
-      <div class="hidden md:flex items-center gap-4 text-[12px] font-semibold text-white/95 whitespace-nowrap">
-        <span><%= businessInfo.hours %></span>
-        <span aria-hidden="true">·</span>
-        <span><%= businessInfo.dispatchTime %></span>
-      </div>
-    </div>
-  </div>
-
-  <!-- Main Navigation Bar centered at 1140px matching demo outer whitespace -->
-  <div class="max-w-[1140px] mx-auto px-5 sm:px-8 h-[76px] lg:h-[88px] flex items-center justify-between gap-6">
-    <!-- Left Brand Logo (compact sizing leaving wide air around links) -->
-    <a href="/" class="flex items-center shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1BA8DE] rounded" aria-label="Toko Rooter Home">
+  <!-- Main Navigation Bar spanning wide desktop header cleanly with generous breathing room -->
+  <div class="w-full max-w-[1520px] mx-auto px-5 sm:px-8 lg:px-12 xl:px-16 h-[76px] lg:h-[90px] flex items-center justify-between gap-6">
+    <!-- Left Brand Logo -->
+    <a href="/" class="flex items-center shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#027EC8] rounded" aria-label="Toko Rooter Home">
       <img
         src="<%= businessInfo.logo %>"
         alt="Toko Rooter — Plumbing, Heating & Drain Services"
-        class="h-7 sm:h-8 lg:h-[34px] w-auto object-contain"
+        class="h-8 sm:h-9 lg:h-[38px] w-auto object-contain"
         referrerpolicy="no-referrer"
       >
     </a>
 
-    <!-- Center Navigation Links -->
-    <nav class="hidden lg:flex items-center justify-center gap-5 xl:gap-6 font-['Raleway',sans-serif] text-[15px] font-bold text-[#030c10]" aria-label="Primary Navigation">
-      <a href="/" class="hover:text-[#006B95] transition-colors whitespace-nowrap shrink-0 py-2 <%= currentPath === '/' ? 'text-[#006B95]' : '' %>">
+    <!-- Center Navigation Links with spacious gaps -->
+    <nav class="hidden lg:flex items-center justify-center gap-5 xl:gap-8 2xl:gap-10 font-['Raleway',sans-serif] text-[14.5px] xl:text-[15.5px] font-bold text-[#030c10]" aria-label="Primary Navigation">
+      <a href="/" class="hover:text-[#027EC8] transition-colors whitespace-nowrap shrink-0 py-2 <%= currentPath === '/' ? 'text-[#027EC8]' : '' %>">
         Home
       </a>
-      <a href="/about/" class="hover:text-[#006B95] transition-colors whitespace-nowrap shrink-0 py-2 <%= currentPath.startsWith('/about') ? 'text-[#006B95]' : '' %>">
+      <a href="/about/" class="hover:text-[#027EC8] transition-colors whitespace-nowrap shrink-0 py-2 <%= currentPath.startsWith('/about') ? 'text-[#027EC8]' : '' %>">
         About
       </a>
 
@@ -54,24 +26,24 @@
           href="/services/"
           data-dropdown-toggle
           aria-expanded="false"
-          class="inline-flex items-center gap-1.5 hover:text-[#006B95] transition-colors whitespace-nowrap shrink-0 py-2 <%= currentPath.startsWith('/services') ? 'text-[#006B95]' : '' %>"
+          class="inline-flex items-center gap-1.5 hover:text-[#027EC8] transition-colors whitespace-nowrap shrink-0 py-2 <%= currentPath.startsWith('/services') ? 'text-[#027EC8]' : '' %>"
         >
           <span>Services</span>
           <i class="fas fa-chevron-down text-[10px] opacity-75" aria-hidden="true"></i>
         </a>
         <div class="nav-dropdown-menu" role="menu">
-          <a href="/services/" class="block px-4 py-2.5 text-[14px] font-bold text-[#006B95] hover:bg-slate-50 border-b border-slate-100" role="menuitem">
+          <a href="/services/" class="block px-4 py-2.5 text-[14px] font-bold text-[#027EC8] hover:bg-slate-50 border-b border-slate-100" role="menuitem">
             All Plumbing Services
           </a>
           <% services.forEach(function(svc) { %>
-            <a href="/services/<%= svc.slug %>/" class="block px-4 py-2 text-[14px] font-semibold text-[#030c10] hover:bg-slate-50 hover:text-[#006B95]" role="menuitem">
+            <a href="/services/<%= svc.slug %>/" class="block px-4 py-2 text-[14px] font-semibold text-[#030c10] hover:bg-slate-50 hover:text-[#027EC8]" role="menuitem">
               <%= svc.name %>
             </a>
           <% }); %>
         </div>
       </div>
 
-      <a href="/emergency-plumbing/" class="hover:text-[#006B95] transition-colors whitespace-nowrap shrink-0 py-2 <%= currentPath.startsWith('/emergency-plumbing') ? 'text-[#006B95]' : '' %>">
+      <a href="/emergency-plumbing/" class="hover:text-[#027EC8] transition-colors whitespace-nowrap shrink-0 py-2 <%= currentPath.startsWith('/emergency-plumbing') ? 'text-[#027EC8]' : '' %>">
         Emergency Plumbing
       </a>
 
@@ -81,32 +53,36 @@
           href="/service-areas/edmonton/"
           data-dropdown-toggle
           aria-expanded="false"
-          class="inline-flex items-center gap-1.5 hover:text-[#006B95] transition-colors whitespace-nowrap shrink-0 py-2 <%= currentPath.startsWith('/service-areas') ? 'text-[#006B95]' : '' %>"
+          class="inline-flex items-center gap-1.5 hover:text-[#027EC8] transition-colors whitespace-nowrap shrink-0 py-2 <%= currentPath.startsWith('/service-areas') ? 'text-[#027EC8]' : '' %>"
         >
           <span>Service Areas</span>
           <i class="fas fa-chevron-down text-[10px] opacity-75" aria-hidden="true"></i>
         </a>
         <div class="nav-dropdown-menu" role="menu">
           <% serviceAreas.forEach(function(area) { %>
-            <a href="/service-areas/<%= area.slug %>/" class="block px-4 py-2 text-[14px] font-semibold text-[#030c10] hover:bg-slate-50 hover:text-[#006B95]" role="menuitem">
+            <a href="/service-areas/<%= area.slug %>/" class="block px-4 py-2 text-[14px] font-semibold text-[#030c10] hover:bg-slate-50 hover:text-[#027EC8]" role="menuitem">
               <%= area.fullLabel %>
             </a>
           <% }); %>
         </div>
       </div>
 
-      <a href="/faq/" class="hover:text-[#006B95] transition-colors whitespace-nowrap shrink-0 py-2 <%= currentPath.startsWith('/faq') ? 'text-[#006B95]' : '' %>">
+      <a href="/faq/" class="hover:text-[#027EC8] transition-colors whitespace-nowrap shrink-0 py-2 <%= currentPath.startsWith('/faq') ? 'text-[#027EC8]' : '' %>">
         FAQ
       </a>
-      <a href="/contact/" class="hover:text-[#006B95] transition-colors whitespace-nowrap shrink-0 py-2 <%= currentPath.startsWith('/contact') ? 'text-[#006B95]' : '' %>">
+      <a href="/contact/" class="hover:text-[#027EC8] transition-colors whitespace-nowrap shrink-0 py-2 <%= currentPath.startsWith('/contact') ? 'text-[#027EC8]' : '' %>">
         Contact
       </a>
     </nav>
 
-    <!-- Right Action Button & Mobile Controls -->
-    <div class="flex items-center gap-2.5 sm:gap-3 shrink-0">
-      <a href="<%= businessInfo.phoneHref %>" aria-label="Call Toko Rooter" class="sm:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-slate-200 text-[#02668D] hover:bg-slate-50">
+    <!-- Right Phone Number, CTA Button & Mobile Controls -->
+    <div class="flex items-center gap-3.5 xl:gap-5 shrink-0">
+      <a href="<%= businessInfo.phoneHref %>" aria-label="Call Toko Rooter <%= businessInfo.phoneDisplay %>" class="sm:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-slate-200 text-[#027EC8] hover:bg-slate-50">
         <i class="fas fa-phone-alt text-sm" aria-hidden="true"></i>
+      </a>
+      <a href="<%= businessInfo.phoneHref %>" class="hidden sm:inline-flex items-center gap-2 font-['Lato',sans-serif] font-bold text-[14.5px] text-[#027EC8] hover:underline whitespace-nowrap shrink-0 tabular-nums">
+        <i class="fas fa-phone-alt text-xs" aria-hidden="true"></i>
+        <span><%= businessInfo.phoneDisplay %></span>
       </a>
       <a href="/contact/#quote-form" class="hidden sm:inline-flex btn-nav-cta">
         Book Now
@@ -128,8 +104,8 @@
   <!-- Mobile & Tablet Navigation Drawer -->
   <div id="mobile-nav-drawer" class="hidden lg:hidden bg-white border-t border-slate-200 shadow-lg max-h-[82vh] overflow-y-auto">
     <nav class="px-5 py-4 space-y-1 font-['Raleway',sans-serif] text-[15px] font-bold text-[#030c10]" aria-label="Mobile Navigation">
-      <a href="/" class="block px-3 py-2.5 rounded hover:bg-slate-50 <%= currentPath === '/' ? 'text-[#006B95] bg-slate-50/70' : '' %>">Home</a>
-      <a href="/about/" class="block px-3 py-2.5 rounded hover:bg-slate-50 <%= currentPath.startsWith('/about') ? 'text-[#006B95] bg-slate-50/70' : '' %>">About</a>
+      <a href="/" class="block px-3 py-2.5 rounded hover:bg-slate-50 <%= currentPath === '/' ? 'text-[#027EC8] bg-slate-50/70' : '' %>">Home</a>
+      <a href="/about/" class="block px-3 py-2.5 rounded hover:bg-slate-50 <%= currentPath.startsWith('/about') ? 'text-[#027EC8] bg-slate-50/70' : '' %>">About</a>
 
       <div>
         <button
@@ -142,14 +118,14 @@
           <i data-chevron class="fas fa-chevron-down text-xs transition-transform" aria-hidden="true"></i>
         </button>
         <div id="mobile-services-list" class="hidden pl-4 space-y-1 pb-2 font-['Lato',sans-serif]">
-          <a href="/services/" class="block px-3 py-2 text-sm font-bold text-[#006B95] rounded hover:bg-slate-50">All Services Overview</a>
+          <a href="/services/" class="block px-3 py-2 text-sm font-bold text-[#027EC8] rounded hover:bg-slate-50">All Services Overview</a>
           <% services.forEach(function(svc) { %>
             <a href="/services/<%= svc.slug %>/" class="block px-3 py-2 text-sm font-semibold text-[#595959] rounded hover:bg-slate-50"><%= svc.name %></a>
           <% }); %>
         </div>
       </div>
 
-      <a href="/emergency-plumbing/" class="block px-3 py-2.5 rounded hover:bg-slate-50 <%= currentPath.startsWith('/emergency-plumbing') ? 'text-[#006B95] bg-slate-50/70' : '' %>">Emergency Plumbing</a>
+      <a href="/emergency-plumbing/" class="block px-3 py-2.5 rounded hover:bg-slate-50 <%= currentPath.startsWith('/emergency-plumbing') ? 'text-[#027EC8] bg-slate-50/70' : '' %>">Emergency Plumbing</a>
 
       <div>
         <button
@@ -168,11 +144,11 @@
         </div>
       </div>
 
-      <a href="/faq/" class="block px-3 py-2.5 rounded hover:bg-slate-50 <%= currentPath.startsWith('/faq') ? 'text-[#006B95] bg-slate-50/70' : '' %>">FAQ</a>
-      <a href="/contact/" class="block px-3 py-2.5 rounded hover:bg-slate-50 <%= currentPath.startsWith('/contact') ? 'text-[#006B95] bg-slate-50/70' : '' %>">Contact</a>
+      <a href="/faq/" class="block px-3 py-2.5 rounded hover:bg-slate-50 <%= currentPath.startsWith('/faq') ? 'text-[#027EC8] bg-slate-50/70' : '' %>">FAQ</a>
+      <a href="/contact/" class="block px-3 py-2.5 rounded hover:bg-slate-50 <%= currentPath.startsWith('/contact') ? 'text-[#027EC8] bg-slate-50/70' : '' %>">Contact</a>
 
       <div class="pt-3 border-t border-slate-100 flex flex-col sm:flex-row gap-2.5 font-['Lato',sans-serif]">
-        <a href="<%= businessInfo.phoneHref %>" class="flex-1 inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded border border-[#02668D] text-[#02668D] font-bold text-sm">
+        <a href="<%= businessInfo.phoneHref %>" class="flex-1 inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded border border-[#027EC8] text-[#027EC8] font-bold text-sm">
           <i class="fas fa-phone-alt" aria-hidden="true"></i>
           <span>Call <%= businessInfo.phoneDisplay %></span>
         </a>

@@ -1,9 +1,9 @@
 <%- include('wave-divider', { variant: 'footer', tinted: typeof footerTinted !== 'undefined' ? footerTinted : false }) %>
 
-<footer class="bg-[#1BA8DE] text-[#030c10]">
+<footer class="bg-[#027EC8] text-white">
   <div class="max-w-[1140px] mx-auto px-5 sm:px-8 pt-12 pb-16 md:pt-14 md:pb-20">
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-      <!-- Column 1: Logo + Honest Summary (dark ink on sky blue as shown in Screenshot 9) -->
+      <!-- Column 1: Logo + Honest Summary -->
       <div class="lg:col-span-3 space-y-4">
         <a href="/" class="inline-block bg-white px-3.5 py-2 rounded shadow-sm" aria-label="Toko Rooter Home">
           <img
@@ -13,15 +13,15 @@
             referrerpolicy="no-referrer"
           >
         </a>
-        <p class="font-['Lato',sans-serif] text-[15px] font-medium text-[#030c10] leading-[22px]">
+        <p class="font-['Lato',sans-serif] text-[15px] font-medium text-white/95 leading-[22px]">
           <%= businessInfo.name %> provides honest, dependable plumbing, hot water tank, and drain services in Edmonton. <%= businessInfo.ownership %>.
         </p>
       </div>
 
       <!-- Column 2: Menu (matching Screenshot 9 > chevron style) -->
       <div class="lg:col-span-3">
-        <h3 class="font-['Raleway',sans-serif] font-extrabold text-[18px] text-[#030c10] mb-4">Menu</h3>
-        <ul class="space-y-2.5 font-['Lato',sans-serif] text-[15px] font-medium text-[#030c10]">
+        <h3 class="font-['Raleway',sans-serif] font-extrabold text-[18px] text-white mb-4">Menu</h3>
+        <ul class="space-y-2.5 font-['Lato',sans-serif] text-[15px] font-medium text-white/95">
           <li><a href="/about/" class="inline-flex items-center gap-2 hover:underline"><i class="fas fa-chevron-right text-[11px]" aria-hidden="true"></i><span>About</span></a></li>
           <li><a href="/services/" class="inline-flex items-center gap-2 hover:underline"><i class="fas fa-chevron-right text-[11px]" aria-hidden="true"></i><span>Services</span></a></li>
           <li><a href="/emergency-plumbing/" class="inline-flex items-center gap-2 hover:underline"><i class="fas fa-chevron-right text-[11px]" aria-hidden="true"></i><span>Emergency Plumbing</span></a></li>
@@ -33,38 +33,38 @@
 
       <!-- Column 3: Contact + Areas Served -->
       <div class="lg:col-span-3 space-y-4">
-        <h3 class="font-['Raleway',sans-serif] font-extrabold text-[18px] text-[#030c10] mb-3">Contact</h3>
-        <div class="space-y-3.5 font-['Lato',sans-serif] text-[15px] text-[#030c10]">
+        <h3 class="font-['Raleway',sans-serif] font-extrabold text-[18px] text-white mb-3">Contact</h3>
+        <div class="space-y-3.5 font-['Lato',sans-serif] text-[15px] text-white/95">
           <div class="flex items-start gap-3">
-            <i class="fas fa-clock mt-1 text-[#030c10] shrink-0" aria-hidden="true"></i>
+            <i class="fas fa-clock mt-1 text-white shrink-0" aria-hidden="true"></i>
             <div>
-              <p class="font-bold">Service Hours</p>
+              <p class="font-bold text-white">Service Hours</p>
               <p><%= businessInfo.hours %></p>
-              <p class="italic text-[14px]"><%= businessInfo.dispatchTime %></p>
+              <p class="italic text-[14px] text-white/90"><%= businessInfo.dispatchTime %></p>
             </div>
           </div>
 
           <div class="flex items-start gap-3">
-            <i class="fas fa-phone-alt mt-1 text-[#030c10] shrink-0" aria-hidden="true"></i>
+            <i class="fas fa-phone-alt mt-1 text-white shrink-0" aria-hidden="true"></i>
             <div>
-              <p class="font-bold">Contact Us</p>
+              <p class="font-bold text-white">Contact Us</p>
               <a href="<%= businessInfo.phoneHref %>" class="font-semibold hover:underline tabular-nums"><%= businessInfo.phoneDisplay %></a>
             </div>
           </div>
 
           <% if (businessInfo.email) { %>
             <div class="flex items-start gap-3">
-              <i class="fas fa-envelope mt-1 text-[#030c10] shrink-0" aria-hidden="true"></i>
+              <i class="fas fa-envelope mt-1 text-white shrink-0" aria-hidden="true"></i>
               <div>
-                <p class="font-bold">Email</p>
+                <p class="font-bold text-white">Email</p>
                 <a href="mailto:<%= businessInfo.email %>" class="font-semibold hover:underline"><%= businessInfo.email %></a>
               </div>
             </div>
           <% } else { %>
             <div class="flex items-start gap-3">
-              <i class="fas fa-map-marker-alt mt-1 text-[#030c10] shrink-0" aria-hidden="true"></i>
+              <i class="fas fa-map-marker-alt mt-1 text-white shrink-0" aria-hidden="true"></i>
               <div>
-                <p class="font-bold">Areas Served</p>
+                <p class="font-bold text-white">Areas Served</p>
                 <p class="text-[14px]">
                   <a href="/service-areas/edmonton/" class="hover:underline">Edmonton</a>,
                   <a href="/service-areas/st-albert/" class="hover:underline">St. Albert</a>,
@@ -78,8 +78,8 @@
 
       <!-- Column 4: Find Us Edmonton Map -->
       <div class="lg:col-span-3 space-y-3">
-        <h3 class="font-['Raleway',sans-serif] font-extrabold text-[18px] text-[#030c10]">Find Us</h3>
-        <div class="rounded overflow-hidden border border-black/15 shadow-sm bg-white/40 h-[185px]">
+        <h3 class="font-['Raleway',sans-serif] font-extrabold text-[18px] text-white">Find Us</h3>
+        <div class="rounded overflow-hidden border border-white/25 shadow-sm bg-white/15 h-[185px]">
           <iframe
             title="Toko Rooter Edmonton Alberta Service Area Map"
             src="<%= businessInfo.edmontonMapEmbed %>"
@@ -109,7 +109,7 @@
 <div id="sticky-bottom-bar" class="sticky-bottom-bar py-1.5 px-4" role="region" aria-label="Quick booking bar">
   <div class="max-w-5xl mx-auto flex items-center justify-center gap-3 pr-8">
     <p class="font-['Lato',sans-serif] text-xs sm:text-[13.5px] font-medium text-[#030c10] truncate">
-      <span class="hidden sm:inline">Need a quote or 24/7 plumber in Edmonton? </span>Call <a href="<%= businessInfo.phoneHref %>" class="font-bold text-[#006B95] hover:underline tabular-nums"><%= businessInfo.phoneDisplay %></a><span class="hidden sm:inline"> or book online.</span>
+      <span class="hidden sm:inline">Need a quote or 24/7 plumber in Edmonton? </span>Call <a href="<%= businessInfo.phoneHref %>" class="font-bold text-[#027EC8] hover:underline tabular-nums"><%= businessInfo.phoneDisplay %></a><span class="hidden sm:inline"> or book online.</span>
     </p>
     <a href="/contact/#quote-form" class="inline-flex items-center justify-center bg-[#BD1E24] hover:bg-[#9C161B] text-white font-['Lato',sans-serif] font-bold text-xs px-4 py-1.5 rounded whitespace-nowrap shrink-0 transition-colors">
       Book Now
