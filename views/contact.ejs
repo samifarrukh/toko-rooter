@@ -12,7 +12,7 @@
     >
     <div class="hero-banner-scrim"></div>
 
-    <div class="relative z-10 max-w-[1140px] mx-auto px-4 sm:px-6 pt-16 pb-24 md:pt-20 md:pb-28 text-center">
+    <div class="relative z-10 max-w-[1140px] mx-auto px-4 sm:px-6 pt-12 pb-20 sm:pt-16 sm:pb-24 md:pt-20 md:pb-28 text-center">
       <div class="max-w-3xl mx-auto space-y-4">
         <p class="eyebrow-label-white">24/7 DISPATCH · <%= businessInfo.serviceAreaSummary.toUpperCase() %></p>
         <h1 class="hero-h1">
@@ -28,14 +28,14 @@
   </section>
 
   <!-- Main Contact Split Section -->
-  <section class="py-14 md:py-18 bg-white">
+  <section class="py-10 sm:py-14 md:py-18 bg-white">
     <div class="max-w-[1140px] mx-auto px-4 sm:px-6">
-      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+      <div class="grid lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-start">
         <!-- Left Info + Map Column -->
-        <div class="lg:col-span-5 space-y-6">
+        <div class="lg:col-span-5 space-y-5 sm:space-y-6">
           <div class="space-y-3">
             <p class="eyebrow-label">EDMONTON PLUMBING &amp; DRAIN DISPATCH</p>
-            <h2 class="section-h2-lg !text-[38px] !leading-[46px]">
+            <h2 class="section-h2-lg sm:!text-[38px] sm:!leading-[46px]">
               Get In Touch With Us
             </h2>
             <p class="card-para">
@@ -86,7 +86,7 @@
             <% } %>
           </div>
 
-          <div class="rounded overflow-hidden border border-slate-200 shadow-sm h-[280px] bg-slate-100">
+          <div class="rounded overflow-hidden border border-slate-200 shadow-sm h-[230px] sm:h-[280px] bg-slate-100">
             <iframe
               title="Edmonton, Alberta Service Region Map"
               src="<%= businessInfo.edmontonMapEmbed %>"

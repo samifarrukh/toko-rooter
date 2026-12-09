@@ -277,7 +277,7 @@ router.get("/contact", (req, res) => {
 
   const seo = buildSeoPayload(req, {
     title: "Contact & Book a Plumber in Edmonton 24/7 | Toko Rooter",
-    description: "Book 24/7 plumbing service or request a quote from Toko Rooter in Edmonton, St. Albert, and Sherwood Park. Call +1 780-709-1080 or submit your request online.",
+    description: "Book 24/7 plumbing service or request a quote from Toko Rooter in Edmonton, St. Albert, and Sherwood Park. Call +1 (780) 604-6878 or submit your request online.",
     keywords: "contact Toko Rooter, book plumber Edmonton, plumbing quote Edmonton, 24/7 emergency plumber phone",
     canonicalPath: "/contact/",
     breadcrumbs: [
@@ -409,7 +409,7 @@ router.post("/booking", handleOptionalUpload, async (req, res) => {
     return res.redirect("/contact/?success=true#quote-form");
   } catch (error) {
     console.error("BOOKING ERROR:", error.message);
-    return res.status(500).redirect(`/contact/?error=${encodeURIComponent("Unable to save request right now. Please call +1 780-709-1080.")}#quote-form`);
+    return res.status(500).redirect(`/contact/?error=${encodeURIComponent("Unable to save request right now. Please call +1 (780) 604-6878.")}#quote-form`);
   }
 });
 
@@ -474,19 +474,19 @@ router.post("/api/chat", async (req, res) => {
     let reply = "";
 
     if (msg.includes("price") || msg.includes("cost") || msg.includes("how much") || msg.includes("quote")) {
-      reply = "Pricing depends on the plumbing job. Toko Rooter provides clear estimates before starting work—call +1 780-709-1080 or submit a quote request on our Contact page!";
+      reply = "Pricing depends on the plumbing job. Toko Rooter provides clear estimates before starting work—call +1 (780) 604-6878 or submit a quote request on our Contact page!";
     } else if (msg.includes("book") || msg.includes("appointment") || msg.includes("hire") || msg.includes("schedule")) {
-      reply = "You can book a service or request a quote on our Contact page, or call +1 780-709-1080 24/7 across Edmonton, St. Albert, and Sherwood Park.";
+      reply = "You can book a service or request a quote on our Contact page, or call +1 (780) 604-6878 24/7 across Edmonton, St. Albert, and Sherwood Park.";
     } else if (msg.includes("emergency") || msg.includes("burst") || msg.includes("flood") || msg.includes("backup")) {
-      reply = "EMERGENCY! Shut off your main water valve if leaking and call Toko Rooter immediately at +1 780-709-1080. We operate 24/7 across Edmonton with a 30–60 minute dispatch target.";
+      reply = "EMERGENCY! Shut off your main water valve if leaking and call Toko Rooter immediately at +1 (780) 604-6878. We operate 24/7 across Edmonton with a 30–60 minute dispatch target.";
     }
 
     const ai = getGeminiClient();
     if (ai && !reply) {
       try {
         const prompt = `You are a helpful plumbing assistant for "Toko Rooter" in Edmonton, St. Albert, and Sherwood Park, Alberta.
-Services offered: 24/7 Emergency Plumbing (+1 780-709-1080), Plumbing & Repair, Hot Water Tanks, Drain & Sewer, Toilet Services, Kitchen & Faucets, Sump Pumps.
-Rules: Keep answers concise (2-3 sentences), factual, polite, plain text (no markdown), and never invent warranties, prices, or emails. Direct users to call +1 780-709-1080 or use the Contact page.
+Services offered: 24/7 Emergency Plumbing (+1 (780) 604-6878), Plumbing & Repair, Hot Water Tanks, Drain & Sewer, Toilet Services, Kitchen & Faucets, Sump Pumps.
+Rules: Keep answers concise (2-3 sentences), factual, polite, plain text (no markdown), and never invent warranties, prices, or emails. Direct users to call +1 (780) 604-6878 or use the Contact page.
 User: ${message}`;
 
         const response = await ai.models.generateContent({
@@ -497,15 +497,15 @@ User: ${message}`;
       } catch (aiError) {
         console.error("AI Error:", aiError.message);
         if (aiError.message && (aiError.message.includes("429") || aiError.message.includes("quota"))) {
-          reply = "We are experiencing high chat volume—please call our 24/7 Edmonton line at +1 780-709-1080 for immediate help!";
+          reply = "We are experiencing high chat volume—please call our 24/7 Edmonton line at +1 (780) 604-6878 for immediate help!";
         } else if (!reply) {
-          reply = "Please call our 24/7 Edmonton team at +1 780-709-1080 or visit our Contact page for help right away!";
+          reply = "Please call our 24/7 Edmonton team at +1 (780) 604-6878 or visit our Contact page for help right away!";
         }
       }
     }
 
     if (!reply) {
-      reply = "I can help answer questions about plumbing repair, hot water tanks, drains, toilets, faucets, or sump pumps in Edmonton. Call +1 780-709-1080 24/7 or visit our Contact page!";
+      reply = "I can help answer questions about plumbing repair, hot water tanks, drains, toilets, faucets, or sump pumps in Edmonton. Call +1 (780) 604-6878 24/7 or visit our Contact page!";
     }
 
     res.json({ reply });

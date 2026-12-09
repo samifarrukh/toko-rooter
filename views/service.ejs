@@ -12,8 +12,8 @@
     >
     <div class="hero-banner-scrim"></div>
 
-    <div class="relative z-10 max-w-[1140px] mx-auto px-5 sm:px-8 pt-20 pb-32 md:pt-24 md:pb-40 text-center">
-      <div class="max-w-3xl mx-auto space-y-5">
+    <div class="relative z-10 max-w-[1140px] mx-auto px-4 sm:px-8 pt-12 pb-20 sm:pt-20 sm:pb-32 md:pt-24 md:pb-40 text-center">
+      <div class="max-w-3xl mx-auto space-y-4 sm:space-y-5">
         <p class="eyebrow-label-white">EDMONTON · ST. ALBERT · SHERWOOD PARK</p>
         <h1 class="hero-h1">
           Plumbing, Heating &amp; Drain Services in Edmonton
@@ -28,8 +28,8 @@
   </section>
 
   <!-- Overlapping 3 Triad Cards -->
-  <section class="overlap-cards-wrap max-w-[1140px] mx-auto px-5 sm:px-8 pb-16 sm:pb-20">
-    <div class="grid md:grid-cols-3 gap-7 lg:gap-8">
+  <section class="overlap-cards-wrap max-w-[1140px] mx-auto px-4 sm:px-8 pb-12 sm:pb-20">
+    <div class="grid md:grid-cols-3 gap-4 sm:gap-7 lg:gap-8">
       <div class="triad-card">
         <h2 class="section-heading mb-2.5">Cold Showers &amp; Tank Leaks</h2>
         <p class="card-para">
@@ -52,9 +52,9 @@
   </section>
 
   <!-- Alternating Left/Right Detailed Service Showcases -->
-  <section class="pt-6 pb-20 sm:pt-10 sm:pb-24 lg:pt-12 lg:pb-28 bg-white">
-    <div class="max-w-[1140px] mx-auto px-5 sm:px-8">
-      <div class="text-center max-w-3xl mx-auto mb-14">
+  <section class="pt-4 pb-12 sm:pt-10 sm:pb-24 lg:pt-12 lg:pb-28 bg-white">
+    <div class="max-w-[1140px] mx-auto px-4 sm:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-9 sm:mb-14">
         <p class="eyebrow-label mb-3">OUR EXPERTISE</p>
         <h2 class="section-h2-lg mb-4">
           Complete Plumbing Solutions for Edmonton Homes
@@ -64,11 +64,11 @@
         </p>
       </div>
 
-      <div class="space-y-16 md:space-y-20">
+      <div class="space-y-10 sm:space-y-16 md:space-y-20">
         <% services.forEach(function(svc, idx) { const reverse = idx % 2 === 1; %>
-          <article class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center <%= idx > 0 ? 'pt-12 border-t border-slate-100' : '' %>">
+          <article class="grid lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-12 items-center <%= idx > 0 ? 'pt-10 sm:pt-12 border-t border-slate-100' : '' %>">
             <div class="lg:col-span-6 <%= reverse ? 'lg:order-2' : '' %>">
-              <div class="img-fallback-wrap rounded-lg shadow-md overflow-hidden h-[340px] sm:h-[400px]">
+              <div class="img-fallback-wrap rounded-lg shadow-md overflow-hidden h-[230px] sm:h-[400px]">
                 <img
                   src="<%= svc.cardImage %>"
                   alt="<%= svc.cardAlt %>"
@@ -81,7 +81,7 @@
 
             <div class="lg:col-span-6 space-y-4 <%= reverse ? 'lg:order-1' : '' %>">
               <p class="eyebrow-label"><%= svc.introEyebrow %></p>
-              <h3 class="section-h2-lg !text-[34px] !leading-[42px] md:!text-[38px] md:!leading-[46px]">
+              <h3 class="section-h2-lg sm:!text-[34px] sm:!leading-[42px] md:!text-[38px] md:!leading-[46px]">
                 <%= svc.name %> Edmonton
               </h3>
               <p class="card-para">
@@ -110,9 +110,9 @@
         <% }); %>
 
         <!-- Dedicated 24/7 Emergency Plumbing Row -->
-        <article class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center pt-12 border-t border-slate-100">
+        <article class="grid lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-12 items-center pt-10 sm:pt-12 border-t border-slate-100">
           <div class="lg:col-span-6 lg:order-1">
-            <div class="img-fallback-wrap rounded-lg shadow-md overflow-hidden h-[340px] sm:h-[400px]">
+            <div class="img-fallback-wrap rounded-lg shadow-md overflow-hidden h-[230px] sm:h-[400px]">
               <img
                 src="/images/emergency-plumbing-repair.jpg"
                 alt="24/7 Emergency plumber repairing copper shutoff valve in Edmonton"
@@ -125,7 +125,7 @@
 
           <div class="lg:col-span-6 space-y-4 lg:order-2">
             <p class="eyebrow-label">FAST RESPONSE 24/7</p>
-            <h3 class="section-h2-lg !text-[34px] !leading-[42px] md:!text-[38px] md:!leading-[46px]">
+            <h3 class="section-h2-lg sm:!text-[34px] sm:!leading-[42px] md:!text-[38px] md:!leading-[46px]">
               24/7 Emergency Plumbing
             </h3>
             <p class="card-para">
@@ -151,9 +151,9 @@
   </section>
 
   <!-- Simple 3-Step Process -->
-  <section class="py-16 bg-[#F8F9FA] border-t border-slate-200/70">
+  <section class="py-12 sm:py-16 bg-[#F8F9FA] border-t border-slate-200/70">
     <div class="max-w-[1140px] mx-auto px-4 sm:px-6">
-      <div class="text-center max-w-3xl mx-auto mb-12">
+      <div class="text-center max-w-3xl mx-auto mb-8 sm:mb-12">
         <p class="eyebrow-label mb-3">SIMPLE PROCESS</p>
         <h2 class="section-h2-lg">
           Getting the Plumbing Help You Need

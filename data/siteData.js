@@ -3,9 +3,9 @@ export const businessInfo = {
   legalDisplay: "Toko Rooter — Plumbing, Heating & Drain Services",
   tagline: "Plumbing, Heating & Drain Services",
   ownership: "Locally Canadian owned and operated",
-  phone: "+1 780-709-1080",
-  phoneDisplay: "(780) 709-1080",
-  phoneHref: "tel:+17807091080",
+  phone: "+1 (780) 604-6878",
+  phoneDisplay: "+1 (780) 604-6878",
+  phoneHref: "tel:+17806046878",
   email: process.env.BUSINESS_EMAIL && process.env.BUSINESS_EMAIL.includes("@") ? process.env.BUSINESS_EMAIL : null,
   hours: "24 Hours / 7 Days a Week",
   hoursShort: "Open 24/7 Emergency & Scheduled Service",
@@ -14,9 +14,9 @@ export const businessInfo = {
   serviceAreaSummary: "Edmonton, St. Albert & Sherwood Park",
   logo: "/images/toko-rooter-logo.jpg",
   favicon: "/images/toko-rooter-logo.jpg",
-  heroBackdrop: "/images/hero-plumbing-backdrop.jpg",
-  edmontonMapEmbed: "https://maps.google.com/maps?q=Edmonton,+Alberta,+Canada&t=m&z=10&output=embed&iwloc=near",
-  edmontonMapLink: "https://www.google.com/maps/search/?api=1&query=Edmonton,+Alberta,+Canada"
+  heroBackdrop: "/assets/aistudio/53608_7ddca9c8.jpg",
+  edmontonMapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2367.279193845367!2d-113.4817855!3d53.6063219!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x65fc2158651dd677%3A0xabf46de82f535c62!2sRooter%20King%20Canada!5e0!3m2!1sen!2s!4v1796785296269!5m2!1sen!2s",
+  edmontonMapLink: "https://www.google.com/maps/search/?api=1&query=53.6063219,-113.4817855"
 };
 
 // Strictly verified genuine reviews from original Toko Rooter homepage.ejs
@@ -141,18 +141,18 @@ export const services = [
     benefits: [
       { title: "Stops Water Damage Fast", text: "Prompt leak repair protects drywall, flooring, and cabinets from hidden moisture spread." },
       { title: "Honest Pricing", text: "Upfront quotes with no hidden surprises. We value your trust over everything else." },
-      { title: "24/7 Emergency Support", text: "Call +1 780-709-1080 any hour with a 30-60 minute dispatch target across Edmonton." },
+      { title: "24/7 Emergency Support", text: "Call +1 (780) 604-6878 any hour with a 30-60 minute dispatch target across Edmonton." },
       { title: "Locally Canadian Owned", text: "Committed to serving our neighbours in Edmonton, St. Albert, and Sherwood Park." }
     ],
     processSteps: [
-      { step: "STEP 1", title: "Book Online or Call", text: "Call (780) 709-1080 or submit our online form to tell us what pipe or fixture is leaking." },
+      { step: "STEP 1", title: "Book Online or Call", text: "Call +1 (780) 604-6878 or submit our online form to tell us what pipe or fixture is leaking." },
       { step: "STEP 2", title: "On-Site Assessment", text: "We inspect the affected plumbing, explain what is needed, and confirm clear pricing upfront." },
       { step: "STEP 3", title: "We Fix It Right", text: "Once approved, we complete the repair properly, test water flow, and leave your home clean." }
     ],
     faqs: [
       {
         q: "What should I do if a water pipe starts leaking inside my Edmonton home?",
-        a: "Shut off your main water shutoff valve right away, open a cold tap on the lowest level to relieve pressure, and call Toko Rooter at +1 780-709-1080."
+        a: "Shut off your main water shutoff valve right away, open a cold tap on the lowest level to relieve pressure, and call Toko Rooter at +1 (780) 604-6878."
       },
       {
         q: "Do you handle small plumbing repairs as well as larger pipe replacements?",
@@ -268,7 +268,7 @@ export const services = [
       },
       {
         q: "Are hot water tank emergencies covered 24/7 in Edmonton?",
-        a: "Yes. Call +1 780-709-1080 any hour if your tank is leaking or has stopped heating."
+        a: "Yes. Call +1 (780) 604-6878 any hour if your tank is leaking or has stopped heating."
       }
     ],
     relatedSlugs: ["plumbing-repair", "sump-pumps", "drain-and-sewer"]
@@ -372,7 +372,7 @@ export const services = [
       },
       {
         q: "Do you clear backed-up basement drains 24/7?",
-        a: "Yes. Call +1 780-709-1080 any time for emergency drain clearing in Edmonton, St. Albert, and Sherwood Park."
+        a: "Yes. Call +1 (780) 604-6878 any time for emergency drain clearing in Edmonton, St. Albert, and Sherwood Park."
       }
     ],
     relatedSlugs: ["emergency-plumbing", "toilet-services", "sump-pumps"]
@@ -457,7 +457,7 @@ export const services = [
       { title: "Clean Workmanship", text: "Careful handling in tight bathrooms with spotless cleanup." }
     ],
     processSteps: [
-      { step: "STEP 1", title: "Turn Off Toilet Valve", text: "Close the small shutoff valve behind the toilet if it is overflowing and call (780) 709-1080." },
+      { step: "STEP 1", title: "Turn Off Toilet Valve", text: "Close the small shutoff valve behind the toilet if it is overflowing and call +1 (780) 604-6878." },
       { step: "STEP 2", title: "Diagnose Tank, Seal or Clog", text: "We assess whether clearing, internal rebuild, or a new installation is best and quote upfront." },
       { step: "STEP 3", title: "Repair & Flush Test", text: "We complete the job neatly and verify leak-free flushes." }
     ],
@@ -661,7 +661,7 @@ export const services = [
     benefits: [
       { title: "Protects Basements", text: "Safeguards drywall, flooring, furnaces, and stored items from groundwater backups." },
       { title: "Quieter Shutdowns", text: "Fresh check valves prevent water hammer and shorten pump cycles." },
-      { title: "24/7 Melt & Storm Dispatch", text: "Call +1 780-709-1080 any hour if your sump pit is rising." },
+      { title: "24/7 Melt & Storm Dispatch", text: "Call +1 (780) 604-6878 any hour if your sump pit is rising." },
       { title: "Upfront Honest Quotes", text: "Clear pricing with zero pushy upsells." }
     ],
     processSteps: [
@@ -684,7 +684,7 @@ export const services = [
       },
       {
         q: "Do you respond 24/7 if a sump pump fails during a storm?",
-        a: "Yes. Call +1 780-709-1080 day or night across Edmonton, St. Albert, and Sherwood Park."
+        a: "Yes. Call +1 (780) 604-6878 day or night across Edmonton, St. Albert, and Sherwood Park."
       }
     ],
     relatedSlugs: ["plumbing-repair", "drain-and-sewer", "hot-water-tanks"]
@@ -703,7 +703,7 @@ export const emergencyPageData = {
   topCards: [
     {
       title: "Burst Pipes",
-      text: "A burst water pipe can flood flooring and ceilings fast. Shut off your main water valve and call +1 780-709-1080 immediately."
+      text: "A burst water pipe can flood flooring and ceilings fast. Shut off your main water valve and call +1 (780) 604-6878 immediately."
     },
     {
       title: "Sewer Backups",
@@ -779,7 +779,7 @@ export const emergencyPageData = {
   faqs: [
     {
       q: "What should I do first during a burst pipe emergency?",
-      a: "Turn off your main water shutoff valve right away, open a low tap to drain pressure, and call +1 780-709-1080."
+      a: "Turn off your main water shutoff valve right away, open a low tap to drain pressure, and call +1 (780) 604-6878."
     },
     {
       q: "Are you open 24/7 for plumbing emergencies?",
@@ -791,7 +791,7 @@ export const emergencyPageData = {
     },
     {
       q: "What if I want to send details before calling for a non-urgent leak?",
-      a: "Use our Contact & Quote page to submit details, or call +1 780-709-1080 any time."
+      a: "Use our Contact & Quote page to submit details, or call +1 (780) 604-6878 any time."
     }
   ]
 };
@@ -844,7 +844,7 @@ export const serviceAreas = [
       },
       {
         q: "Do you handle both 24/7 emergencies and routine fixture installs in Edmonton?",
-        a: "Yes. Call +1 780-709-1080 any hour for emergencies or book hot water tanks, toilets, sinks, and sump pump services online."
+        a: "Yes. Call +1 (780) 604-6878 any hour for emergencies or book hot water tanks, toilets, sinks, and sump pump services online."
       },
       {
         q: "What is your typical emergency response time in Edmonton?",
@@ -867,7 +867,7 @@ export const serviceAreas = [
     introHeading: "Dependable Plumbing Services in St. Albert",
     introParagraphs: [
       "Toko Rooter serves St. Albert homeowners across Grandin, Braeside, Akinsdale, Lacombe Park, Erin Ridge, and Sturgeon Heights with upfront quotes and careful, respectful workmanship.",
-      "From leaking hot water tanks and kitchen vanity setups to stubborn main line sewer clogs and sump pump testing, call +1 780-709-1080 any time—24 Hours / 7 Days a Week."
+      "From leaking hot water tanks and kitchen vanity setups to stubborn main line sewer clogs and sump pump testing, call +1 (780) 604-6878 any time—24 Hours / 7 Days a Week."
     ],
     neighbourhoodHighlights: [
       "Grandin, Braeside & Mission",
@@ -898,7 +898,7 @@ export const serviceAreas = [
       },
       {
         q: "Can you respond to St. Albert emergencies at night or weekends?",
-        a: "Yes. Call +1 780-709-1080 any time for burst pipes, overflows, or sewer backups."
+        a: "Yes. Call +1 (780) 604-6878 any time for burst pipes, overflows, or sewer backups."
       },
       {
         q: "Do you run sewer camera inspections in St. Albert?",
@@ -913,7 +913,7 @@ export const serviceAreas = [
     fullLabel: "Sherwood Park, AB",
     seo: {
       title: "Plumber Sherwood Park AB | Hot Water Tanks, Drains & 24/7 Service | Toko Rooter",
-      description: "Trusted plumber serving Sherwood Park, AB 24/7. Call Toko Rooter at (780) 709-1080 for plumbing repairs, hot water tanks, drain cleaning & sump pumps.",
+      description: "Trusted plumber serving Sherwood Park, AB 24/7. Call Toko Rooter at +1 (780) 604-6878 for plumbing repairs, hot water tanks, drain cleaning & sump pumps.",
       keywords: "plumber Sherwood Park, Sherwood Park plumbing repair, hot water tank Sherwood Park, drain cleaning Sherwood Park, emergency plumber Sherwood Park"
     },
     heroH1: "Trusted Plumber Serving Sherwood Park, AB",
@@ -921,7 +921,7 @@ export const serviceAreas = [
     introHeading: "Honest Plumbing & Drain Service in Sherwood Park",
     introParagraphs: [
       "Sherwood Park residents in Glen Allan, Brentwood, Mills Haven, Heritage Hills, Emerald Hills, and Summerwood count on Toko Rooter for straightforward plumbing advice and upfront pricing.",
-      "We are locally Canadian owned and available 24 Hours / 7 Days a Week at +1 780-709-1080 for urgent leaks, tank swaps, drain clearing, and residential fixture installations."
+      "We are locally Canadian owned and available 24 Hours / 7 Days a Week at +1 (780) 604-6878 for urgent leaks, tank swaps, drain clearing, and residential fixture installations."
     ],
     neighbourhoodHighlights: [
       "Glen Allan, Brentwood & Mills Haven",
@@ -948,7 +948,7 @@ export const serviceAreas = [
     faqs: [
       {
         q: "Does Toko Rooter dispatch 24/7 to Sherwood Park?",
-        a: "Yes. Call +1 780-709-1080 any hour for emergency or scheduled plumbing in Sherwood Park."
+        a: "Yes. Call +1 (780) 604-6878 any hour for emergency or scheduled plumbing in Sherwood Park."
       },
       {
         q: "What plumbing services do you provide in Sherwood Park?",
@@ -956,7 +956,7 @@ export const serviceAreas = [
       },
       {
         q: "How do I book a quote in Sherwood Park?",
-        a: "Select Sherwood Park on our Contact & Quote page or call +1 780-709-1080 directly."
+        a: "Select Sherwood Park on our Contact & Quote page or call +1 (780) 604-6878 directly."
       }
     ]
   }
@@ -1016,7 +1016,7 @@ export const faqCategories = [
     items: [
       {
         q: "What should I do during a burst pipe or sudden water leak?",
-        a: "Turn off your main water shutoff valve right away, relieve tap pressure, and call Toko Rooter at +1 780-709-1080."
+        a: "Turn off your main water shutoff valve right away, relieve tap pressure, and call Toko Rooter at +1 (780) 604-6878."
       },
       {
         q: "Why does my toilet keep running after flushing?",
@@ -1070,7 +1070,7 @@ export const faqCategories = [
       },
       {
         q: "How do I request a quote or book a service call?",
-        a: "Call +1 780-709-1080 any hour or submit your details on our Contact page."
+        a: "Call +1 (780) 604-6878 any hour or submit your details on our Contact page."
       }
     ]
   }

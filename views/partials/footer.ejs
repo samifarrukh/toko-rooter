@@ -1,71 +1,71 @@
 <%- include('wave-divider', { variant: 'footer', tinted: typeof footerTinted !== 'undefined' ? footerTinted : false }) %>
 
 <footer class="bg-[#027EC8] text-white">
-  <div class="max-w-[1140px] mx-auto px-5 sm:px-8 pt-12 pb-16 md:pt-14 md:pb-20">
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-      <!-- Column 1: Logo + Honest Summary -->
-      <div class="lg:col-span-3 space-y-4">
-        <a href="/" class="inline-block bg-white px-3.5 py-2 rounded shadow-sm" aria-label="Toko Rooter Home">
+  <div class="max-w-[1140px] mx-auto px-4 sm:px-8 pt-6 pb-8 sm:pt-12 sm:pb-14 md:pt-14 md:pb-16">
+    <div class="grid grid-cols-2 lg:grid-cols-12 gap-x-5 gap-y-6 sm:gap-8 lg:gap-12 items-start">
+      <!-- Column 1: Logo + Honest Summary (full-width compact row on mobile) -->
+      <div class="col-span-2 lg:col-span-3 space-y-2.5 sm:space-y-4">
+        <a href="/" class="inline-block bg-white px-3 py-1.5 sm:px-3.5 sm:py-2 rounded shadow-sm" aria-label="Toko Rooter Home">
           <img
             src="<%= businessInfo.logo %>"
             alt="Toko Rooter — Plumbing, Heating & Drain Services"
-            class="h-9 w-auto object-contain"
+            class="h-7 sm:h-9 w-auto object-contain"
             referrerpolicy="no-referrer"
           >
         </a>
-        <p class="font-['Lato',sans-serif] text-[15px] font-medium text-white/95 leading-[22px]">
+        <p class="font-['Lato',sans-serif] text-[13.5px] sm:text-[15px] font-medium text-white/95 leading-[19px] sm:leading-[22px]">
           <%= businessInfo.name %> provides honest, dependable plumbing, hot water tank, and drain services in Edmonton. <%= businessInfo.ownership %>.
         </p>
       </div>
 
-      <!-- Column 2: Menu (matching Screenshot 9 > chevron style) -->
-      <div class="lg:col-span-3">
-        <h3 class="font-['Raleway',sans-serif] font-extrabold text-[18px] text-white mb-4">Menu</h3>
-        <ul class="space-y-2.5 font-['Lato',sans-serif] text-[15px] font-medium text-white/95">
-          <li><a href="/about/" class="inline-flex items-center gap-2 hover:underline"><i class="fas fa-chevron-right text-[11px]" aria-hidden="true"></i><span>About</span></a></li>
-          <li><a href="/services/" class="inline-flex items-center gap-2 hover:underline"><i class="fas fa-chevron-right text-[11px]" aria-hidden="true"></i><span>Services</span></a></li>
-          <li><a href="/emergency-plumbing/" class="inline-flex items-center gap-2 hover:underline"><i class="fas fa-chevron-right text-[11px]" aria-hidden="true"></i><span>Emergency Plumbing</span></a></li>
-          <li><a href="/service-areas/edmonton/" class="inline-flex items-center gap-2 hover:underline"><i class="fas fa-chevron-right text-[11px]" aria-hidden="true"></i><span>Service Areas</span></a></li>
-          <li><a href="/faq/" class="inline-flex items-center gap-2 hover:underline"><i class="fas fa-chevron-right text-[11px]" aria-hidden="true"></i><span>FAQ</span></a></li>
-          <li><a href="/contact/" class="inline-flex items-center gap-2 hover:underline"><i class="fas fa-chevron-right text-[11px]" aria-hidden="true"></i><span>Contact</span></a></li>
+      <!-- Column 2: Menu (sits beside Contact on mobile so footer stays short) -->
+      <div class="col-span-1 lg:col-span-3">
+        <h3 class="font-['Raleway',sans-serif] font-extrabold text-[15px] sm:text-[18px] text-white mb-2.5 sm:mb-4">Menu</h3>
+        <ul class="space-y-1.5 sm:space-y-2.5 font-['Lato',sans-serif] text-[13.5px] sm:text-[15px] font-medium text-white/95">
+          <li><a href="/about/" class="inline-flex items-center gap-1.5 sm:gap-2 hover:underline"><i class="fas fa-chevron-right text-[10px] sm:text-[11px]" aria-hidden="true"></i><span>About</span></a></li>
+          <li><a href="/services/" class="inline-flex items-center gap-1.5 sm:gap-2 hover:underline"><i class="fas fa-chevron-right text-[10px] sm:text-[11px]" aria-hidden="true"></i><span>Services</span></a></li>
+          <li><a href="/emergency-plumbing/" class="inline-flex items-center gap-1.5 sm:gap-2 hover:underline"><i class="fas fa-chevron-right text-[10px] sm:text-[11px]" aria-hidden="true"></i><span>Emergency</span></a></li>
+          <li><a href="/service-areas/edmonton/" class="inline-flex items-center gap-1.5 sm:gap-2 hover:underline"><i class="fas fa-chevron-right text-[10px] sm:text-[11px]" aria-hidden="true"></i><span>Service Areas</span></a></li>
+          <li><a href="/faq/" class="inline-flex items-center gap-1.5 sm:gap-2 hover:underline"><i class="fas fa-chevron-right text-[10px] sm:text-[11px]" aria-hidden="true"></i><span>FAQ</span></a></li>
+          <li><a href="/contact/" class="inline-flex items-center gap-1.5 sm:gap-2 hover:underline"><i class="fas fa-chevron-right text-[10px] sm:text-[11px]" aria-hidden="true"></i><span>Contact</span></a></li>
         </ul>
       </div>
 
-      <!-- Column 3: Contact + Areas Served -->
-      <div class="lg:col-span-3 space-y-4">
-        <h3 class="font-['Raleway',sans-serif] font-extrabold text-[18px] text-white mb-3">Contact</h3>
-        <div class="space-y-3.5 font-['Lato',sans-serif] text-[15px] text-white/95">
-          <div class="flex items-start gap-3">
-            <i class="fas fa-clock mt-1 text-white shrink-0" aria-hidden="true"></i>
+      <!-- Column 3: Contact + Areas Served (sits beside Menu on mobile) -->
+      <div class="col-span-1 lg:col-span-3 space-y-2.5 sm:space-y-4">
+        <h3 class="font-['Raleway',sans-serif] font-extrabold text-[15px] sm:text-[18px] text-white mb-2 sm:mb-3">Contact</h3>
+        <div class="space-y-2.5 sm:space-y-3.5 font-['Lato',sans-serif] text-[13px] sm:text-[15px] text-white/95">
+          <div class="flex items-start gap-2 sm:gap-3">
+            <i class="fas fa-clock mt-1 text-white shrink-0 text-xs sm:text-sm" aria-hidden="true"></i>
             <div>
-              <p class="font-bold text-white">Service Hours</p>
-              <p><%= businessInfo.hours %></p>
-              <p class="italic text-[14px] text-white/90"><%= businessInfo.dispatchTime %></p>
+              <p class="font-bold text-white">Hours</p>
+              <p class="leading-snug"><%= businessInfo.hours %></p>
+              <p class="italic text-[12px] sm:text-[14px] text-white/90"><%= businessInfo.dispatchTime %></p>
             </div>
           </div>
 
-          <div class="flex items-start gap-3">
-            <i class="fas fa-phone-alt mt-1 text-white shrink-0" aria-hidden="true"></i>
+          <div class="flex items-start gap-2 sm:gap-3">
+            <i class="fas fa-phone-alt mt-1 text-white shrink-0 text-xs sm:text-sm" aria-hidden="true"></i>
             <div>
-              <p class="font-bold text-white">Contact Us</p>
-              <a href="<%= businessInfo.phoneHref %>" class="font-semibold hover:underline tabular-nums"><%= businessInfo.phoneDisplay %></a>
+              <p class="font-bold text-white">Phone</p>
+              <a href="<%= businessInfo.phoneHref %>" class="font-semibold hover:underline tabular-nums whitespace-nowrap"><%= businessInfo.phoneDisplay %></a>
             </div>
           </div>
 
           <% if (businessInfo.email) { %>
-            <div class="flex items-start gap-3">
-              <i class="fas fa-envelope mt-1 text-white shrink-0" aria-hidden="true"></i>
-              <div>
+            <div class="flex items-start gap-2 sm:gap-3">
+              <i class="fas fa-envelope mt-1 text-white shrink-0 text-xs sm:text-sm" aria-hidden="true"></i>
+              <div class="min-w-0">
                 <p class="font-bold text-white">Email</p>
-                <a href="mailto:<%= businessInfo.email %>" class="font-semibold hover:underline"><%= businessInfo.email %></a>
+                <a href="mailto:<%= businessInfo.email %>" class="font-semibold hover:underline break-all"><%= businessInfo.email %></a>
               </div>
             </div>
           <% } else { %>
-            <div class="flex items-start gap-3">
-              <i class="fas fa-map-marker-alt mt-1 text-white shrink-0" aria-hidden="true"></i>
+            <div class="flex items-start gap-2 sm:gap-3">
+              <i class="fas fa-map-marker-alt mt-1 text-white shrink-0 text-xs sm:text-sm" aria-hidden="true"></i>
               <div>
                 <p class="font-bold text-white">Areas Served</p>
-                <p class="text-[14px]">
+                <p class="text-[12.5px] sm:text-[14px] leading-snug">
                   <a href="/service-areas/edmonton/" class="hover:underline">Edmonton</a>,
                   <a href="/service-areas/st-albert/" class="hover:underline">St. Albert</a>,
                   <a href="/service-areas/sherwood-park/" class="hover:underline">Sherwood Park</a>
@@ -76,12 +76,12 @@
         </div>
       </div>
 
-      <!-- Column 4: Find Us Edmonton Map -->
-      <div class="lg:col-span-3 space-y-3">
-        <h3 class="font-['Raleway',sans-serif] font-extrabold text-[18px] text-white">Find Us</h3>
-        <div class="rounded overflow-hidden border border-white/25 shadow-sm bg-white/15 h-[185px]">
+      <!-- Column 4: Find Us Map (compact height on mobile) -->
+      <div class="col-span-2 lg:col-span-3 space-y-2 sm:space-y-3">
+        <h3 class="font-['Raleway',sans-serif] font-extrabold text-[15px] sm:text-[18px] text-white">Find Us</h3>
+        <div class="rounded overflow-hidden border border-white/25 shadow-sm bg-white/15 h-[135px] sm:h-[185px]">
           <iframe
-            title="Toko Rooter Edmonton Alberta Service Area Map"
+            title="Toko Rooter Edmonton Alberta Location Map"
             src="<%= businessInfo.edmontonMapEmbed %>"
             class="w-full h-full border-0"
             loading="lazy"
@@ -92,9 +92,9 @@
     </div>
   </div>
 
-  <!-- Solid Black Copyright Bar matching Screenshot 9 -->
-  <div class="bg-[#000000] text-white text-[13px] py-3.5 pb-14 sm:pb-14 md:pb-3.5 font-['Lato',sans-serif]">
-    <div class="max-w-[1140px] mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-center">
+  <!-- Solid Black Copyright Bar -->
+  <div class="bg-[#000000] text-white text-[12px] sm:text-[13px] py-3 pb-14 sm:pb-14 md:py-3.5 md:pb-3.5 font-['Lato',sans-serif]">
+    <div class="max-w-[1140px] mx-auto px-4 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-1.5 sm:gap-2 text-center">
       <p>Copyright © <%= businessInfo.name %>. <%= new Date().getFullYear() %>. All Rights Reserved.</p>
       <div class="flex items-center gap-4 text-slate-300 text-xs">
         <a href="/sitemap.xml" class="hover:text-white transition-colors">Sitemap</a>

@@ -12,7 +12,7 @@
     >
     <div class="hero-banner-scrim"></div>
 
-    <div class="relative z-10 max-w-[1140px] mx-auto px-5 sm:px-8 pt-20 pb-32 md:pt-24 md:pb-40 text-center">
+    <div class="relative z-10 max-w-[1140px] mx-auto px-4 sm:px-8 pt-12 pb-20 sm:pt-20 sm:pb-32 md:pt-24 md:pb-40 text-center">
       <div class="max-w-3xl mx-auto">
         <nav aria-label="Breadcrumb" class="mb-5 font-['Lato',sans-serif] text-[13px] font-semibold text-[#D5EEFC] flex items-center justify-center gap-2">
           <a href="/" class="hover:underline">Home</a>
@@ -38,8 +38,8 @@
   </section>
 
   <!-- Overlapping 3-Card Diagnostic Strip -->
-  <section class="overlap-cards-wrap max-w-[1140px] mx-auto px-5 sm:px-8 pb-16 sm:pb-20">
-    <div class="grid md:grid-cols-3 gap-7 lg:gap-8">
+  <section class="overlap-cards-wrap max-w-[1140px] mx-auto px-4 sm:px-8 pb-12 sm:pb-20">
+    <div class="grid md:grid-cols-3 gap-4 sm:gap-7 lg:gap-8">
       <% service.topIssues.forEach(function(issue) { %>
         <div class="triad-card">
           <h2 class="section-heading mb-2.5"><%= issue.title %></h2>
@@ -50,9 +50,9 @@
   </section>
 
   <!-- Detailed Introduction & 3-Column Solution Cards -->
-  <section class="pt-6 pb-20 sm:pt-10 sm:pb-24 lg:pt-12 lg:pb-28 bg-white">
-    <div class="max-w-[1140px] mx-auto px-5 sm:px-8">
-      <div class="text-center max-w-3xl mx-auto mb-12">
+  <section class="pt-4 pb-12 sm:pt-10 sm:pb-24 lg:pt-12 lg:pb-28 bg-white">
+    <div class="max-w-[1140px] mx-auto px-4 sm:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-9 sm:mb-12">
         <p class="eyebrow-label mb-3"><%= service.introEyebrow %></p>
         <h2 class="section-h2-lg mb-4">
           <%= service.introHeading %>
@@ -73,7 +73,7 @@
         <% service.solutions.forEach(function(sol) { %>
           <article class="service-card-photo-box">
             <img src="<%= sol.image %>" alt="<%= sol.imageAlt %>" class="service-card-photo" loading="lazy" referrerpolicy="no-referrer">
-            <div class="service-card-inner !mt-[-42px] !pt-6 !text-left !items-stretch">
+            <div class="service-card-inner !mt-[-34px] sm:!mt-[-42px] !pt-5 sm:!pt-6 !text-left !items-stretch">
               <h4 class="section-heading-blue mb-2"><%= sol.title %></h4>
               <p class="card-para mb-4 flex-1"><%= sol.summary %></p>
               <ul class="space-y-1.5 font-['Lato',sans-serif] text-[14px] text-[#030c10] font-semibold border-t border-slate-100 pt-3">
@@ -92,17 +92,17 @@
   </section>
 
   <!-- What Is Included Split -->
-  <section class="py-16 bg-[#F8F9FA] border-y border-slate-200/70">
+  <section class="py-12 sm:py-16 bg-[#F8F9FA] border-y border-slate-200/70">
     <div class="max-w-[1140px] mx-auto px-4 sm:px-6">
-      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+      <div class="grid lg:grid-cols-12 gap-8 sm:gap-10 lg:gap-12 items-center">
         <div class="lg:col-span-6">
-          <div class="img-fallback-wrap rounded-lg shadow-md overflow-hidden h-[360px] sm:h-[420px]">
+          <div class="img-fallback-wrap rounded-lg shadow-md overflow-hidden h-[230px] sm:h-[420px]">
             <img src="<%= service.detailImage %>" alt="<%= service.detailAlt %>" class="w-full h-full object-cover" loading="lazy" referrerpolicy="no-referrer">
           </div>
         </div>
         <div class="lg:col-span-6 space-y-4">
           <p class="eyebrow-label">WHAT IS INCLUDED</p>
-          <h2 class="section-h2-lg !text-[34px] !leading-[42px] md:!text-[38px] md:!leading-[46px]">
+          <h2 class="section-h2-lg sm:!text-[34px] sm:!leading-[42px] md:!text-[38px] md:!leading-[46px]">
             <%= service.whyUpgradeHeading %>
           </h2>
           <p class="card-para">
@@ -122,7 +122,7 @@
   </section>
 
   <!-- Ocean-Blue Why Choose Toko Rooter Band -->
-  <section class="ocean-band py-16 md:py-20">
+  <section class="ocean-band py-12 sm:py-16 md:py-20">
     <img src="/images/water-heater.jpg" alt="" class="ocean-band-bg" aria-hidden="true" loading="lazy" referrerpolicy="no-referrer">
     <div class="relative z-10 max-w-[1140px] mx-auto px-4 sm:px-6">
       <div class="grid lg:grid-cols-12 gap-10 items-center">
@@ -155,9 +155,9 @@
   </section>
 
   <!-- Process / Working Steps -->
-  <section class="py-16 bg-white">
+  <section class="py-12 sm:py-16 bg-white">
     <div class="max-w-[1140px] mx-auto px-4 sm:px-6">
-      <div class="text-center max-w-3xl mx-auto mb-12">
+      <div class="text-center max-w-3xl mx-auto mb-8 sm:mb-12">
         <p class="eyebrow-label mb-3">HOW IT WORKS</p>
         <h2 class="section-h2-lg">
           Our <%= service.name %> Process
@@ -182,9 +182,9 @@
   }) %>
 
   <!-- Service-Specific FAQs -->
-  <section class="py-16 bg-white border-t border-slate-100">
+  <section class="py-12 sm:py-16 bg-white border-t border-slate-100">
     <div class="max-w-[1000px] mx-auto px-4 sm:px-6">
-      <div class="text-center mb-10">
+      <div class="text-center mb-8 sm:mb-10">
         <p class="eyebrow-label mb-2">FREQUENTLY ASKED QUESTIONS</p>
         <h2 class="section-h2-lg">
           Common Questions About <%= service.name %>
@@ -213,11 +213,11 @@
   </section>
 
   <!-- Related Services Internal Linking -->
-  <section class="py-14 bg-[#F8F9FA] border-y border-slate-200/70">
+  <section class="py-12 sm:py-14 bg-[#F8F9FA] border-y border-slate-200/70">
     <div class="max-w-[1140px] mx-auto px-4 sm:px-6">
-      <div class="text-center mb-10">
+      <div class="text-center mb-8 sm:mb-10">
         <p class="eyebrow-label mb-2">RELATED SERVICES</p>
-        <h2 class="section-h2-lg !text-[34px] !leading-[42px]">
+        <h2 class="section-h2-lg sm:!text-[34px] sm:!leading-[42px]">
           More Edmonton Plumbing Services from Toko Rooter
         </h2>
       </div>
@@ -240,12 +240,12 @@
   </section>
 
   <!-- Service-Specific Inquiry Form & CTA -->
-  <section id="service-inquiry" class="py-16 md:py-20 bg-white scroll-mt-24">
+  <section id="service-inquiry" class="py-12 sm:py-16 md:py-20 bg-white scroll-mt-24">
     <div class="max-w-[1140px] mx-auto px-4 sm:px-6">
-      <div class="grid lg:grid-cols-12 gap-10 items-start">
-        <div class="lg:col-span-5 space-y-5">
+      <div class="grid lg:grid-cols-12 gap-8 sm:gap-10 items-start">
+        <div class="lg:col-span-5 space-y-4 sm:space-y-5">
           <p class="eyebrow-label">BOOK <%= service.name.toUpperCase() %></p>
-          <h2 class="section-h2-lg !text-[36px] !leading-[44px]">
+          <h2 class="section-h2-lg sm:!text-[36px] sm:!leading-[44px]">
             Request Your <%= service.shortName %> Estimate in Edmonton
           </h2>
           <p class="card-para">
