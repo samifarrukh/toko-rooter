@@ -196,6 +196,7 @@
                     <select id="q-service" name="service" class="w-full border border-slate-300 rounded px-3.5 py-2.5 text-sm text-[#030c10] bg-white focus:outline-none focus:border-[#027EC8]">
                       <% const serviceOptions = [
                         ...services.map(s => s.formValue),
+                        ...(typeof specialtyServices !== 'undefined' ? specialtyServices.map(s => s.formValue) : []),
                         '24/7 Emergency Plumbing'
                       ]; %>
                       <% serviceOptions.forEach(function(opt) { %>

@@ -1,4 +1,20 @@
 document.addEventListener("DOMContentLoaded", () => {
+  // 0. Recover any image that hit a transient proxy/warmup error or stale cache
+  document.querySelectorAll("img").forEach((img) => {
+    const retryLoad = () => {
+      if (img.dataset.retried) return;
+      img.dataset.retried = "1";
+      const src = img.getAttribute("src");
+      if (!src || src.startsWith("data:")) return;
+      const sep = src.includes("?") ? "&" : "?";
+      img.setAttribute("src", `${src}${sep}t=${Date.now()}`);
+    };
+    img.addEventListener("error", retryLoad);
+    if (img.complete && img.naturalWidth === 0) {
+      retryLoad();
+    }
+  });
+
   // 1. Mobile Navigation Drawer
   const mobileToggle = document.getElementById("mobile-menu-toggle");
   const mobileDrawer = document.getElementById("mobile-nav-drawer");

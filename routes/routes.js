@@ -487,7 +487,7 @@ router.post("/api/chat", async (req, res) => {
     if (ai && !reply) {
       try {
         const prompt = `You are a helpful plumbing assistant for "Toko Rooter" (https://www.tokorooter.ca/) in Edmonton, St. Albert, Sherwood Park, Leduc, Spruce Grove, and Stony Plain, Alberta.
-Services offered: 24/7 Emergency Plumbing (780-709-1080), Plumbing Services, Drain Cleaning, Hot Water Tank Replacement and Repair, Kitchen, Vent and Sink Faucet Installation, Toilet Installation and Repair, Sump Pump New Installation and Repair, Leaky Basement Repair, Sewer Drain Unclogging & Repair, and Video Camera Inspection and Locating. Senior Discounts Available.
+Services offered: 24/7 Emergency Plumbing (780-709-1080), Plumbing Services, Drain Cleaning, Hot Water Tank Replacement and Repair, Kitchen, Vent and Sink Faucet Installation, Toilet Installation and Repair, Sump Pump New Installation and Repair, Leaky Basement Repair, Sewer Drain Unclogging & Repair, Video Camera Inspection and Locating, Storm Drain Cleaning, and Main Water Valve Repair & Replacement. Senior Discounts Available.
 Rules: Keep answers concise (2-3 sentences), factual, polite, plain text (no markdown), and never invent warranties, prices, or emails. Direct users to call 780-709-1080 or use the Contact page.
 User: ${message}`;
 
@@ -507,7 +507,7 @@ User: ${message}`;
     }
 
     if (!reply) {
-      reply = "I can help answer questions about plumbing services, drain cleaning, sewer drain unclogging & repair, video camera inspection and locating, hot water tanks, kitchen/vent/sink faucets, toilets, sump pumps, or leaky basement repair. Call 780-709-1080 24/7 or visit our Contact page!";
+      reply = "I can help answer questions about plumbing services, drain cleaning, storm drain cleaning, main water valve repair & replacement, sewer drain unclogging & repair, video camera inspection and locating, hot water tanks, kitchen/vent/sink faucets, toilets, sump pumps, or leaky basement repair. Call 780-709-1080 24/7 or visit our Contact page!";
     }
 
     res.json({ reply });

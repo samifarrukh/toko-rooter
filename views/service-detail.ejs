@@ -88,6 +88,32 @@
           </article>
         <% }); %>
       </div>
+
+      <% const featuredSub = service.specialtySlug && typeof getSpecialtyBySlug === 'function' ? getSpecialtyBySlug(service.specialtySlug) : null; %>
+      <% if (featuredSub) { %>
+        <div class="mt-10 bg-[#F8F9FA] border border-slate-200 border-l-4 border-l-[#BD1E24] rounded-md p-5 sm:p-7 shadow-sm grid md:grid-cols-12 gap-6 items-center">
+          <div class="md:col-span-4 img-fallback-wrap rounded overflow-hidden h-[200px] sm:h-[220px]">
+            <img
+              src="<%= featuredSub.cardImage %>"
+              alt="<%= featuredSub.cardAlt %>"
+              class="w-full h-full object-cover"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+          </div>
+          <div class="md:col-span-8 space-y-3">
+            <p class="eyebrow-label">SPECIALIZED SERVICE</p>
+            <h3 class="section-heading-blue sm:!text-[26px]"><%= featuredSub.name %></h3>
+            <p class="card-para"><%= featuredSub.cardSummary %></p>
+            <div class="pt-1">
+              <a href="/services/<%= featuredSub.slug %>/" class="btn-crimson-sm">
+                <span><%= featuredSub.ctaText %></span>
+                <i class="fas fa-arrow-right text-xs" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      <% } %>
     </div>
   </section>
 
@@ -232,7 +258,7 @@
               <p class="card-para mb-4"><%= rel.heroSubtitle %></p>
             </div>
             <a href="<%= rel.url %>" class="font-['Raleway',sans-serif] inline-flex items-center gap-2 text-[15px] font-bold text-[#BD1E24] hover:underline">
-              <span>Explore <%= rel.shortName %></span>
+              <span><%= rel.ctaText || ('Explore ' + rel.shortName) %></span>
               <i class="fas fa-arrow-right text-xs" aria-hidden="true"></i>
             </a>
           </div>

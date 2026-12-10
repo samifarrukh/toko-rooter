@@ -704,12 +704,12 @@ export const services = [
     formValue: "Leaky Basement Repair",
     iconKey: "basement",
     badgeShortLabel: "BASEMENT",
-    cardImage: "/images/pipe-inside2.jpg",
-    cardAlt: "Basement drain, weeping tile, and leak repair service by Toko Rooter in Edmonton",
-    heroImage: "/images/sump-pump-installation.jpg",
-    heroAlt: "Basement water protection and leaky basement plumbing repair in Edmonton",
-    detailImage: "/images/home-tools2.jpg",
-    detailAlt: "Plumber repairing basement water lines and drain connections",
+    cardImage: "/assets/aistudio/WhatsApp_Image_2026-12-10_at_8.52.43_AM__1__00fc9476.jpeg",
+    cardAlt: "Sealed concrete basement foundation wall crack repair by Toko Rooter in Edmonton",
+    heroImage: "/assets/aistudio/WhatsApp_Image_2026-12-10_at_8.52.43_AM__1__00fc9476.jpeg",
+    heroAlt: "Foundation crack sealing and leaky basement repair service in Edmonton",
+    detailImage: "/assets/aistudio/WhatsApp_Image_2026-12-10_at_8.52.43_AM__1__00fc9476.jpeg",
+    detailAlt: "Injected and sealed concrete basement wall crack preventing water seepage",
     cardSummary: "Fast leak detection and lasting repairs for damp basements, weeping floor drains, foundation pipe seepage, and sump backups.",
     seo: {
       title: "Leaky Basement Repair Edmonton | Basement Leak & Drain Pros | Toko Rooter",
@@ -1008,6 +1008,216 @@ export const services = [
       }
     ],
     relatedSlugs: ["sewer-drain-unclogging-repair", "drain-and-sewer", "leaky-basement-repair"]
+  },
+  {
+    slug: "storm-drain-cleaning",
+    name: "Storm Drain Cleaning",
+    shortName: "Storm Drain Cleaning",
+    ctaText: "More On Storm Drain Cleaning",
+    formValue: "Storm Drain Cleaning",
+    iconKey: "storm",
+    badgeShortLabel: "STORM DRAINS",
+    cardImage: "/images/service2.jpg",
+    cardAlt: "High-pressure storm drain cleaning removing debris and blockages in Edmonton",
+    heroImage: "/images/service2.jpg",
+    heroAlt: "Storm drain cleaning service clearing rainwater buildup in Edmonton, AB",
+    detailImage: "/images/pro1.jpg",
+    detailAlt: "Underground storm drain camera inspection checking pipe flow",
+    cardSummary: "Professional storm drain cleaning to remove debris, buildup, and blockages, helping restore proper drainage and prevent water accumulation.",
+    seo: {
+      title: "Storm Drain Cleaning Edmonton | Catch Basin & Exterior Drain Service | Toko Rooter",
+      description: "Professional storm drain cleaning in Edmonton, St. Albert, Sherwood Park, Leduc, Spruce Grove & Stony Plain. Remove debris, buildup, and blockages to prevent water accumulation.",
+      keywords: "storm drain cleaning Edmonton, catch basin cleaning Edmonton, exterior drain cleaning Edmonton, driveway trench drain Edmonton, Toko Rooter"
+    },
+    heroH1: "Storm Drain Cleaning in Edmonton",
+    heroSubtitle: "Professional storm drain cleaning to remove debris, buildup, and blockages, helping restore proper drainage and prevent water accumulation across Edmonton & area.",
+    topIssues: [
+      {
+        title: "Pooling Water & Flooding",
+        text: "Blocked driveway, garage apron, or catch basin grates trap spring snowmelt and summer downpours right beside your foundation."
+      },
+      {
+        title: "Leaves, Silt & Winter Sand",
+        text: "Edmonton sanding grit, gravel, pine needles, and fallen leaves settle inside catch basins and storm lines until runoff stalls."
+      },
+      {
+        title: "Ice Buildup & Backups",
+        text: "Standing water inside sluggish exterior storm drains freezes quickly during Alberta temperature swings, creating hazardous ice."
+      }
+    ],
+    introEyebrow: "STORM DRAINAGE",
+    introHeading: "Restore Fast Runoff & Prevent Water Accumulation",
+    introText: "Exterior trench drains, yard catch basins, and commercial storm lines work hard during spring melt and heavy Edmonton rainstorms. Toko Rooter clears packed winter grit, leaves, mud, and root obstructions with high-pressure jetting, mechanical clearing, and camera diagnostics.",
+    solutionsHeading: "Storm Drain Cleaning Services",
+    solutionsSubheading: "Thorough clearing for residential driveway drains, catch basins, and commercial storm lines.",
+    solutions: [
+      {
+        title: "High-Pressure Storm Jetting",
+        image: "/images/service2.jpg",
+        imageAlt: "High-pressure water jetting clearing slotted storm drain grate",
+        summary: "Scouring packed sand, mud, winter road grit, and organic sludge out of perimeter and driveway storm pipes.",
+        points: ["Removes packed silt & debris", "Restores full pipe capacity", "Prevents standing water"]
+      },
+      {
+        title: "Catch Basin & Trench Clearing",
+        image: "/images/pro2.jpg",
+        imageAlt: "Commercial drain equipment clearing exterior catch basin",
+        summary: "Clearing leaves, gravel, and blockages from garage trench drains, stairwell drains, and yard catch basins.",
+        points: ["Protects garages & basements", "Clears grates & basin sumps", "Residential & commercial service"]
+      },
+      {
+        title: "Storm Line Camera Inspection",
+        image: "/images/pro1.jpg",
+        imageAlt: "Waterproof sewer inspection camera checking storm lateral",
+        summary: "Inspecting buried storm lines for root intrusion, crushed sections, or settled bellies causing recurring water buildup.",
+        points: ["Verifies clear drainage flow", "Pinpoints buried damage", "Locates underground pipe paths"]
+      }
+    ],
+    whyUpgradeHeading: "Clear Storm Drains Before Snowmelt & Heavy Rain",
+    whyUpgradeText: "Proactive storm drain cleaning stops meltwater and rainwater from backing up against garage slabs, basement stairwells, and walkways—saving properties from avoidable water damage.",
+    includedItems: [
+      "Inspection of surface grates, catch basins, and exterior storm cleanouts",
+      "Removal of leaves, winter gravel, silt, and compacted sediment buildup",
+      "High-pressure or mechanical auger clearing through storm drain laterals",
+      "Camera check available to confirm pipe condition and spot root entry",
+      "Live water flow test to verify fast surface drainage",
+      "Upfront honest pricing with Senior Discounts Available"
+    ],
+    benefits: [
+      { title: "Prevents Water Accumulation", text: "Keeps rainwater and spring meltwater draining cleanly away from buildings and lots." },
+      { title: "Clears Winter Grit & Leaves", text: "Thoroughly removes Edmonton sanding gravel and debris instead of temporary poking." },
+      { title: "Homes & Businesses Served", text: "Equipped for residential driveway drains, catch basins, and commercial sites." },
+      { title: "24/7 Rapid Dispatch", text: "Call 780-709-1080 any hour when rising storm water threatens your property." }
+    ],
+    processSteps: [
+      { step: "STEP 1", title: "Book Storm Drain Service", text: "Call 780-709-1080 or book online and tell us where surface water is pooling." },
+      { step: "STEP 2", title: "Clear Debris & Flush Pipe", text: "We remove settled grit, leaves, and blockages from grates, catch basins, and storm lines." },
+      { step: "STEP 3", title: "Flow-Test & Leave Clean", text: "We run water to confirm rapid drainage and leave your driveway or lot tidy." }
+    ],
+    faqs: [
+      {
+        q: "When is the best time for storm drain cleaning in Edmonton?",
+        a: "Early spring ahead of rapid snowmelt and late fall after leaves drop are ideal—and we dispatch 24/7 whenever water begins pooling."
+      },
+      {
+        q: "Do you clear residential driveway trench drains and stairwell drains?",
+        a: "Yes. We clear sloped garage trench drains, walkout stairwell drains, yard catch basins, and commercial storm lines."
+      },
+      {
+        q: "Why do exterior storm drains clog up so easily?",
+        a: "Winter sanding grit, gravel, yard leaves, and tree roots collect in catch basin traps and slow down runoff over time."
+      },
+      {
+        q: "Do you offer senior discounts on storm drain cleaning?",
+        a: "Yes. Senior Discounts Available across Edmonton, St. Albert, Sherwood Park, Leduc, Spruce Grove, and Stony Plain."
+      }
+    ],
+    relatedSlugs: ["drain-and-sewer", "sewer-drain-unclogging-repair", "sump-pumps"]
+  },
+  {
+    slug: "main-water-valve-repair-replacement",
+    name: "Main Water Valve Repair & Replacement",
+    shortName: "Main Water Valve Services",
+    ctaText: "More On Main Water Valve Services",
+    formValue: "Main Water Valve Repair & Replacement",
+    iconKey: "valve",
+    badgeShortLabel: "WATER VALVES",
+    cardImage: "/images/about-edmonton-plumber.jpg",
+    cardAlt: "Edmonton plumber repairing and replacing brass main water shut-off valve on copper line",
+    heroImage: "/images/about-edmonton-plumber.jpg",
+    heroAlt: "Main water shut-off valve repair and replacement service in Edmonton, AB",
+    detailImage: "/images/home-tools1.jpg",
+    detailAlt: "Brass water shut-off ball valves, copper pipes, and plumbing tools",
+    cardSummary: "Professional main water shut-off valve repair, replacement, and installation to help maintain reliable water control and protect your plumbing system.",
+    seo: {
+      title: "Main Water Valve Repair & Replacement Edmonton | Shut-Off Valve Pros | Toko Rooter",
+      description: "Professional main water shut-off valve repair, replacement, and ball valve installation in Edmonton, St. Albert, Sherwood Park, Leduc, Spruce Grove & Stony Plain.",
+      keywords: "main water valve repair Edmonton, main water shut-off valve replacement Edmonton, ball valve installation Edmonton, leaking main water valve Edmonton, Toko Rooter"
+    },
+    heroH1: "Main Water Valve Repair & Replacement in Edmonton",
+    heroSubtitle: "Professional main water shut-off valve repair, replacement, and installation to maintain reliable water control across Edmonton, St. Albert, Sherwood Park, Leduc, Spruce Grove & Stony Plain.",
+    topIssues: [
+      {
+        title: "Seized or Stuck Valves",
+        text: "Older multi-turn gate valves corrode inside and refuse to shut water off completely during a burst pipe or tank leak emergency."
+      },
+      {
+        title: "Leaking Valve Stems",
+        text: "Drips around the packing nut or corroded threads seep steadily onto basement floors, utility shelves, and mechanical rooms."
+      },
+      {
+        title: "Low Flow From Broken Gates",
+        text: "Internal gate stems can snap halfway down inside the valve body, restricting water pressure throughout your entire property."
+      }
+    ],
+    introEyebrow: "MAIN WATER CONTROL",
+    introHeading: "Reliable Main Water Shut-Off Valve Repair & Installation",
+    introText: "Your main water shut-off valve is essential protection whenever a pipe leaks, a hot water tank fails, or you need plumbing work done safely. Toko Rooter repairs leaking valve stems and installs smooth quarter-turn brass ball valves cleanly on copper and PEX risers.",
+    solutionsHeading: "Main Water Valve Services",
+    solutionsSubheading: "Fast valve repairs, quarter-turn ball valve upgrades, and clean shut-off installations.",
+    solutions: [
+      {
+        title: "Quarter-Turn Ball Valve Replacement",
+        image: "/images/about-edmonton-plumber.jpg",
+        imageAlt: "Plumber installing and testing quarter-turn brass main water shut-off valve",
+        summary: "Upgrading seized multi-turn gate valves to heavy-duty quarter-turn brass ball valves for reliable one-turn shutoff.",
+        points: ["Instant 90-degree shutoff", "Full-port water flow", "Heavy-duty brass body"]
+      },
+      {
+        title: "Leaking Stem & Packing Repair",
+        image: "/images/home-tools1.jpg",
+        imageAlt: "Brass shut-off valves, copper pipe fittings, and wrench",
+        summary: "Fixing dripping valve packing nuts, corroded union joints, and leaking basement isolation shut-offs before water spreads.",
+        points: ["Stops utility room drips", "Checks upstream & meter seals", "Honest repair vs. replace advice"]
+      },
+      {
+        title: "Secondary & Zone Valve Installs",
+        image: "/assets/aistudio/53608_7ddca9c8.jpg",
+        imageAlt: "Technician adjusting isolation shut-off valves on copper plumbing manifold",
+        summary: "Adding dedicated shut-off valves for basement suites, exterior hose bibs, water heaters, and commercial supply branches.",
+        points: ["Clean copper or PEX tie-ins", "Pressure & leak tested", "Clearly labelled control"]
+      }
+    ],
+    whyUpgradeHeading: "Ensure Instant Water Control Before an Emergency",
+    whyUpgradeText: "Discovering that your main shut-off valve is stuck or spinning freely during a plumbing emergency costs precious minutes. Upgrading to a smooth quarter-turn ball valve gives your home reliable control in seconds.",
+    includedItems: [
+      "Inspection of main building shut-off valve, meter connections, and riser",
+      "Safe water isolation prior to valve removal and replacement",
+      "Clean installation of durable quarter-turn brass ball valves",
+      "Repair or upgrade of isolation shut-offs for water heaters and hose bibs",
+      "Full pressure restore and dry-joint leak inspection",
+      "Upfront honest quotes with Senior Discounts Available"
+    ],
+    benefits: [
+      { title: "Fast Emergency Shutoff", text: "Shut off water to the entire property smoothly in a single quarter-turn." },
+      { title: "Stops Utility Room Leaks", text: "Eliminates persistent stem weeping around your water meter and main riser." },
+      { title: "Clean Copper & PEX Work", text: "Neat, reliable workmanship built for Edmonton residential and commercial systems." },
+      { title: "24/7 Emergency Support", text: "Call 780-709-1080 any hour if a main shut-off valve breaks or starts leaking." }
+    ],
+    processSteps: [
+      { step: "STEP 1", title: "Call or Request a Quote", text: "Tell us if your main shut-off valve is dripping, stuck, spinning loosely, or due for replacement." },
+      { step: "STEP 2", title: "Inspect & Quote Upfront", text: "We assess pipe sizing, meter clearances, and isolation needs and confirm clear pricing upfront." },
+      { step: "STEP 3", title: "Install & Pressure Test", text: "We install your new valve neatly, restore water pressure, and verify leak-free operation." }
+    ],
+    faqs: [
+      {
+        q: "Why replace an older gate-style main water valve with a ball valve?",
+        a: "Old multi-turn gate valves frequently seize or break internally. A quarter-turn brass ball valve shuts water off reliably with a quick 90-degree turn."
+      },
+      {
+        q: "Can a dripping main water shut-off valve be repaired?",
+        a: "Minor packing nut drips can sometimes be tightened or repacked, though corroded or aging valves are typically best replaced for dependable emergency control."
+      },
+      {
+        q: "Do you also install shut-off valves for outdoor faucets and basement suites?",
+        a: "Yes. In addition to main building shut-offs, we install and replace interior isolation valves for hose bibs, suites, and hot water tanks."
+      },
+      {
+        q: "Are senior discounts available for main water valve repair or replacement?",
+        a: "Yes. Senior Discounts Available across Edmonton, St. Albert, Sherwood Park, Leduc, Spruce Grove, and Stony Plain."
+      }
+    ],
+    relatedSlugs: ["plumbing-repair", "hot-water-tanks", "emergency-plumbing"]
   }
 ];
 

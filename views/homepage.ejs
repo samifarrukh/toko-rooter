@@ -86,7 +86,7 @@
                 src="<%= svc.cardImage %>"
                 alt="<%= svc.cardAlt %>"
                 class="service-card-photo"
-                loading="lazy"
+                decoding="async"
                 referrerpolicy="no-referrer"
               >
             </div>
@@ -99,7 +99,7 @@
                 <%= svc.cardSummary %>
               </p>
               <a href="/services/<%= svc.slug %>/" class="btn-crimson-sm">
-                More On <%= svc.shortName %>
+                <%= svc.ctaText || ('More On ' + svc.shortName) %>
               </a>
             </div>
           </article>

@@ -17,7 +17,13 @@ app.set('trust proxy', 1);
 // 1. Middlewares
 app.use(e.json());
 app.use(e.urlencoded({ extended: true }));
-app.use(e.static(path.join(__dirname, 'public')));
+app.use(e.static(path.join(__dirname, 'public'), {
+  setHeaders: (res, filePath) => {
+    if (filePath.includes(`${path.sep}assets${path.sep}aistudio${path.sep}`)) {
+      res.setHeader('Cache-Control', 'no-cache, must-revalidate');
+    }
+  }
+}));
 app.set('views', path.join(__dirname, 'views'));
 app.set('view engine', 'ejs');
 
