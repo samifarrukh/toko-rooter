@@ -288,10 +288,10 @@ export const services = [
     formValue: "Drain Cleaning",
     iconKey: "waves",
     badgeShortLabel: "DRAIN & SEWER",
-    cardImage: "/images/pro1.jpg",
-    cardAlt: "RIDGID SeeSnake drain inspection camera monitor inspecting Edmonton sewer pipe",
-    heroImage: "/images/service2.jpg",
-    heroAlt: "High-pressure drain cleaning and sewer camera inspection equipment",
+    cardImage: "/assets/aistudio/WhatsApp_Image_2026-12-09_at_6.08.33_AM_065c95fd.jpeg",
+    cardAlt: "Plumbing technician operating RIDGID drum drain cleaning machine in Edmonton",
+    heroImage: "/assets/aistudio/WhatsApp_Image_2026-12-09_at_6.08.33_AM_065c95fd.jpeg",
+    heroAlt: "RIDGID drum drain cleaning equipment operated by Toko Rooter technician",
     detailImage: "/images/pro2.jpg",
     detailAlt: "Main line rooter drain cleaning machine on job site",
     cardSummary: "Advanced drain and sewer cleaning services using high-pressure technology to clear clogs and inspect main lines.",
@@ -338,8 +338,8 @@ export const services = [
       },
       {
         title: "High-Pressure Clog Removal",
-        image: "/images/service2.jpg",
-        imageAlt: "High-pressure water jetting clearing drain pipe",
+        image: "/assets/aistudio/WhatsApp_Image_2026-12-09_at_6.08.33_AM_065c95fd.jpeg",
+        imageAlt: "RIDGID drum drain cleaning machine clearing tough clogs",
         summary: "High-pressure drain clearing to scour grease, soap scale, and residue from sink, laundry, and floor drains.",
         points: ["Safe on household pipes", "No caustic drain chemicals", "Thorough end-to-end clearing"]
       }
@@ -800,6 +800,214 @@ export const services = [
       }
     ],
     relatedSlugs: ["sump-pumps", "drain-and-sewer", "plumbing-repair"]
+  },
+  {
+    slug: "sewer-drain-unclogging-repair",
+    name: "Sewer Drain Unclogging & Repair",
+    shortName: "Sewer Unclogging & Repair",
+    formValue: "Sewer Drain Unclogging & Repair",
+    iconKey: "sewer",
+    badgeShortLabel: "SEWER REPAIR",
+    cardImage: "/images/pro2.jpg",
+    cardAlt: "Commercial main sewer rooter machine for sewer drain unclogging and repair in Edmonton",
+    heroImage: "/images/pipe-inside2.jpg",
+    heroAlt: "Sewer drain unclogging and main sewer line repair equipment in Edmonton",
+    detailImage: "/images/service2.jpg",
+    detailAlt: "High-pressure sewer line clearing and main drain repair",
+    cardSummary: "24/7 main sewer drain unclogging, root cutting, camera diagnostics, and damaged sewer pipe repair for homes and commercial properties.",
+    seo: {
+      title: "Sewer Drain Unclogging & Repair Edmonton | 24/7 Sewer Service | Toko Rooter",
+      description: "Fast 24/7 sewer drain unclogging & repair in Edmonton, St. Albert, Sherwood Park, Leduc, Spruce Grove & Stony Plain. Main line rooter clearing, tree root removal & sewer repair.",
+      keywords: "sewer drain unclogging Edmonton, sewer repair Edmonton, clogged main sewer Edmonton, root removal Edmonton, emergency sewer backup Edmonton"
+    },
+    heroH1: "Sewer Drain Unclogging & Repair in Edmonton",
+    heroSubtitle: "Fast 24/7 main sewer unclogging, tree root cutting, video camera inspection, and sewer pipe repair across Edmonton, St. Albert, Sherwood Park, Leduc, Spruce Grove & Stony Plain.",
+    topIssues: [
+      {
+        title: "Main Sewer Backups",
+        text: "Wastewater backing up into basement floor drains, tubs, or lower-level toilets means your main sewer lateral needs immediate unclogging."
+      },
+      {
+        title: "Tree Root Intrusions",
+        text: "Mature tree roots enter older clay, cast-iron, or concrete joints, catching debris and causing recurring sewer clogs."
+      },
+      {
+        title: "Cracked or Offset Pipes",
+        text: "Ground shifting and freeze-thaw cycles can crack or misalign sewer lines—requiring accurate camera locating and targeted pipe repair."
+      }
+    ],
+    introEyebrow: "MAIN SEWER SOLUTIONS",
+    introHeading: "Complete Sewer Drain Unclogging & Pipe Repair",
+    introText: "When a main sewer line blocks or breaks, you need a team equipped to both clear the obstruction right away and repair any underlying pipe damage. Toko Rooter handles emergency sewer unclogging, root cutting, waterproof camera diagnostics, and clean sewer drain repairs 24 Hours / 7 Days a Week.",
+    solutionsHeading: "Sewer Unclogging & Repair Services",
+    solutionsSubheading: "Reliable equipment and experienced technicians to restore full main-line sewer flow.",
+    solutions: [
+      {
+        title: "Emergency Sewer Unclogging",
+        image: "/images/pro2.jpg",
+        imageAlt: "Heavy-duty main sewer rooter machine clearing blocked building drain",
+        summary: "High-torque rooter cabling and blade cutting to break through tough grease, wipes, scale, and tree roots inside main sewer lines.",
+        points: ["Clears 3-inch to 6-inch main lines", "Stops basement backups quickly", "24/7 emergency dispatch"]
+      },
+      {
+        title: "Camera Inspection & Locating",
+        image: "/images/pro1.jpg",
+        imageAlt: "Waterproof sewer camera monitor inspecting underground pipe",
+        summary: "HD sewer camera diagnostics to pinpoint bellies, root entry joints, cracked sections, and exact blockage depth before any repair.",
+        points: ["Visual verification inside line", "Locates exact break or offset", "Prevents guesswork excavation"]
+      },
+      {
+        title: "Sewer Pipe & Cleanout Repair",
+        image: "/images/pipe-inside2.jpg",
+        imageAlt: "Sewer drain piping and mechanical auger equipment",
+        summary: "Replacing collapsed sections, repairing damaged building drains, installing proper sewer cleanouts, and servicing backwater valves.",
+        points: ["Durable PVC/ABS pipe repairs", "Main cleanout installation", "Backwater valve service"]
+      }
+    ],
+    whyUpgradeHeading: "Restore Flow Today & Prevent Repeat Backups",
+    whyUpgradeText: "Poking a small hole through a sewer blockage only invites another backup weeks later. Toko Rooter clears the full pipe diameter, inspects the line when needed, and repairs damaged joints or cleanouts cleanly with upfront pricing.",
+    includedItems: [
+      "Immediate diagnostic check of main sewer cleanout and floor drains",
+      "Full-diameter mechanical rooter unclogging and root cutting",
+      "High-pressure flushing for heavy scale or grease accumulation",
+      "Video camera inspection to confirm pipe condition and slope",
+      "Targeted repair of damaged sewer drain sections, traps, or cleanouts",
+      "Upfront honest quote with Senior Discounts Available"
+    ],
+    benefits: [
+      { title: "24/7 Backup Dispatch", text: "Call 780-709-1080 any hour for rapid 30-60 minute target dispatch across Greater Edmonton." },
+      { title: "Clear + Repair Under One Roof", text: "From stubborn clogs to broken drain fittings, we resolve both the backup and the cause." },
+      { title: "Camera-Verified Accuracy", text: "See clearly inside your sewer lateral so repairs stay targeted and cost-effective." },
+      { title: "Senior Discounts Available", text: "Locally Canadian owned team committed to fair, honest pricing." }
+    ],
+    processSteps: [
+      { step: "STEP 1", title: "Call 780-709-1080 Immediately", text: "Pause laundry and dishwasher cycles and contact our 24/7 line so we can dispatch fast." },
+      { step: "STEP 2", title: "Unclog & Camera Inspect", text: "We clear the main line obstruction and inspect inside the sewer pipe to spot roots or damage." },
+      { step: "STEP 3", title: "Repair & Verify Flow", text: "We complete any needed pipe or cleanout repair and flush-test multiple fixtures smoothly." }
+    ],
+    faqs: [
+      {
+        q: "How quickly can you unclog a backed-up main sewer drain in Edmonton?",
+        a: "We operate 24 Hours / 7 Days a Week with a 30-60 minute dispatch target across Edmonton, St. Albert, Sherwood Park, Leduc, Spruce Grove, and Stony Plain."
+      },
+      {
+        q: "Can tree roots inside my sewer line be cleared without digging immediately?",
+        a: "Yes. Mechanical rooter cutters shear through root intrusions to restore drainage right away, and a camera check tells us if pipe repair is needed."
+      },
+      {
+        q: "What signs show my sewer pipe itself may need repair instead of just cleaning?",
+        a: "Frequent repeat backups, sewage odours, sunken spots above the sewer run, or visible cracks/offsets seen on a sewer camera indicate pipe repair is needed."
+      },
+      {
+        q: "Do you offer senior discounts on sewer unclogging and repair?",
+        a: "Yes. Senior Discounts Available on our residential plumbing, sewer unclogging, and repair services."
+      }
+    ],
+    relatedSlugs: ["drain-and-sewer", "emergency-plumbing", "leaky-basement-repair"]
+  },
+  {
+    slug: "video-camera-inspection-locating",
+    name: "Video Camera Inspection and Locating",
+    shortName: "Video Camera Inspection",
+    formValue: "Video Camera Inspection and Locating",
+    iconKey: "camera",
+    badgeShortLabel: "CAMERA & LOCATE",
+    cardImage: "/images/pro1.jpg",
+    cardAlt: "RIDGID SeeSnake waterproof video sewer camera and locator inspecting underground pipe in Edmonton",
+    heroImage: "/images/pro1.jpg",
+    heroAlt: "High-definition sewer video camera inspection and underground pipe locating in Edmonton",
+    detailImage: "/images/service2.jpg",
+    detailAlt: "Live pipe camera monitor displaying interior sewer drain condition",
+    cardSummary: "HD waterproof sewer camera diagnostics and precision underground pipe locating to spot root intrusions, cracks, bellies, and exact repair depths.",
+    seo: {
+      title: "Video Camera Inspection & Sewer Locating Edmonton | Toko Rooter",
+      description: "HD sewer video camera inspection & underground pipe locating in Edmonton, St. Albert, Sherwood Park, Leduc, Spruce Grove & Stony Plain. Pinpoint clogs, tree roots & pipe breaks.",
+      keywords: "video camera inspection Edmonton, sewer camera inspection Edmonton, pipe locating Edmonton, sewer line locating Edmonton, home buyer sewer scope Edmonton"
+    },
+    heroH1: "Video Camera Inspection & Locating in Edmonton",
+    heroSubtitle: "Pinpoint sewer line diagnostics and underground pipe locating across Edmonton, St. Albert, Sherwood Park, Leduc, Spruce Grove & Stony Plain—see inside your drains before you dig.",
+    topIssues: [
+      {
+        title: "Repeat Drain Backups",
+        text: "When a main drain clogs again soon after snaking, a video camera inspection reveals whether roots, grease scale, or a pipe belly is hiding inside."
+      },
+      {
+        title: "Unknown Pipe Paths & Breaks",
+        text: "Before trenching or concrete cutting, precision sonde locating marks the exact path and depth of broken joints—saving unnecessary digging."
+      },
+      {
+        title: "Pre-Purchase Home Checks",
+        text: "Buying an older Edmonton home? A main sewer camera scope uncovers clay tile cracks, root intrusion, or shifted joints before closing."
+      }
+    ],
+    introEyebrow: "DIAGNOSTICS & LOCATING",
+    introHeading: "See Inside Your Sewer Line Without Guesswork",
+    introText: "Underground drain issues should never be a guessing game. Toko Rooter feeds a flexible, waterproof HD inspection camera with an integrated transmitter sonde through your building drain and sewer lateral—showing clear live footage and marking exact pipe locations and depths above ground.",
+    solutionsHeading: "Camera Inspection & Locating Services",
+    solutionsSubheading: "Accurate visual diagnostics and surface locating for homeowners, buyers, and commercial properties.",
+    solutions: [
+      {
+        title: "HD Sewer & Drain Camera Scope",
+        image: "/images/pro1.jpg",
+        imageAlt: "RIDGID SeeSnake inspection camera reel and monitor",
+        summary: "Full-length interior video inspection of 2-inch to 6-inch drains and main sewer lines to check pipe material, slope, and condition.",
+        points: ["Bright LED waterproof optics", "Checks roots, cracks & scale", "Recorded footage available"]
+      },
+      {
+        title: "Precision Pipe & Fault Locating",
+        image: "/images/service2.jpg",
+        imageAlt: "Drain camera screen and floor drain inspection probe",
+        summary: "Sonde transmitter locating pinpoints exact horizontal alignment, depth in feet/inches, and buried cleanout or damage spots.",
+        points: ["Marks exact dig or repair spot", "Measures depth to the inch", "Avoids wasted excavation"]
+      },
+      {
+        title: "Real Estate & Renovation Scopes",
+        image: "/images/pipe-inside2.jpg",
+        imageAlt: "Underground residential sewer line inspection",
+        summary: "Clear condition checks before buying a property, finishing a basement, or pouring new garage or patio concrete over lines.",
+        points: ["Pre-purchase peace of mind", "Confirms cleanout & slope health", "Honest written findings"]
+      }
+    ],
+    whyUpgradeHeading: "Targeted Repairs Start With Accurate Locating",
+    whyUpgradeText: "Digging blind or replacing healthy pipe wastes thousands of dollars. With HD camera verification and surface locating, you see the exact issue inside the pipe and know precisely where and how deep any repair needs to be.",
+    includedItems: [
+      "Clean access setup at main floor cleanout, stack, or drain entry",
+      "Full waterproof HD camera run from house to city sewer connection",
+      "Identification of tree roots, cracks, offsets, bellies, or grease buildup",
+      "Above-ground electronic locating of pipe path, bends, and defect depth",
+      "Clear explanation of findings with honest options and upfront quotes",
+      "Senior Discounts Available across Greater Edmonton"
+    ],
+    benefits: [
+      { title: "Zero Guesswork", text: "See live inside your underground sewer pipes before approving any repair or excavation." },
+      { title: "Minimizes Yard & Floor Disruption", text: "Pinpoint locating keeps any needed spot repair compact and controlled." },
+      { title: "Protects Home Buyers", text: "Catch costly older sewer lateral issues in mature Edmonton neighbourhoods early." },
+      { title: "Fast Same-Day Dispatch", text: "Call 780-709-1080 for prompt camera inspection and locating—24/7 support available." }
+    ],
+    processSteps: [
+      { step: "STEP 1", title: "Book Inspection or Clear Access", text: "Call 780-709-1080 or book online; if the line is actively full, we clear flow first so the lens sees clearly." },
+      { step: "STEP 2", title: "Run HD Camera & Locate Path", text: "We inspect the full sewer lateral and trace the underground path and depth using a sonde locator." },
+      { step: "STEP 3", title: "Review Footage & Next Steps", text: "We walk you through what the camera shows and give clear, no-pressure recommendations." }
+    ],
+    faqs: [
+      {
+        q: "Can you locate the exact spot and depth of a broken sewer pipe underground?",
+        a: "Yes. Our inspection camera head emits a locating signal we track from above ground to mark both the exact spot and pipe depth."
+      },
+      {
+        q: "Should a blocked sewer line be cleared before a camera inspection?",
+        a: "Yes. Standing sewage blocks camera visibility, so we unclog or flush active backups first to get a clear view of the pipe walls."
+      },
+      {
+        q: "Is a video camera inspection worth it before buying an older Edmonton home?",
+        a: "Absolutely. Many mature neighbourhoods have aging sewer laterals with tree root entry or joint offsets that are hidden during a standard home inspection."
+      },
+      {
+        q: "Do you offer senior discounts on camera inspections?",
+        a: "Yes. Senior Discounts Available on our inspection, locating, drain cleaning, and plumbing services."
+      }
+    ],
+    relatedSlugs: ["sewer-drain-unclogging-repair", "drain-and-sewer", "leaky-basement-repair"]
   }
 ];
 
