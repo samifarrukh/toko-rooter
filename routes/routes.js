@@ -15,7 +15,7 @@ import {
   getAreaBySlug
 } from "../data/siteData.js";
 import {
-  getBaseUrl,
+  getCanonicalSiteUrl,
   buildSeoPayload,
   buildServiceSchema,
   buildFaqSchema
@@ -203,7 +203,7 @@ router.get("/services/:slug", (req, res, next) => {
       { name: service.name, path: canonicalPath }
     ],
     extraSchemas: [
-      buildServiceSchema(getBaseUrl(req), service, canonicalPath),
+      buildServiceSchema(getCanonicalSiteUrl(), service, canonicalPath),
       buildFaqSchema(service.faqs)
     ]
   });
@@ -299,41 +299,81 @@ router.get("/contact", (req, res) => {
 // ========================
 // TECHNICAL SEO: SITEMAP & ROBOTS
 // ========================
+function escapeXml(str) {
+  return String(str)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&apos;");
+}
+
+// Accurate YYYY-MM-DD lastmod only for pages meaningfully updated/added recently
+const MEANINGFUL_LASTMOD = {
+  "/": "2026-12-10",
+  "/services/": "2026-12-10",
+  "/services/leaky-basement-repair/": "2026-12-10",
+  "/services/storm-drain-cleaning/": "2026-12-10",
+  "/services/main-water-valve-repair-replacement/": "2026-12-10",
+  "/services/drain-and-sewer/": "2026-12-09",
+  "/services/sewer-drain-unclogging-repair/": "2026-12-09",
+  "/services/video-camera-inspection-locating/": "2026-12-09",
+  "/service-areas/edmonton/": "2026-12-09",
+  "/service-areas/st-albert/": "2026-12-09",
+  "/service-areas/sherwood-park/": "2026-12-09",
+  "/service-areas/leduc/": "2026-12-09",
+  "/service-areas/spruce-grove/": "2026-12-09",
+  "/service-areas/stony-plain/": "2026-12-09"
+};
+
 router.get("/sitemap.xml", (req, res) => {
-  const baseUrl = getBaseUrl(req);
-  const urls = [
-    { path: "/", priority: "1.0", changefreq: "weekly" },
-    { path: "/about/", priority: "0.8", changefreq: "monthly" },
-    { path: "/services/", priority: "0.9", changefreq: "weekly" },
-    { path: "/emergency-plumbing/", priority: "0.9", changefreq: "weekly" },
-    ...services.map((s) => ({ path: `/services/${s.slug}/`, priority: "0.9", changefreq: "monthly" })),
-    ...serviceAreas.map((a) => ({ path: `/service-areas/${a.slug}/`, priority: "0.85", changefreq: "monthly" })),
-    { path: "/faq/", priority: "0.75", changefreq: "monthly" },
-    { path: "/contact/", priority: "0.85", changefreq: "monthly" }
+  const baseUrl = getCanonicalSiteUrl();
+  const rawPaths = [
+    "/",
+    "/about/",
+    "/services/",
+    "/emergency-plumbing/",
+    ...services.map((s) => `/services/${s.slug}/`),
+    ...serviceAreas.map((a) => `/service-areas/${a.slug}/`),
+    "/faq/",
+    "/contact/"
   ];
 
-  const today = new Date().toISOString().split("T")[0];
-  const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls
-  .map(
-    (u) => `  <url>
-    <loc>${baseUrl}${u.path}</loc>
-    <lastmod>${today}</lastmod>
-    <changefreq>${u.changefreq}</changefreq>
-    <priority>${u.priority}</priority>
-  </url>`
-  )
-  .join("\n")}
-</urlset>`;
+  const seen = new Set();
+  const urls = [];
+  for (const rawPath of rawPaths) {
+    const normalized = rawPath === "/" ? "/" : (rawPath.endsWith("/") ? rawPath : `${rawPath}/`);
+    if (seen.has(normalized)) continue;
+    seen.add(normalized);
+    urls.push({
+      loc: `${baseUrl}${normalized}`,
+      lastmod: MEANINGFUL_LASTMOD[normalized] || null
+    });
+  }
 
-  res.header("Content-Type", "application/xml; charset=utf-8");
+  const xml = [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ...urls.map((u) => {
+      const lines = ["  <url>", `    <loc>${escapeXml(u.loc)}</loc>`];
+      if (u.lastmod) {
+        lines.push(`    <lastmod>${escapeXml(u.lastmod)}</lastmod>`);
+      }
+      lines.push("  </url>");
+      return lines.join("\n");
+    }),
+    "</urlset>"
+  ].join("\n");
+
+  res.setHeader("Content-Type", "application/xml; charset=utf-8");
+  res.setHeader("X-Content-Type-Options", "nosniff");
   res.send(xml);
 });
 
 router.get("/robots.txt", (req, res) => {
-  const baseUrl = getBaseUrl(req);
-  res.type("text/plain");
+  const baseUrl = getCanonicalSiteUrl();
+  res.setHeader("Content-Type", "text/plain; charset=utf-8");
+  res.setHeader("X-Content-Type-Options", "nosniff");
   res.send(
 `User-agent: *
 Allow: /

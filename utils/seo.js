@@ -1,12 +1,19 @@
 import { businessInfo, testimonials } from "../data/siteData.js";
 
+export function getCanonicalSiteUrl() {
+  const raw = (businessInfo && businessInfo.website) || "https://www.tokorooter.ca";
+  return raw.replace(/\/+$/, "");
+}
+
 export function getBaseUrl(req) {
-  if (process.env.APP_URL) {
-    return process.env.APP_URL.replace(/\/+$/, "");
+  if (req) {
+    const proto = (req.headers["x-forwarded-proto"] || req.protocol || "https").split(",")[0].trim();
+    const host = (req.headers["x-forwarded-host"] || req.get("host") || "").split(",")[0].trim();
+    if (host && !/^(localhost|127\.0\.0\.1|0\.0\.0\.0)(:\d+)?$/i.test(host)) {
+      return `${proto}://${host}`;
+    }
   }
-  const proto = (req.headers["x-forwarded-proto"] || req.protocol || "https").split(",")[0].trim();
-  const host = (req.headers["x-forwarded-host"] || req.get("host") || "localhost:3000").split(",")[0].trim();
-  return `${proto}://${host}`;
+  return getCanonicalSiteUrl();
 }
 
 export function buildPlumberSchema(baseUrl) {
@@ -121,7 +128,7 @@ export function buildSeoPayload(req, {
   breadcrumbs = null,
   extraSchemas = []
 }) {
-  const baseUrl = getBaseUrl(req);
+  const baseUrl = getCanonicalSiteUrl();
   const normalizedPath = canonicalPath === "/" ? "/" : (canonicalPath.endsWith("/") ? canonicalPath : `${canonicalPath}/`);
   const canonicalUrl = `${baseUrl}${normalizedPath}`;
   const fullOgImage = ogImage.startsWith("http") ? ogImage : `${baseUrl}${ogImage}`;

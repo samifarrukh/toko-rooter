@@ -98,14 +98,6 @@ body {
   color: #595959;
 }
 
-.section-para-white {
-  font-family: 'Lato', sans-serif;
-  font-size: 15.5px;
-  font-weight: 500;
-  line-height: 22px;
-  color: #f3f6f8;
-}
-
 @media (min-width: 640px) {
   .hero-h1 {
     font-size: 38px;
@@ -126,8 +118,7 @@ body {
     font-size: 22px;
     line-height: 27px;
   }
-  .section-para,
-  .section-para-white {
+  .section-para {
     font-size: 17.5px;
     line-height: 24px;
   }
@@ -147,8 +138,7 @@ body {
     font-size: 42px;
     line-height: 50px;
   }
-  .section-para,
-  .section-para-white {
+  .section-para {
     font-size: 19px;
     line-height: 25px;
   }
@@ -202,12 +192,6 @@ body {
     font-weight: 500;
     line-height: 26px;
     color: #595959;
-  }
-  .section-para-white {
-    font-size: 22px;
-    font-weight: 500;
-    line-height: 26px;
-    color: #f3f6f8;
   }
 }
 
@@ -682,18 +666,6 @@ body {
   opacity: 1;
   visibility: visible;
   transform: translateY(0);
-}
-
-/* Sticky Bottom Announcement Bar matching Screenshot 9 */
-.sticky-bottom-bar {
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  z-index: 45;
-  background-color: #F6EFEF;
-  border-top: 1px solid #E2D8DA;
-  box-shadow: 0 -2px 12px rgba(0, 0, 0, 0.08);
 }
 
 .tabular-nums {

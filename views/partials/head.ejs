@@ -42,57 +42,11 @@
   <link rel="icon" type="image/jpeg" href="<%= businessInfo.favicon %>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Raleway:wght@500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <script>
-    (function () {
-      if (typeof window === "undefined") return;
-      window.addEventListener("error", function (e) {
-        if (
-          e &&
-          typeof e.message === "string" &&
-          (e.message.indexOf("ResizeObserver loop completed with undelivered notifications") !== -1 ||
-            e.message.indexOf("ResizeObserver loop limit exceeded") !== -1)
-        ) {
-          e.stopImmediatePropagation();
-          e.preventDefault();
-        }
-      }, true);
-
-      var NativeRO = window.ResizeObserver;
-      if (typeof NativeRO === "function") {
-        window.ResizeObserver = function ResizeObserver(callback) {
-          var rafId = 0;
-          var nativeObserver = new NativeRO(function (entries, observer) {
-            if (rafId) window.cancelAnimationFrame(rafId);
-            rafId = window.requestAnimationFrame(function () {
-              rafId = 0;
-              callback(entries, observer);
-            });
-          });
-          return {
-            observe: function (target, options) {
-              return nativeObserver.observe(target, options);
-            },
-            unobserve: function (target) {
-              return nativeObserver.unobserve(target);
-            },
-            disconnect: function () {
-              if (rafId) {
-                window.cancelAnimationFrame(rafId);
-                rafId = 0;
-              }
-              return nativeObserver.disconnect();
-            }
-          };
-        };
-        window.ResizeObserver.prototype = NativeRO.prototype;
-      }
-    })();
-  </script>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="/css/theme.css">
-  <script src="/js/main.js" defer></script>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Raleway:wght@600;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Raleway:wght@600;700;800;900&display=swap"></noscript>
+  <link rel="stylesheet" href="<%= typeof assetUrls !== 'undefined' ? assetUrls.appCss : '/css/app.min.css' %>">
+  <script>(function(){if(typeof window==="undefined")return;window.addEventListener("error",function(e){if(e&&typeof e.message==="string"&&(e.message.indexOf("ResizeObserver loop completed with undelivered notifications")!==-1||e.message.indexOf("ResizeObserver loop limit exceeded")!==-1)){e.stopImmediatePropagation();e.preventDefault();}},true);var N=window.ResizeObserver;if(typeof N==="function"){window.ResizeObserver=function(c){var r=0,o=new N(function(e,ob){if(r)cancelAnimationFrame(r);r=requestAnimationFrame(function(){r=0;c(e,ob);});});return{observe:function(t,p){return o.observe(t,p);},unobserve:function(t){return o.unobserve(t);},disconnect:function(){if(r){cancelAnimationFrame(r);r=0;}return o.disconnect();}};};window.ResizeObserver.prototype=N.prototype;}})();</script>
+  <script src="<%= typeof assetUrls !== 'undefined' ? assetUrls.mainJs : '/js/main.js' %>" defer></script>
 
   <% if (!seo.noindex && seo.schemas && seo.schemas.length > 0) { %>
     <% seo.schemas.forEach(function(schemaObj) { %>

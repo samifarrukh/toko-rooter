@@ -8,10 +8,9 @@
   <link rel="icon" type="image/jpeg" href="/images/toko-rooter-logo.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Raleway:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="/css/theme.css">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Raleway:wght@600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Raleway:wght@600;700;800&display=swap"></noscript>
+  <link rel="stylesheet" href="<%= typeof assetUrls !== 'undefined' ? assetUrls.appCss : '/css/app.min.css' %>">
 </head>
 <body class="bg-[#F8F9FA] min-h-screen text-[#030c10]">
   <header class="bg-white border-b border-slate-200 sticky top-0 z-40">

@@ -9,12 +9,15 @@
   "scripts": {
     "dev": "node index.js",
     "start": "node index.js",
-    "build": "node --check index.js && node --check routes/routes.js && node --check models/plumber.js && node --check data/siteData.js && node --check utils/seo.js",
-    "lint": "node --check index.js && node --check routes/routes.js && node --check models/plumber.js && node --check data/siteData.js && node --check utils/seo.js && node --check public/js/main.js && node --check public/js/chatbot.js",
+    "build": "node scripts/build-css.mjs && node --check index.js && node --check routes/routes.js && node --check models/plumber.js && node --check data/siteData.js && node --check utils/seo.js && node --check utils/assets.js",
+    "lint": "node --check index.js && node --check routes/routes.js && node --check models/plumber.js && node --check data/siteData.js && node --check utils/seo.js && node --check utils/assets.js && node --check scripts/build-css.mjs && node --check public/js/main.js && node --check public/js/chatbot.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.3.1",
     "@google/genai": "^2.3.0",
+    "@tailwindcss/cli": "^4.3.5",
+    "compression": "^1.8.2",
     "dotenv": "^17.4.2",
     "ejs": "^5.0.2",
     "express": "^5.2.1",
