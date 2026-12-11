@@ -12,16 +12,12 @@
     >
     <div class="hero-banner-scrim"></div>
 
-    <div class="relative z-10 max-w-[1140px] mx-auto px-4 sm:px-8 pt-12 pb-20 sm:pt-24 sm:pb-36 lg:pt-28 lg:pb-48">
-      <div class="max-w-[620px] space-y-4 sm:space-y-6">
+    <div class="relative z-10 max-w-[1140px] mx-auto px-4 sm:px-8 pt-32 pb-36 sm:pt-40 sm:pb-44 md:pt-44 md:pb-40 lg:pt-48 lg:pb-48 text-left">
+      <div class="max-w-[660px] space-y-5 sm:space-y-7">
         <h1 class="hero-h1 font-black">
           Trusted Residential and Commercial Plumbing Solutions in Edmonton &amp; Area
         </h1>
-        <p class="hero-p max-w-[600px] font-bold">
-          Locally Canadian Owned &amp; Operated. 24/7 plumbing and sewer drain solutions across
-          <strong class="font-black text-white">Edmonton, St. Albert, Sherwood Park, Leduc, Spruce Grove &amp; Stony Plain—Senior Discounts Available.</strong>
-        </p>
-        <div class="pt-2 sm:pt-3 flex flex-wrap items-center gap-3 sm:gap-4">
+        <div class="pt-1 sm:pt-2 flex flex-wrap items-center gap-3 sm:gap-4">
           <a href="<%= businessInfo.phoneHref %>" class="btn-crimson tabular-nums">
             <i class="fas fa-phone-alt text-xs" aria-hidden="true"></i>
             <span>Call <%= businessInfo.phoneDisplay %></span>
@@ -39,8 +35,35 @@
     <%- include('partials/wave-divider', { variant: 'hero' }) %>
   </section>
 
-  <!-- Overlapping 3 Triad Cards straddling sky-blue wave seam (Screenshot 1) -->
-  <section class="overlap-cards-wrap max-w-[1140px] mx-auto px-4 sm:px-8 pb-12 sm:pb-20 lg:pb-24">
+  <!-- Overlapping Crimson Trust & Service Areas Block attached beneath Hero -->
+  <section class="hero-quote-wrap max-w-[1140px] mx-auto px-3 sm:px-8">
+    <div class="hero-quote-card">
+      <div class="hero-quote-badge" aria-hidden="true">
+        <svg class="w-4 h-4 sm:w-5 sm:h-5 fill-current rotate-180" viewBox="0 0 24 24">
+          <path d="M9.983 3v7.391c0 5.704-3.731 9.57-8.983 10.609l-.995-2.151c2.432-.917 3.995-3.638 3.995-5.849h-4v-10h9.983zm14.017 0v7.391c0 5.704-3.748 9.571-9 10.609l-.996-2.151c2.433-.917 3.996-3.638 3.996-5.849h-3.983v-10h9.983z"/>
+        </svg>
+      </div>
+      <p class="hero-quote-text">
+        Locally Canadian Owned &amp; Operated. 24/7 plumbing and sewer drain solutions across Edmonton &amp; surrounding areas—Senior Discounts Available.
+      </p>
+      <hr class="border-0 border-t border-white/30 my-3 sm:my-3.5">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:gap-4 gap-1">
+        <div class="inline-flex items-center gap-1.5 font-['Raleway',sans-serif] text-[10.5px] sm:text-[11.5px] font-extrabold uppercase tracking-[0.12em] text-white/90 shrink-0">
+          <i class="fas fa-map-marker-alt text-[11px] sm:text-xs shrink-0" aria-hidden="true"></i>
+          <span>Service Areas</span>
+        </div>
+        <p class="flex flex-wrap items-center gap-y-1 font-['Raleway',sans-serif] text-[11.5px] sm:text-[13px] lg:text-[13.5px] font-extrabold uppercase tracking-[0.02em] leading-[1.5] text-white">
+          <% const surroundingAreas = serviceAreas.filter(function(a) { return a.slug !== 'edmonton'; }); %>
+          <% surroundingAreas.forEach(function(area, idx) { %>
+            <a href="/service-areas/<%= area.slug %>/" class="whitespace-nowrap hover:underline underline-offset-4"><%= area.city %></a><% if (idx < surroundingAreas.length - 1) { %><span class="mx-1.5 opacity-80" aria-hidden="true">&bull;</span><% } %>
+          <% }); %>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 Triad Cards -->
+  <section class="max-w-[1140px] mx-auto px-4 sm:px-8 pt-6 sm:pt-8 lg:pt-10 pb-12 sm:pb-20 lg:pb-24">
     <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6 lg:gap-7">
       <div class="triad-card">
         <h2 class="section-heading mb-3">Leaks Happen</h2>

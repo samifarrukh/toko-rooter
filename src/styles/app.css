@@ -3,7 +3,7 @@
 @source "../../public/js";
 @source "../../data";
 @import "./icons.css";
-@import "../../public/css/theme.css";
+@import "../../public/css/theme.css" layer(components);
 
 @layer base {
   *,

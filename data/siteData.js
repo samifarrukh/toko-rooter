@@ -1017,12 +1017,12 @@ export const services = [
     formValue: "Storm Drain Cleaning",
     iconKey: "storm",
     badgeShortLabel: "STORM DRAINS",
-    cardImage: "/images/service2.jpg",
-    cardAlt: "High-pressure storm drain cleaning removing debris and blockages in Edmonton",
-    heroImage: "/images/service2.jpg",
-    heroAlt: "Storm drain cleaning service clearing rainwater buildup in Edmonton, AB",
-    detailImage: "/images/pro1.jpg",
-    detailAlt: "Underground storm drain camera inspection checking pipe flow",
+    cardImage: "/assets/aistudio/Storm_Drain_Cleaning_desktop_view_f2000ab0.jpeg",
+    cardAlt: "Plumber clearing an exterior downspout and storm drain line in Edmonton",
+    heroImage: "/assets/aistudio/Storm_Drain_Cleaning_desktop_view_f2000ab0.jpeg",
+    heroAlt: "Storm drain cleaning service clearing rainwater buildup and blockages in Edmonton, AB",
+    detailImage: "/assets/aistudio/Storm_Drain_Cleaning_desktop_view_f2000ab0.jpeg",
+    detailAlt: "Clearing exterior downspout and underground storm drain line",
     cardSummary: "Professional storm drain cleaning to remove debris, buildup, and blockages, helping restore proper drainage and prevent water accumulation.",
     seo: {
       title: "Storm Drain Cleaning Edmonton | Catch Basin & Exterior Drain Service | Toko Rooter",
@@ -1053,8 +1053,8 @@ export const services = [
     solutions: [
       {
         title: "High-Pressure Storm Jetting",
-        image: "/images/service2.jpg",
-        imageAlt: "High-pressure water jetting clearing slotted storm drain grate",
+        image: "/assets/aistudio/Storm_Drain_Cleaning_desktop_view_f2000ab0.jpeg",
+        imageAlt: "Clearing debris and blockages inside an exterior storm drain standpipe",
         summary: "Scouring packed sand, mud, winter road grit, and organic sludge out of perimeter and driveway storm pipes.",
         points: ["Removes packed silt & debris", "Restores full pipe capacity", "Prevents standing water"]
       },
@@ -1122,12 +1122,12 @@ export const services = [
     formValue: "Main Water Valve Repair & Replacement",
     iconKey: "valve",
     badgeShortLabel: "WATER VALVES",
-    cardImage: "/images/about-edmonton-plumber.jpg",
-    cardAlt: "Edmonton plumber repairing and replacing brass main water shut-off valve on copper line",
-    heroImage: "/images/about-edmonton-plumber.jpg",
-    heroAlt: "Main water shut-off valve repair and replacement service in Edmonton, AB",
-    detailImage: "/images/home-tools1.jpg",
-    detailAlt: "Brass water shut-off ball valves, copper pipes, and plumbing tools",
+    cardImage: "/assets/aistudio/Main_Water_Valve_Repair___Replacement_e7c24f9d.jpeg",
+    cardAlt: "Newly installed brass quarter-turn main water shut-off ball valve on copper supply riser in Edmonton",
+    heroImage: "/assets/aistudio/Main_Water_Valve_Repair___Replacement_e7c24f9d.jpeg",
+    heroAlt: "Main water shut-off valve repair and replacement on copper pipe in Edmonton, AB",
+    detailImage: "/assets/aistudio/Main_Water_Valve_Repair___Replacement_e7c24f9d.jpeg",
+    detailAlt: "Quarter-turn red-handle brass main water shut-off valve installed on residential copper line",
     cardSummary: "Professional main water shut-off valve repair, replacement, and installation to help maintain reliable water control and protect your plumbing system.",
     seo: {
       title: "Main Water Valve Repair & Replacement Edmonton | Shut-Off Valve Pros | Toko Rooter",
@@ -1158,8 +1158,8 @@ export const services = [
     solutions: [
       {
         title: "Quarter-Turn Ball Valve Replacement",
-        image: "/images/about-edmonton-plumber.jpg",
-        imageAlt: "Plumber installing and testing quarter-turn brass main water shut-off valve",
+        image: "/assets/aistudio/Main_Water_Valve_Repair___Replacement_e7c24f9d.jpeg",
+        imageAlt: "Quarter-turn brass main water shut-off ball valve installed on copper supply line",
         summary: "Upgrading seized multi-turn gate valves to heavy-duty quarter-turn brass ball valves for reliable one-turn shutoff.",
         points: ["Instant 90-degree shutoff", "Full-port water flow", "Heavy-duty brass body"]
       },

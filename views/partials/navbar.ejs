@@ -1,12 +1,12 @@
 <header class="sticky top-0 z-50 bg-white border-b border-slate-200/80 shadow-sm">
   <!-- Main Navigation Bar spanning wide desktop header cleanly with generous breathing room -->
-  <div class="w-full max-w-[1520px] mx-auto px-3.5 sm:px-8 lg:px-12 xl:px-16 h-[76px] sm:h-[82px] lg:h-[90px] flex items-center justify-between gap-2.5 sm:gap-6">
+  <div class="w-full max-w-[1520px] mx-auto px-3 sm:px-8 lg:px-12 xl:px-16 h-[68px] sm:h-[82px] lg:h-[90px] flex items-center justify-between gap-2 sm:gap-6">
     <!-- Left Brand Logo -->
-    <a href="/" class="flex items-center shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#027EC8] rounded" aria-label="Toko Rooter Home">
+    <a href="/" class="flex items-center min-w-0 shrink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#027EC8] rounded" aria-label="Toko Rooter Home">
       <img
         src="<%= businessInfo.logo %>"
         alt="Toko Rooter — Plumbing, Heating & Drain Services"
-        class="h-10 sm:h-11 lg:h-[42px] w-auto max-w-[calc(100vw-124px)] sm:max-w-none object-contain object-left"
+        class="h-7 sm:h-10 lg:h-[42px] w-auto max-w-full object-contain object-left"
         referrerpolicy="no-referrer"
       >
     </a>
@@ -82,16 +82,17 @@
     </nav>
 
     <!-- Right Phone Number, CTA Button & Mobile Controls -->
-    <div class="flex items-center gap-3.5 xl:gap-5 shrink-0">
-      <a href="<%= businessInfo.phoneHref %>" aria-label="Call Toko Rooter <%= businessInfo.phoneDisplay %>" class="sm:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-slate-200 text-[#027EC8] hover:bg-slate-50">
+    <div class="flex items-center gap-1.5 sm:gap-3.5 xl:gap-5 shrink-0">
+      <a href="<%= businessInfo.phoneHref %>" aria-label="Call Toko Rooter <%= businessInfo.phoneDisplay %>" class="sm:hidden inline-flex items-center justify-center w-9 h-9 rounded border border-slate-200 text-[#027EC8] hover:bg-slate-50">
         <i class="fas fa-phone-alt text-sm" aria-hidden="true"></i>
       </a>
       <a href="<%= businessInfo.phoneHref %>" class="hidden sm:inline-flex items-center gap-2 font-['Lato',sans-serif] font-bold text-[14.5px] text-[#027EC8] hover:underline whitespace-nowrap shrink-0 tabular-nums">
         <i class="fas fa-phone-alt text-xs" aria-hidden="true"></i>
         <span><%= businessInfo.phoneDisplay %></span>
       </a>
-      <a href="/contact/#quote-form" class="hidden sm:inline-flex btn-nav-cta">
-        Book Now
+      <a href="/contact/#quote-form" class="btn-nav-cta">
+        <span class="sm:hidden">Book</span>
+        <span class="hidden sm:inline">Book Now</span>
       </a>
       <button
         id="mobile-menu-toggle"
@@ -99,7 +100,7 @@
         aria-label="Toggle Menu"
         aria-expanded="false"
         aria-controls="mobile-nav-drawer"
-        class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-slate-200 text-[#030c10] hover:bg-slate-50"
+        class="lg:hidden inline-flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded border border-slate-200 text-[#030c10] hover:bg-slate-50"
       >
         <i id="mobile-icon-open" class="fas fa-bars text-base" aria-hidden="true"></i>
         <i id="mobile-icon-close" class="fas fa-times text-base hidden" aria-hidden="true"></i>
