@@ -277,4 +277,12 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     });
   });
+
+  // 5. Floating Scroll-to-Top Button
+  const scrollToTopBtn = document.getElementById("scroll-to-top");
+  if (scrollToTopBtn) {
+    scrollToTopBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
 });
