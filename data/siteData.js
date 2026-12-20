@@ -698,110 +698,6 @@ export const services = [
     relatedSlugs: ["plumbing-repair", "drain-and-sewer", "leaky-basement-repair"]
   },
   {
-    slug: "leaky-basement-repair",
-    name: "Leaky Basement Repair",
-    shortName: "Leaky Basement Repair",
-    formValue: "Leaky Basement Repair",
-    iconKey: "basement",
-    badgeShortLabel: "BASEMENT",
-    cardImage: "/assets/aistudio/WhatsApp_Image_2026-12-10_at_8.52.43_AM__1__00fc9476.jpeg",
-    cardAlt: "Sealed concrete basement foundation wall crack repair by Toko Rooter in Edmonton",
-    heroImage: "/assets/aistudio/WhatsApp_Image_2026-12-10_at_8.52.43_AM__1__00fc9476.jpeg",
-    heroAlt: "Foundation crack sealing and leaky basement repair service in Edmonton",
-    detailImage: "/assets/aistudio/WhatsApp_Image_2026-12-10_at_8.52.43_AM__1__00fc9476.jpeg",
-    detailAlt: "Injected and sealed concrete basement wall crack preventing water seepage",
-    cardSummary: "Fast leak detection and lasting repairs for damp basements, weeping floor drains, foundation pipe seepage, and sump backups.",
-    seo: {
-      title: "Leaky Basement Repair Edmonton | Basement Leak & Drain Pros | Toko Rooter",
-      description: "Protect your lower level with leaky basement repair in Edmonton, AB. Toko Rooter fixes basement pipe leaks, weeping drains, and sump backups 24/7.",
-      keywords: "leaky basement repair Edmonton, basement leak plumber Edmonton, basement floor drain backup, weeping tile plumber Edmonton"
-    },
-    heroH1: "Leaky Basement Repair in Edmonton",
-    heroSubtitle: "Pinpoint basement leak diagnostics, drain and weeping-line clearing, and sump system protection across Edmonton, St. Albert, Sherwood Park, Leduc, Spruce Grove, and Stony Plain.",
-    topIssues: [
-      {
-        title: "Damp Floors & Seepage",
-        text: "Moisture pooling near basement walls, utility rooms, or floor drains needs prompt inspection before mold or structural damage sets in."
-      },
-      {
-        title: "Floor Drain Backups",
-        text: "Water rising out of basement floor drains or backing up during heavy rain signals blocked weeping lines or main sewer buildup."
-      },
-      {
-        title: "Leaking Utility Piping",
-        text: "Weeping shutoff valves, sweating cold lines, or failing basement rough-ins quietly soak framing, drywall, and basement flooring."
-      }
-    ],
-    introEyebrow: "BASEMENT PROTECTION",
-    introHeading: "Reliable Leaky Basement Repair & Moisture Prevention",
-    introText: "Spring snowmelt, heavy Alberta storms, and hidden basement pipe leaks can quickly turn a finished lower level into a headache. Toko Rooter traces the exact source—whether a backed-up floor drain, leaking mechanical room pipe, or overwhelmed sump system—and fixes it cleanly with honest upfront quotes.",
-    solutionsHeading: "Leaky Basement Solutions",
-    solutionsSubheading: "Thorough diagnostics and permanent plumbing repairs to keep your basement dry year-round.",
-    solutions: [
-      {
-        title: "Basement Pipe & Valve Repair",
-        image: "/images/home-tools2.jpg",
-        imageAlt: "Technician fixing basement supply lines and shutoff valves",
-        summary: "Tracking and repairing hidden supply leaks, split hose-bib lines, and corroded basement shutoff valves.",
-        points: ["Pressurized supply line checks", "Copper & PEX section replacement", "Drywall-safe targeted repairs"]
-      },
-      {
-        title: "Floor Drain & Weeping Line Clearing",
-        image: "/images/pipe-inside2.jpg",
-        imageAlt: "Auger clearing residential basement floor drain",
-        summary: "Clearing clogged basement floor drains and inspecting weeping tile connections to stop groundwater backups.",
-        points: ["Mechanical drain clearing", "Backwater valve inspection", "Camera check for roots & silt"]
-      },
-      {
-        title: "Sump Pit & Discharge Upgrades",
-        image: "/images/sump-pump-installation.jpg",
-        imageAlt: "Basement sump pump system with sealed lid and PVC check valve",
-        summary: "Installing or repairing sump pumps and check valves so groundwater is pumped safely away from your foundation.",
-        points: ["Submersible pump installation", "Check valve & discharge repair", "Live water-fill testing"]
-      }
-    ],
-    whyUpgradeHeading: "Stop Basement Leaks at the Source",
-    whyUpgradeText: "Mopping up puddles only treats the symptom. Toko Rooter inspects your basement piping, floor drains, backwater valves, and sump pit together so your lower level stays dry through every season.",
-    includedItems: [
-      "Full visual and pressure check of basement water lines and shutoffs",
-      "Floor drain, P-trap, and backwater valve inspection",
-      "Drain clearing and video camera check when backups occur",
-      "Sump pump operation, float, and check-valve verification",
-      "Upfront honest pricing with senior discounts available",
-      "Clean, dry workspace left tidy when finished"
-    ],
-    benefits: [
-      { title: "Protects Finished Basements", text: "Prevents costly damage to carpets, baseboards, drywall, and basement suites." },
-      { title: "24/7 Rapid Response", text: "Call 780-709-1080 day or night when water starts appearing in your basement." },
-      { title: "Complete System Check", text: "We inspect pipes, drains, and sump pumps together so nothing is missed." },
-      { title: "Senior Discounts Available", text: "Honest upfront quotes and fair pricing from a locally Canadian owned team." }
-    ],
-    processSteps: [
-      { step: "STEP 1", title: "Call or Book Online", text: "Call 780-709-1080 or send photos online so we can dispatch quickly across Greater Edmonton." },
-      { step: "STEP 2", title: "Pinpoint Leak Source", text: "We trace the exact pipe, drain, or sump issue causing basement moisture and confirm pricing upfront." },
-      { step: "STEP 3", title: "Fix & Test Dry", text: "We complete the repair cleanly, test drainage and pressure under load, and verify your basement stays dry." }
-    ],
-    faqs: [
-      {
-        q: "What causes water around a basement floor drain in Edmonton?",
-        a: "Water backing up around a floor drain usually indicates a main sewer obstruction, clogged weeping connection, or heavy spring melt exceeding sump capacity."
-      },
-      {
-        q: "Can a leaking basement pipe be fixed without tearing out the whole ceiling?",
-        a: "In most cases, yes. We isolate the exact leaking fitting or pipe section to keep repairs targeted and clean."
-      },
-      {
-        q: "Do you inspect backwater valves and sump pumps during a basement leak call?",
-        a: "Yes. Checking floor drains, backwater valves, and sump discharge lines together ensures all basement water-entry points are protected."
-      },
-      {
-        q: "Do you offer 24/7 dispatch for sudden basement flooding?",
-        a: "Yes. Call 780-709-1080 24 Hours / 7 Days a Week across Edmonton, St. Albert, Sherwood Park, Leduc, Spruce Grove, and Stony Plain."
-      }
-    ],
-    relatedSlugs: ["sump-pumps", "drain-and-sewer", "plumbing-repair"]
-  },
-  {
     slug: "sewer-drain-unclogging-repair",
     name: "Sewer Drain Unclogging & Repair",
     shortName: "Sewer Unclogging & Repair",
@@ -1218,6 +1114,110 @@ export const services = [
       }
     ],
     relatedSlugs: ["plumbing-repair", "hot-water-tanks", "emergency-plumbing"]
+  },
+  {
+    slug: "leaky-basement-repair",
+    name: "Leaky Basement Repair",
+    shortName: "Leaky Basement Repair",
+    formValue: "Leaky Basement Repair",
+    iconKey: "basement",
+    badgeShortLabel: "BASEMENT",
+    cardImage: "/assets/aistudio/WhatsApp_Image_2026-12-10_at_8.52.43_AM__1__00fc9476.jpeg",
+    cardAlt: "Sealed concrete basement foundation wall crack repair by Toko Rooter in Edmonton",
+    heroImage: "/assets/aistudio/WhatsApp_Image_2026-12-10_at_8.52.43_AM__1__00fc9476.jpeg",
+    heroAlt: "Foundation crack sealing and leaky basement repair service in Edmonton",
+    detailImage: "/assets/aistudio/WhatsApp_Image_2026-12-10_at_8.52.43_AM__1__00fc9476.jpeg",
+    detailAlt: "Injected and sealed concrete basement wall crack preventing water seepage",
+    cardSummary: "Fast leak detection and lasting repairs for damp basements, weeping floor drains, foundation pipe seepage, and sump backups.",
+    seo: {
+      title: "Leaky Basement Repair Edmonton | Basement Leak & Drain Pros | Toko Rooter",
+      description: "Protect your lower level with leaky basement repair in Edmonton, AB. Toko Rooter fixes basement pipe leaks, weeping drains, and sump backups 24/7.",
+      keywords: "leaky basement repair Edmonton, basement leak plumber Edmonton, basement floor drain backup, weeping tile plumber Edmonton"
+    },
+    heroH1: "Leaky Basement Repair in Edmonton",
+    heroSubtitle: "Pinpoint basement leak diagnostics, drain and weeping-line clearing, and sump system protection across Edmonton, St. Albert, Sherwood Park, Leduc, Spruce Grove, and Stony Plain.",
+    topIssues: [
+      {
+        title: "Damp Floors & Seepage",
+        text: "Moisture pooling near basement walls, utility rooms, or floor drains needs prompt inspection before mold or structural damage sets in."
+      },
+      {
+        title: "Floor Drain Backups",
+        text: "Water rising out of basement floor drains or backing up during heavy rain signals blocked weeping lines or main sewer buildup."
+      },
+      {
+        title: "Leaking Utility Piping",
+        text: "Weeping shutoff valves, sweating cold lines, or failing basement rough-ins quietly soak framing, drywall, and basement flooring."
+      }
+    ],
+    introEyebrow: "BASEMENT PROTECTION",
+    introHeading: "Reliable Leaky Basement Repair & Moisture Prevention",
+    introText: "Spring snowmelt, heavy Alberta storms, and hidden basement pipe leaks can quickly turn a finished lower level into a headache. Toko Rooter traces the exact source—whether a backed-up floor drain, leaking mechanical room pipe, or overwhelmed sump system—and fixes it cleanly with honest upfront quotes.",
+    solutionsHeading: "Leaky Basement Solutions",
+    solutionsSubheading: "Thorough diagnostics and permanent plumbing repairs to keep your basement dry year-round.",
+    solutions: [
+      {
+        title: "Basement Pipe & Valve Repair",
+        image: "/images/home-tools2.jpg",
+        imageAlt: "Technician fixing basement supply lines and shutoff valves",
+        summary: "Tracking and repairing hidden supply leaks, split hose-bib lines, and corroded basement shutoff valves.",
+        points: ["Pressurized supply line checks", "Copper & PEX section replacement", "Drywall-safe targeted repairs"]
+      },
+      {
+        title: "Floor Drain & Weeping Line Clearing",
+        image: "/images/pipe-inside2.jpg",
+        imageAlt: "Auger clearing residential basement floor drain",
+        summary: "Clearing clogged basement floor drains and inspecting weeping tile connections to stop groundwater backups.",
+        points: ["Mechanical drain clearing", "Backwater valve inspection", "Camera check for roots & silt"]
+      },
+      {
+        title: "Sump Pit & Discharge Upgrades",
+        image: "/images/sump-pump-installation.jpg",
+        imageAlt: "Basement sump pump system with sealed lid and PVC check valve",
+        summary: "Installing or repairing sump pumps and check valves so groundwater is pumped safely away from your foundation.",
+        points: ["Submersible pump installation", "Check valve & discharge repair", "Live water-fill testing"]
+      }
+    ],
+    whyUpgradeHeading: "Stop Basement Leaks at the Source",
+    whyUpgradeText: "Mopping up puddles only treats the symptom. Toko Rooter inspects your basement piping, floor drains, backwater valves, and sump pit together so your lower level stays dry through every season.",
+    includedItems: [
+      "Full visual and pressure check of basement water lines and shutoffs",
+      "Floor drain, P-trap, and backwater valve inspection",
+      "Drain clearing and video camera check when backups occur",
+      "Sump pump operation, float, and check-valve verification",
+      "Upfront honest pricing with senior discounts available",
+      "Clean, dry workspace left tidy when finished"
+    ],
+    benefits: [
+      { title: "Protects Finished Basements", text: "Prevents costly damage to carpets, baseboards, drywall, and basement suites." },
+      { title: "24/7 Rapid Response", text: "Call 780-709-1080 day or night when water starts appearing in your basement." },
+      { title: "Complete System Check", text: "We inspect pipes, drains, and sump pumps together so nothing is missed." },
+      { title: "Senior Discounts Available", text: "Honest upfront quotes and fair pricing from a locally Canadian owned team." }
+    ],
+    processSteps: [
+      { step: "STEP 1", title: "Call or Book Online", text: "Call 780-709-1080 or send photos online so we can dispatch quickly across Greater Edmonton." },
+      { step: "STEP 2", title: "Pinpoint Leak Source", text: "We trace the exact pipe, drain, or sump issue causing basement moisture and confirm pricing upfront." },
+      { step: "STEP 3", title: "Fix & Test Dry", text: "We complete the repair cleanly, test drainage and pressure under load, and verify your basement stays dry." }
+    ],
+    faqs: [
+      {
+        q: "What causes water around a basement floor drain in Edmonton?",
+        a: "Water backing up around a floor drain usually indicates a main sewer obstruction, clogged weeping connection, or heavy spring melt exceeding sump capacity."
+      },
+      {
+        q: "Can a leaking basement pipe be fixed without tearing out the whole ceiling?",
+        a: "In most cases, yes. We isolate the exact leaking fitting or pipe section to keep repairs targeted and clean."
+      },
+      {
+        q: "Do you inspect backwater valves and sump pumps during a basement leak call?",
+        a: "Yes. Checking floor drains, backwater valves, and sump discharge lines together ensures all basement water-entry points are protected."
+      },
+      {
+        q: "Do you offer 24/7 dispatch for sudden basement flooding?",
+        a: "Yes. Call 780-709-1080 24 Hours / 7 Days a Week across Edmonton, St. Albert, Sherwood Park, Leduc, Spruce Grove, and Stony Plain."
+      }
+    ],
+    relatedSlugs: ["sump-pumps", "drain-and-sewer", "plumbing-repair"]
   }
 ];
 
